@@ -18,7 +18,7 @@
   "services": [
     {
       "name": "FreeLLMAPI",
-      "port": 4789,
+      "port": 31415,
       "exe_name": "FreeLLMAPI.exe",
       "exe_path": ""
     },
