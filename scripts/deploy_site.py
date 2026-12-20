@@ -237,7 +237,8 @@ def deploy_site(
     except RuntimeError as e:
         if "name already exists" in str(e):
             print(f"Repository {repo_name} already exists, using existing")
-            clone_url = f"https://github.com"
+            clone_url = f"https://github.com/{github_username}/{repo_name}.git"
+            clone_url = f"https://github.com/{github_username}/{repo_name}.git"
         else:
             raise
 
@@ -246,7 +247,7 @@ def deploy_site(
         repo_dir = Path(tmpdir) / repo_name
 
         # Clone the empty repo
-        run_git_command(["git", "clone", clone_url.replace("https://", f"https://{github_token}@")], str(tmpdir))
+        run_git_command(["git", "clone", f"https://{github_token}@github.com/{github_username}/{repo_name}.git"], str(tmpdir))
 
         # Copy project files
         for item in project_path.iterdir():
@@ -276,7 +277,7 @@ def deploy_site(
         # Add, commit, push
         run_git_command(["git", "add", "."], str(repo_dir))
         run_git_command(["git", "commit", "-m", f"Deploy {project_name} to GitHub Pages"], str(repo_dir))
-        run_git_command(["git", "push", "origin", "main"], str(repo_dir))
+        run_git_command(["git", "push", "-u", "origin", "HEAD:main"], str(repo_dir))
 
         print(f"Files pushed to {repo_url}")
 
