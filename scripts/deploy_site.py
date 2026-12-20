@@ -19,13 +19,30 @@ import urllib.error
 import random
 
 
+def _sanitize_ascii_token(token: str) -> str:
+    token = (token or "").strip().strip('"').strip("'")
+    if token.lower().startswith("bearer "):
+        token = token[7:].strip()
+    elif token.lower().startswith("token "):
+        token = token[6:].strip()
+    token = re.sub(r"\s+", "", token)
+    token.encode("ascii")
+    return token
+
+
+def _ascii_token(val: str) -> str:
+    val = re.sub(r'^(bearer|token)\s+', '', (val or '').strip().strip('"').strip("'"), flags=re.I)
+    return ''.join(ch for ch in val if 32 <= ord(ch) < 127 and not ch.isspace())
+
+
 class GitHubDeployer:
     def __init__(self, github_token: str, github_username: str):
-        self.github_token = github_token
+        self.github_token = _sanitize_ascii_token(github_token)
         self.github_username = github_username
         self.api_base = "https://api.github.com"
+        safe_token = _sanitize_ascii_token(self.github_token)
         self.headers = {
-            "Authorization": f"token {github_token}",
+            "Authorization": f"token {_ascii_token(_ascii_token(safe_token))}",
             "Accept": "application/vnd.github.v3+json",
             "User-Agent": "AI-Flow-Lab-Deployer"
         }
@@ -220,6 +237,7 @@ def deploy_site(
     except RuntimeError as e:
         if "name already exists" in str(e):
             print(f"Repository {repo_name} already exists, using existing")
+            clone_url = f"https://github.com"
         else:
             raise
 
@@ -321,7 +339,8 @@ def main():
     args = parser.parse_args()
 
     # Get credentials from env if not provided
-    github_token = args.github_token or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    raw_token = args.github_token or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+    github_token = _sanitize_ascii_token(raw_token) if raw_token.strip() else ""
     github_username = args.github_username or os.environ.get("GITHUB_USERNAME")
 
     if not github_token:
