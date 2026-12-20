@@ -623,6 +623,26 @@ async def handle_command_fast(chat_id: int, text: str):
         await tg_send(chat_id, text, parse_mode="Markdown")
         return
 
+if cmd == "/lead":
+        # Show CRM leads status
+        from agent_army.agent_06_crm_leads import run as lead_run, ITEMS, _offer, _phone, load_leads
+        from agent_army import common as C
+        res = lead_run()
+        if res.warning:
+            await tg_send(chat_id, f"⚠️ {res.warning}")
+        if not res.leads:
+            await tg_send(chat_id, "📭 Заведений в базе нет. Добавьте данные в business_system/leads.json или crm_tracker.html")
+            return
+        lines = [f"📊 *Статус lead-базы:*"]
+        for lead in res.leads[:10]:
+            name = lead.get("name", "Без имени")
+            cat = lead.get("category", "")
+            dist = lead.get("district", "")
+            phone = lead.get("phone", "")
+            lines.append(f"• **{name}** — {cat} {dist}".strip() + (f" 📞 {phone}" if phone else ""))
+        lines.append(f"\nВсего в базе: {len(res.leads)}")
+        await tg_send(chat_id, "\n".join(lines), parse_mode="Markdown")
+
     if cmd == "/edit_site":
         # List projects and allow selection for editing/deployment
         import os
@@ -1127,13 +1147,13 @@ async def health_check():
 
 @app.get("/health")
 async def health():
-    """Ultra-light health endpoint (< 150 bytes, supports HEAD)."""
-    return PlainTextResponse("OK")
+    """Health check endpoint for Render - returns 200 OK immediately."""
+    return {"status": "ok"}
 
 @app.head("/health")
 async def health_head():
     """HEAD health check for cron-job.org monitors."""
-    return PlainTextResponse("OK")
+    return {"status": "ok"}
 
 @app.get("/ping")
 async def ping():

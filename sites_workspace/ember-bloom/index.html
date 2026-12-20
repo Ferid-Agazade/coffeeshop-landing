@@ -19,8 +19,8 @@
 <a class="skip" href="#menu" data-ru="Перейти к меню">Skip to the menu</a>
 <header class="nav" id="top">
  <a class="logo" href="#home">Ember <i>&amp;</i> Bloom</a>
- <nav id="nav" aria-label="Main" data-ru-aria="Основное"><a href="#home" data-ru="Главная">Home</a><a href="#menu" data-ru="Меню">Menu</a><a href="#story" data-ru="История">Story</a><a href="#visit" data-ru="Контакты">Visit</a></nav>
- <button class="cartbtn" id="lang" type="button" aria-label="Switch language">RU</button>
+ <nav id="nav" aria-label="Main" data-ru-aria="Основное" data-az-aria="Asas"><a href="#home" data-ru="Главная">Home</a><a href="#menu" data-ru="Меню">Menu</a><a href="#story" data-ru="История">Story</a><a href="#visit" data-ru="Контакты">Visit</a></nav>
+ <button class="cartbtn" id="lang" type="button" aria-label="Switch language">RU | AZ</button>
  <button class="cartbtn" id="cartOpen" type="button" aria-label="Open basket" data-ru-aria="Открыть корзину"><span data-ru="Корзина">Basket</span> <b id="cartCount">0</b></button>
  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
 </header>
@@ -33,11 +33,11 @@
  <video style="--fx:65%" src="matcha.mp4" poster="matcha.jpg" muted loop playsinline preload="metadata"></video>
  </div>
  <div class="copy" id="copy" aria-live="polite">
-  <h1 data-ru="Кофе за гранью обычного.">Coffee, beyond the ordinary.</h1>
+  <h1 data-ru="Кофе за гранью обычного." data-az="Кофе за гранью ordinary." data-az="Кофе за гранью ordinary.">Coffee, beyond the ordinary.</h1>
   <h2 id="dName">Cherry Espresso</h2>
-  <p class="notes" id="dNotes"></p>
+  <p class="notes" id="dNotes" data-ru="Notes" data-az="IstifodAT" data-az="IstifodAT">Notes</p>
   <p id="dDesc"></p>
-  <div class="cta"><a class="btn" href="#menu" data-ru="Смотреть меню">Explore the menu</a><button class="btn ghost" id="dAdd" type="button">Add to basket</button></div>
+  <div class="cta"><a class="btn" href="#menu" data-ru="Смотреть меню" data-az="Menyuyu bax" data-az="Menyuyu bax">Explore the menu</a><button class="btn ghost" id="dAdd" type="button" data-ru="Add to basket" data-az="Səbəti əlavə et" data-az="Səbəti əlavə et">Add to basket</button></div>
  </div>
  <div class="ctrl">
   <button class="rb" id="prev" type="button" aria-label="Previous drink" data-ru-aria="Предыдущий напиток">&#8249;</button>
@@ -115,5 +115,133 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
 });
-</body>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Language switcher
+    const langSelect = document.getElementById('lang');
+    if (!langSelect) return;
+
+    // Store current language state
+    let currentLang = 'ru';  // Default to RU
+
+    // Apply language to all elements with data-ru/data-az attributes
+    function applyLanguage(lang) {
+        currentLang = lang;
+        const isAZ = lang === 'az';
+
+        // Find all elements with translated attributes
+        const elements = document.querySelectorAll('[data-ru][data-az]');
+
+        elements.forEach(el => {
+            const ruText = el.getAttribute('data-ru');
+            const azText = el.getAttribute('data-az');
+
+            if (isAZ) {
+                el.textContent = azText;
+            } else {
+                el.textContent = ruText;
+            }
+        });
+    }
+
+    // Initial application
+    applyLanguage('ru');
+
+    // Add change listener
+    langSelect.addEventListener('change', function() {
+        const selectedValue = this.value;
+        // Map: az -> Azerbaijani, ru -> Russian, en -> English
+        const langMap = {'az': 'az', 'ru': 'ru', 'en': 'ru'};
+        applyLanguage(langMap[selectedValue]);
+    });
+});
+</script><script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Language switcher
+    const langSelect = document.getElementById('lang');
+    if (!langSelect) return;
+
+    // Store current language state
+    let currentLang = 'ru';  // Default to RU
+
+    // Apply language to all elements with data-ru/data-az attributes
+    function applyLanguage(lang) {
+        currentLang = lang;
+        const isAZ = lang === 'az';
+
+        // Find all elements with translated attributes
+        const elements = document.querySelectorAll('[data-ru][data-az]');
+
+        elements.forEach(el => {
+            const ruText = el.getAttribute('data-ru');
+            const azText = el.getAttribute('data-az');
+
+            if (isAZ) {
+                el.textContent = azText;
+            } else {
+                el.textContent = ruText;
+            }
+        });
+    }
+
+    // Initial application
+    applyLanguage('ru');
+
+    // Add change listener
+    langSelect.addEventListener('change', function() {
+        const selectedValue = this.value;
+        // Map: az -> Azerbaijani, ru -> Russian, en -> English
+        const langMap = {'az': 'az', 'ru': 'ru', 'en': 'ru'};
+        applyLanguage(langMap[selectedValue]);
+    });
+});
+</script><script>document.addEventListener('DOMContentLoaded', function() {
+    const langSelect = document.getElementById('lang');
+    if (!langSelect) return;
+    let currentLang = 'ru';
+    function applyLanguage(lang) {
+        currentLang = lang;
+        const isAZ = lang === 'az';
+        const elements = document.querySelectorAll('[data-ru][data-az]');
+        elements.forEach(el => {
+            const ruText = el.getAttribute('data-ru');
+            const azText = el.getAttribute('data-az');
+            if (isAZ) {
+                el.textContent = azText;
+            } else {
+                el.textContent = ruText;
+            }
+        });
+    }
+    applyLanguage('ru');
+    langSelect.addEventListener('change', function() {
+        const selectedValue = this.value;
+        const langMap = {'az': 'az', 'ru': 'ru', 'en': 'ru'};
+        applyLanguage(langMap[selectedValue]);
+    });
+});</script><script>document.addEventListener('DOMContentLoaded', function() {
+    const langSelect = document.getElementById('lang');
+    if (!langSelect) return;
+    let currentLang = 'ru';
+    function applyLanguage(lang) {
+        currentLang = lang;
+        const isAZ = lang === 'az';
+        const elements = document.querySelectorAll('[data-ru][data-az]');
+        elements.forEach(el => {
+            const ruText = el.getAttribute('data-ru');
+            const azText = el.getAttribute('data-az');
+            if (isAZ) {
+                el.textContent = azText;
+            } else {
+                el.textContent = ruText;
+            }
+        });
+    }
+    applyLanguage('ru');
+    langSelect.addEventListener('change', function() {
+        const selectedValue = this.value;
+        const langMap = {'az': 'az', 'ru': 'ru', 'en': 'ru'};
+        applyLanguage(langMap[selectedValue]);
+    });
+});</script></body>
 </html>

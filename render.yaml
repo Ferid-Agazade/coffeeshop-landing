@@ -23,3 +23,6 @@ services:
       # - WEBHOOK_URL (auto-set after first deploy: https://<service-name>.onrender.com)
       - key: WEBHOOK_URL
         sync: false  # Set manually after first deploy
+      - key: RENDER_URL
+        sync: false
+        value: "https://coffeeshop-telegram-bot-njes.onrender.com"

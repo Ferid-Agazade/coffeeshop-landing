@@ -4,7 +4,7 @@
   "reference_site": "agency-baku",
   "expected_sites": 8,
   "bot_username": "ferid_claude_helper_bot",
-  "render_url": "https://onrender.com",
+  "render_url": "https://coffeeshop-telegram-bot-njes.onrender.com",
   "pages_overrides": {
     "niche-perfume-baku": "https://github.io"
   },
