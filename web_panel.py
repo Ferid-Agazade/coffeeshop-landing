@@ -240,12 +240,12 @@ function runCustom(){const p=document.getElementById("customPrompt").value;const
 
     options_html = "".join(f'<option value="{a}">{a}</option>' for a in AGENTS)
 
-    return TEMPLATE.format(
-        agent_html=agent_html,
-        prompt_html=prompt_html,
-        site_html=site_html,
-        options_html=options_html
-    )
+    html = TEMPLATE
+    html = html.replace("{agent_html}", str(agent_html))
+    html = html.replace("{prompt_html}", str(prompt_html))
+    html = html.replace("{site_html}", str(site_html))
+    html = html.replace("{options_html}", str(options_html))
+    return html
 
 
 def main():
@@ -263,3 +263,16 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+def _run_checked_and_notify(cmd, task_label):
+    import subprocess, sys
+    res = subprocess.run(cmd, cwd=str(Path(__file__).resolve().parent), capture_output=True, text=True, encoding="utf-8", errors="replace")
+    notify = Path(__file__).resolve().parent / "scripts" / "notify_telegram.py"
+    if res.returncode != 0:
+        err_tail = (res.stderr or res.stdout or "Unknown error")[-400:]
+        if notify.exists():
+            subprocess.run([sys.executable, "-X", "utf8", str(notify), f"[FAIL] {task_label}: {err_tail}"])
+        raise RuntimeError(err_tail)
+    if notify.exists():
+        subprocess.run([sys.executable, "-X", "utf8", str(notify), f"[OK] {task_label} ????????? ???????."])
+    return res.stdout
