@@ -1,3 +1,6 @@
+import sys
+if hasattr(sys.stdout, 'reconfigure'): sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+if hasattr(sys.stderr, 'reconfigure'): sys.stderr.reconfigure(encoding='utf-8', errors='replace')
 #!/usr/bin/env python3
 """Master Panel - Unified control panel for the AI Flow Lab Agent Army.
 
