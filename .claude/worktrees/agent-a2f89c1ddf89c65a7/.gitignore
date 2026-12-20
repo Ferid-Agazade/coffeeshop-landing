@@ -1,0 +1,40 @@
+# Bot folder (source tracked, secrets/venvs ignored)
+bot/.env
+bot/__pycache__/
+bot/*.py[cod]
+bot/venv/
+bot/env/
+bot/.venv/
+
+node_modules/
+dist/
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Content Factory output
+content_factory/output/
+content_factory/assets/test_bg.mp4
+
+# YouTube API credentials
+youtube_credentials.json
+youtube_token.json
+content_factory/sessions/
+*.mp4
+

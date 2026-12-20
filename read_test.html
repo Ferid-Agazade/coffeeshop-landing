@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ember &amp; Bloom | Coffee in Baku</title>
+<meta name="description" content="Ember &amp; Bloom is a specialty coffee concept: Cherry Espresso, Mocha, Iced Latte and Matcha in 3D, plus the full menu.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ember &amp; Bloom | Coffee in Baku">
+<meta property="og:description" content="Explore our flagship drinks in 3D and browse the full menu.">
+<meta name="theme-color" content="#0d0d0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='19' r='9' fill='%23b0172b'/%3E%3Cpath d='M16 10c1-5 5-7 8-7' stroke='%2373765d' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="styles.css">
+<script defer src="menu.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body>
+<div class="season-bar" role="group" aria-label="Theme" data-ru-aria="Тема" data-az-aria="Mövzu">
+  <button class="season-btn on" aria-pressed="true" data-season="w" data-ru="Зима" data-az="Qış">Winter</button>
+  <button class="season-btn" aria-pressed="false" data-season="sp" data-ru="Весна" data-az="Yaz">Spring</button>
+  <button class="season-btn" aria-pressed="false" data-season="su" data-ru="Лето" data-az="Yay">Summer</button>
+  <button class="season-btn" aria-pressed="false" data-season="au" data-ru="Осень" data-az="Payız">Autumn</button>
+</div>
+<a class="skip" href="#menu" data-ru="Перейти к меню" data-az="Menyuya keç">Skip to the menu</a>
+<header class="nav" id="top">
+ <a class="logo" href="#home">Ember <i>&amp;</i> Bloom</a>
+ <nav id="nav" aria-label="Main" data-ru-aria="Основное" data-az-aria="Əsas"><a href="#home" data-ru="Главная" data-az="Ana səhifə">Home</a><a href="#menu" data-ru="Меню" data-az="Menyu">Menu</a><a href="#story" data-ru="Вкусы" data-az="Dadlar">Flavours</a><a href="#visit" data-ru="Контакты" data-az="Əlaqə">Contact</a></nav>
+ <select class="cartbtn" id="lang" aria-label="Dil / Язык / Language"><option value="az">AZ</option><option value="ru">RU</option><option value="en">EN</option></select>
+ <button class="cartbtn" id="cartOpen" type="button" aria-label="Open basket" data-ru-aria="Открыть корзину" data-az-aria="Səbəti aç"><span data-ru="Корзина" data-az="Səbət">Basket</span> <b id="cartCount">0</b></button>
+ <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+</header>
+<main>
+<section id="home" class="stage" aria-label="Flagship drinks" data-ru-aria="Фирменные напитки" data-az-aria="Xüsusi içkilər">
+ <div class="vids" id="vids" aria-hidden="true">
+ <video class="on" style="--fx:70%" src="cherry-espresso.mp4" poster="cherry-espresso.jpg" muted loop playsinline autoplay preload="auto"></video>
+ <video style="--fx:64%" src="mocha.mp4" poster="mocha.jpg" muted loop playsinline preload="metadata"></video>
+ <video style="--fx:63%" src="iced-latte.mp4" poster="iced-latte.jpg" muted loop playsinline preload="metadata"></video>
+ <video style="--fx:65%" src="matcha.mp4" poster="matcha.jpg" muted loop playsinline preload="metadata"></video>
+ </div>
+ <div class="copy" id="copy" aria-live="polite">
+  <h1 data-ru="Кофейня в Баку" data-az="Bakıda qəhvə evi">Coffee in Baku</h1>
+  <h2 id="dName">Cherry Espresso</h2>
+  <p class="notes" id="dNotes"></p>
+  <p id="dDesc"></p>
+  <div class="cta"><a class="btn" href="#menu" data-ru="Смотреть меню" data-az="Menyuya bax">Explore the menu</a><button class="btn ghost" id="dAdd" type="button">Add to basket</button></div>
+ </div>
+ <div class="ctrl">
+  <button class="rb" id="prev" type="button" aria-label="Previous drink" data-ru-aria="Предыдущий напиток" data-az-aria="Əvvəlki içki">&#8249;</button>
+  <div id="tabs" role="group" aria-label="Flagship drinks" data-ru-aria="Фирменные напитки" data-az-aria="Xüsusi içkilər"></div>
+  <button class="rb" id="next" type="button" aria-label="Next drink" data-ru-aria="Следующий напиток" data-az-aria="Növbəti içki">&#8250;</button>
+  <a class="scroll" href="#menu" data-ru="Вниз" data-az="Aşağı">Scroll</a>
+ </div>
+</section>
+<div class="ribbon" aria-hidden="true"><div><span data-ru="Вишня Какао Лёд Матча Крема Пена " data-az="Albalı Kakao Buz Matça Krem Köpük ">Cherry&emsp;Cocoa&emsp;Ice&emsp;Matcha&emsp;Crema&emsp;Foam&emsp;</span><span data-ru="Вишня Какао Лёд Матча Крема Пена " data-az="Albalı Kakao Buz Matça Krem Köpük ">Cherry&emsp;Cocoa&emsp;Ice&emsp;Matcha&emsp;Crema&emsp;Foam&emsp;</span></div></div>
+<section class="studio wrap" id="eb-author-box">
+  <article>
+    <div class="headline"><span class="kicker" data-ru="Напиток дня" data-az="Günün içkisi">Drink of the day</span><b>6.50 ₼</b></div>
+    <h3 data-ru="Бакинский инжирный 

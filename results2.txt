@@ -1,0 +1,25 @@
+Current fact plaques:
+  1. Работаем с автомобилями любого класса.
+  2. Защищаем кузов и салон от солнца и пыли.
+
+Required: "Запуск за 24 часа", "0 ₼/мес за хостинг", "Заказы в WhatsApp"
+
+WhatsApp phone: +994XXXXXXXXX
+Phone format: True
+
+Prices ot X AZN: []
+Price examples AZN: ['40 AZN', '150 AZN', '200 AZN', '300 AZN', '600 AZN', '60 AZN']
+
+"Запуск за 24 часа": MISSING
+"0 ₼/мес за хостинг": MISSING
+"Заказы в WhatsApp": MISSING
+
+Nav links OK: True
+Currency symbols: ['A', 'A', 'A', 'A', 'A', 'A', 'A', 'A', 'A', 'Z', 'N', 'A', 'Z', 'N', 'A', 'Z', 'N', 'A', 'Z', 'N', 'A', 'Z', 'N', 'A', 'Z', 'N', 'A', 'A', 'A', 'A', 'A', 'A', 'A', 'A', 'N', '$', 'A', 'A', 'N', 'A', 'A', 'N', '$', '$', 'A', 'A', 'N', '$', '$', '$', 'A', '$', '$', '$', '$', 'A', '$', 'A', '$', '$', '$', 'A', '$', '$', '$', '$', '$', '$', '$', '$', 'A', '$', '$', '$']
+
+About h3 tags: ['Закрытый сухой бокс', 'Бережный уход', 'Цена и сроки заранее']
+
+Looking for fact plaque content:
+  "Запуск за 24 часа": found at 0 positions
+  "0 ₼": found at 0 positions
+  "Заказы в": found at 0 positions

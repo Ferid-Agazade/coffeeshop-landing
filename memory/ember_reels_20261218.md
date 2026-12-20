@@ -1,0 +1,1 @@
+Ember Bloom | raw_videos/ | mocha, iced latte, blood orange espresso tonic. Animated photo storyboards, upscaled, silent. Verified H.264 1080x1920 60 fps 720 decoded frames each. No publishing. Fluid motion and refraction approximated.

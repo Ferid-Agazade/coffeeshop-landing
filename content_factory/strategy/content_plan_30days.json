@@ -1,0 +1,424 @@
+{
+  "content_plan_30days": [
+    {
+      "day": 1,
+      "theme": "AI Image Generation",
+      "hooks": [
+        "Turn text into stunning AI art in seconds!",
+        "Create professional images without a designer!",
+        "Watch how AI generates realistic photos from text!"
+      ],
+      "script": "[0-2s: HOOK] Stop paying for stock photos. This free AI turns your wildest prompts into pro-grade images in seconds. [2-25s: STORY/DEMO] I'm talking Midjourney-level quality without the subscription. Type: 'cinematic shot of a futuristic coffee shop, neon signs, rain on window, 8k'. Watch. That's not a photo. That's AI. The secret? Specificity. Lighting. Lens. Mood. Every prompt is a recipe. I'll drop my exact prompt framework in the comments. [25-30s: CTA] Save this. Follow @aiflowlab101 for the prompt library dropping Friday. #ad",
+      "post_text": "🚀 Free AI image generator = Midjourney quality, $0 cost. My exact prompt framework in comments. Follow @aiflowlab101 for Friday's prompt library drop. #AI #ImageGeneration #PromptEngineering #FreeTools",
+      "seo_title": "Free AI Image Generator: Midjourney Quality at $0 (2025)",
+      "hashtags": ["#AI", "#ImageGeneration", "#PromptEngineering", "#FreeTools", "#Midjourney", "#ContentCreation", "#AIArt"],
+      "cta": "Follow @aiflowlab101 for the prompt library!"
+    },
+    {
+      "day": 2,
+      "theme": "Email Automation",
+      "hooks": [
+        "Automate email follow-ups in 3 clicks!",
+        "Never miss a follow-up again with smart automation!",
+        "Turn your email workflow into a self-running machine!"
+      ],
+      "script": "[0-2s: HOOK] 73% of deals close after the 5th follow-up. Most people quit at 1. [2-25s: STORY/DEMO] I built a Zapier flow that watches my sent folder. No reply in 3 days? Auto-sends a value-add nudge. No reply in 7? Sends a case study. No reply in 14? Breaks up politely. My response rate jumped 340%. Here's the exact JSON: [shows code on screen]. [25-30s: CTA] Copy this workflow. Link in bio @aiflowlab101. #ad",
+      "post_text": "📧 340% more replies with this 3-day follow-up automation. Zapier template in bio @aiflowlab101. Never ghost a lead again. #EmailAutomation #Zapier #Sales #Productivity",
+      "seo_title": "Email Follow-Up Automation: 340% Response Rate Increase",
+      "hashtags": ["#EmailAutomation", "#Zapier", "#Sales", "#Productivity", "#FollowUp", "#Automation"],
+      "cta": "Get the template at @aiflowlab101!"
+    },
+    {
+      "day": 3,
+      "theme": "Video Editing Hack",
+      "hooks": [
+        "Cut video editing time by 50% with AI!",
+        "Create professional videos without expensive software!",
+        "Watch how AI speeds up your video editing workflow!"
+      ],
+      "script": "[0-2s: HOOK] I edited this entire Reel in 4 minutes. No Premiere. No After Effects. [2-25s: STORY/DEMO] CapCut desktop + AI presets. Auto-captions that actually sync. Beat-sync cuts that hit every drop. Color grade stolen from top creators. The trick: save your best edit as a template. Next video? Drag, drop, done. [25-30s: CTA] Want my preset pack? Comment 'CAPCUT' @aiflowlab101. #ad",
+      "post_text": "✂️ 4-minute edits. CapCut + AI presets = pro results. My preset pack in bio @aiflowlab101. #VideoEditing #CapCut #AI #ContentCreation",
+      "seo_title": "Edit Reels in 4 Minutes: CapCut AI Preset Workflow 2025",
+      "hashtags": ["#VideoEditing", "#CapCut", "#AI", "#Reels", "#ContentCreation", "#EditingTips"],
+      "cta": "Get presets at @aiflowlab101!"
+    },
+    {
+      "day": 4,
+      "theme": "AI Chatbots",
+      "hooks": [
+        "Top 5 AI chatbots for customer service excellence!",
+        "Transform your support with AI-powered chatbots!",
+        "Watch how AI handles customer queries 24/7!"
+      ],
+      "script": "[0-2s: HOOK] Your competitors answer tickets at 3 AM. You don't have to. [2-25s: STORY/DEMO] Tested 12 chatbots. 3 won. 1. Intercom Fin - resolves 50% instantly, $0.99/convo. 2. Tidio Lyro - free tier handles 50 convos/mo. 3. Chatbase - train on your docs in 5 mins, $19/mo. My pick for SMBs: Chatbase. Upload PDF → done. [25-30s: CTA] Full comparison sheet @aiflowlab101. #ad",
+      "post_text": "🤖 Tested 12 chatbots. Top 3 for SMBs: Intercom Fin, Tidio, Chatbase. Full comparison @aiflowlab101. #AI #Chatbot #CustomerService #SMB",
+      "seo_title": "Best AI Chatbots for Small Business 2025: Tested & Ranked",
+      "hashtags": ["#AI", "#Chatbot", "#CustomerService", "#SMB", "#Automation", "#Support"],
+      "cta": "Comparison sheet at @aiflowlab101!"
+    },
+    {
+      "day": 5,
+      "theme": "Social Media Automation",
+      "hooks": [
+        "Automate social media posts in minutes!",
+        "Never miss a posting schedule again!",
+        "Create a self-running social media machine!"
+      ],
+      "script": "[0-2s: HOOK] Posting manually in 2025 is a flex you can't afford. [2-25s: STORY/DEMO] Make.com scenario: Airtable content calendar → ChatGPT writes captions → DALL-E generates images → Buffer schedules → Notion logs analytics. Runs daily at 9 AM. Zero touch. 3 weeks in: 2.3x engagement, 10 hrs saved. [25-30s: CTA] Blueprint dropping Sunday @aiflowlab101. #ad",
+      "post_text": "📅 10 hrs/week saved. Make.com + Airtable + Buffer = hands-free social. Blueprint Sunday @aiflowlab101. #SocialMedia #Automation #Make #NoCode",
+      "seo_title": "Hands-Free Social Media: Make.com Automation Blueprint 2025",
+      "hashtags": ["#SocialMedia", "#Automation", "#Make", "#NoCode", "#Buffer", "#ContentCalendar"],
+      "cta": "Blueprint at @aiflowlab101!"
+    },
+    {
+      "day": 6,
+      "theme": "Website Speed Optimization",
+      "hooks": [
+        "Boost website speed with AI analysis!",
+        "Cut load times and increase conversions!",
+        "Watch how AI optimizes website performance!"
+      ],
+      "script": "[0-2s: HOOK] 1-second delay = 7% fewer conversions. Your site loads in 4.2s. [2-25s: STORY/DEMO] Ran PageSpeed Insights → fed results to Claude → got exact fix list. 1. Convert images to WebP (saved 2.1MB). 2. Defer non-critical JS. 3. Enable Brotli compression. 4. Preload LCP image. Result: 4.2s → 1.1s. Conversions up 23%. [25-30s: CTA] My Claude prompt template @aiflowlab101. #ad",
+      "post_text": "⚡ 4.2s → 1.1s load time. 23% conversion lift. Claude prompt template in bio @aiflowlab101. #WebDev #Speed #SEO #AI",
+      "seo_title": "Website Speed: 4.2s to 1.1s with AI Analysis (23% Conversion Lift)",
+      "hashtags": ["#WebDev", "#Speed", "#SEO", "#AI", "#PageSpeed", "#Conversions"],
+      "cta": "Prompt template at @aiflowlab101!"
+    },
+    {
+      "day": 7,
+      "theme": "AI Writing Assistants",
+      "hooks": [
+        "Write better content with AI writing assistants!",
+        "Save hours on content creation with AI!",
+        "Watch how AI writes high-quality articles in minutes!"
+      ],
+      "script": "[0-2s: HOOK] This caption? Written by AI. You couldn't tell. [2-25s: STORY/DEMO] The secret isn't the tool. It's the prompt. I use a 4-layer framework: 1. Role (senior B2B copywriter). 2. Context (audience, pain points, voice). 3. Examples (3 before/after pairs). 4. Constraints (no fluff, active voice, max 280 chars). Works on Claude, GPT, Gemini. [25-30s: CTA] Steal my prompt framework @aiflowlab101. #ad",
+      "post_text": "✍️ AI writes like you when you prompt like a pro. 4-layer framework in bio @aiflowlab101. #AI #Writing #PromptEngineering #ContentCreation",
+      "seo_title": "AI Writing Prompt Framework: Get Human-Quality Output Every Time",
+      "hashtags": ["#AI", "#Writing", "#PromptEngineering", "#ContentCreation", "#Copywriting"],
+      "cta": "Framework at @aiflowlab101!"
+    },
+    {
+      "day": 8,
+      "theme": "PDF to Google Sheets",
+      "hooks": [
+        "Convert PDFs to Google Sheets automatically!",
+        "Turn static documents into editable data!",
+        "Watch how AI extracts data from PDFs instantly!"
+      ],
+      "script": "[0-2s: HOOK] 400 invoices. 3 hours manual entry. Or 3 minutes with this. [2-25s: STORY/DEMO] LlamaParse (free tier: 1000 pages/mo) → extracts tables perfectly → Make.com pushes to Google Sheets → formulas auto-calculate totals. No copy-paste. No errors. Handles scanned PDFs too. [25-30s: CTA] Step-by-step tutorial @aiflowlab101. #ad",
+      "post_text": "📄 400 invoices → 3 minutes. LlamaParse + Make.com = zero manual entry. Tutorial @aiflowlab101. #PDF #Automation #GoogleSheets #NoCode",
+      "seo_title": "Automate PDF Data Entry: LlamaParse + Make.com to Google Sheets",
+      "hashtags": ["#PDF", "#Automation", "#GoogleSheets", "#NoCode", "#LlamaParse", "#DataEntry"],
+      "cta": "Tutorial at @aiflowlab101!"
+    },
+    {
+      "day": 9,
+      "theme": "TikTok Hook Generator",
+      "hooks": [
+        "Create viral TikTok hooks with AI!",
+        "Generate attention-grabbing video starts in seconds!",
+        "Watch how AI creates viral TikTok hooks!"
+      ],
+      "script": "[0-2s: HOOK] First 3 seconds decide if they stay or scroll. Here's the formula. [2-25s: STORY/DEMO] Hook = Pattern Interrupt + Promise + Proof. Example: 'Stop using ChatGPT for this.' (interrupt) 'This free tool does it 10x better.' (promise) 'Watch me prove it.' (proof). I built a GPT that generates 50 hooks/topic. My last Reel: 2.4M views. [25-30s: CTA] Hook generator link @aiflowlab101. #ad",
+      "post_text": "🎯 2.4M views from this hook formula. Free generator @aiflowlab101. #TikTok #Hooks #Viral #AI #ContentStrategy",
+      "seo_title": "Viral TikTok Hook Formula + Free AI Generator (2.4M Views Proof)",
+      "hashtags": ["#TikTok", "#Hooks", "#Viral", "#AI", "#ContentStrategy", "#Reels"],
+      "cta": "Generator at @aiflowlab101!"
+    },
+    {
+      "day": 10,
+      "theme": "Customer Support Automation",
+      "hooks": [
+        "Automate customer support ticket routing!",
+        "Route tickets instantly with AI-powered rules!",
+        "Watch how AI handles support tickets 24/7!"
+      ],
+      "script": "[0-2s: HOOK] 67% of support tickets are repetitive. AI handles them while you sleep. [2-25s: STORY/DEMO] Zendesk + OpenAI: 1. Classify intent (refund, bug, how-to). 2. Auto-reply with KB article. 3. Escalate complex to human with summary. 4. Learn from resolutions. Result: 78% auto-resolved. CSAT unchanged. [25-30s: CTA] Implementation guide @aiflowlab101. #ad",
+      "post_text": "📧 78% tickets auto-resolved. Zendesk + OpenAI setup guide @aiflowlab101. #CustomerSupport #AI #Automation #Zendesk",
+      "seo_title": "Automate 78% of Support Tickets: Zendesk + OpenAI Setup",
+      "hashtags": ["#CustomerSupport", "#AI", "#Automation", "#Zendesk", "#OpenAI", "#Support"],
+      "cta": "Guide at @aiflowlab101!"
+    },
+    {
+      "day": 11,
+      "theme": "Productivity Tools",
+      "hooks": [
+        "Boost productivity with AI task managers!",
+        "Get more done in less time with AI!",
+        "Watch how AI organizes your tasks automatically!"
+      ],
+      "script": "[0-2s: HOOK] Your to-do list is a guilt list. Here's the system that actually works. [2-25s: STORY/DEMO] Motion.app (AI calendar) + Notion (second brain). Motion time-blocks your tasks around meetings. Notion captures everything. AI suggests priorities. I reclaimed 12 hrs/week. The key: trust the algorithm. Stop moving tasks manually. [25-30s: CTA] My Notion template @aiflowlab101. #ad",
+      "post_text": "🚀 Reclaimed 12 hrs/week. Motion + Notion = AI runs your calendar. Template @aiflowlab101. #Productivity #AI #TimeManagement #Notion",
+      "seo_title": "Reclaim 12 Hrs/Week: Motion + Notion AI Productivity System",
+      "hashtags": ["#Productivity", "#AI", "#TimeManagement", "#Notion", "#Motion", "#Calendar"],
+      "cta": "Template at @aiflowlab101!"
+    },
+    {
+      "day": 12,
+      "theme": "AI Coding Assistants",
+      "hooks": [
+        "Code faster with AI coding assistants!",
+        "Write better code with AI assistance!",
+        "Watch how AI helps developers write better code!"
+      ],
+      "script": "[0-2s: HOOK] I shipped a SaaS in 3 weeks solo. Cursor wrote 80% of the code. [2-25s: STORY/DEMO] Cursor (not Copilot) for inline editing. Composer for multi-file features. Rules: 1. Spec first, code second. 2. Test-driven prompts. 3. Refactor in small steps. The game-changer: @-mention your codebase. Context = quality. [25-30s: CTA] My Cursor rules file @aiflowlab101. #ad",
+      "post_text": "💻 Shipped SaaS in 3 weeks solo. Cursor > Copilot. My rules file @aiflowlab101. #AI #Coding #Cursor #SaaS #Development",
+      "seo_title": "Ship SaaS in 3 Weeks: Cursor AI Rules for Solo Developers",
+      "hashtags": ["#AI", "#Coding", "#Cursor", "#SaaS", "#Development", "#SoloDev"],
+      "cta": "Rules file at @aiflowlab101!"
+    },
+    {
+      "day": 13,
+      "theme": "Email Newsletters",
+      "hooks": [
+        "Automate email newsletters with AI!",
+        "Create engaging newsletters in minutes!",
+        "Never write a newsletter again with AI!"
+      ],
+      "script": "[0-2s: HOOK] 5000 subscribers. 1 newsletter/week. 0 minutes writing. [2-25s: STORY/DEMO] Beehiiv + RSS + Claude. 1. Curate 10 links in Raindrop. 2. RSS feeds Beehiiv. 3. Claude writes intro + summaries in my voice. 4. Schedule. Open rate: 42%. Industry avg: 21%. The trick: train Claude on your last 10 newsletters. [25-30s: CTA] Voice training prompt @aiflowlab101. #ad",
+      "post_text": "✉️ 42% open rate (2x industry). Beehiiv + Claude writes in my voice. Prompt @aiflowlab101. #Newsletter #AI #Beehiiv #EmailMarketing",
+      "seo_title": "42% Open Rate Newsletter: Beehiiv + Claude Automation",
+      "hashtags": ["#Newsletter", "#AI", "#Beehiiv", "#EmailMarketing", "#Claude", "#Automation"],
+      "cta": "Voice prompt at @aiflowlab101!"
+    },
+    {
+      "day": 14,
+      "theme": "Custom Thumbnails",
+      "hooks": [
+        "Create custom thumbnails with AI in seconds!",
+        "Design eye-catching thumbnails without design skills!",
+        "Watch how AI creates viral thumbnails automatically!"
+      ],
+      "script": "[0-2s: HOOK] MrBeast spends $10k/thumbnail. You spend $0. Here's how. [2-25s: STORY/DEMO] Ideogram 2.0 (free) + Canva. Prompt: 'YouTube thumbnail, shocked face pointing at glowing AI brain, neon colors, high contrast, text space top'. Generate 4. Pick best. Canva: add title, arrow, circle. CTR: 8.2% vs 3.1% old. [25-30s: CTA] My exact prompts @aiflowlab101. #ad",
+      "post_text": "🖼️ 8.2% CTR with $0 thumbnails. Ideogram + Canva workflow @aiflowlab101. #Thumbnail #AI #YouTube #Ideogram #CTR",
+      "seo_title": "YouTube Thumbnails: 8.2% CTR with Free AI (Ideogram + Canva)",
+      "hashtags": ["#Thumbnail", "#AI", "#YouTube", "#Ideogram", "#CTR", "#Canva"],
+      "cta": "Prompts at @aiflowlab101!"
+    },
+    {
+      "day": 15,
+      "theme": "AI Voiceover Tools",
+      "hooks": [
+        "Generate professional voiceovers with AI!",
+        "Turn text into natural-sounding speech in seconds!",
+        "Watch how AI creates realistic voiceovers!"
+      ],
+      "script": "[0-2s: HOOK] This voice? AI. Cost: $0. Tool: edge-tts (Microsoft, free, unlimited). [2-25s: STORY/DEMO] 150+ voices. 50+ languages. SSML support for pauses, emphasis, speed. My pipeline: script → Python → edge-tts → ffmpeg normalize → done. No ElevenLabs subscription. Quality: indistinguishable for short-form. [25-30s: CTA] My Python script @aiflowlab101. #ad",
+      "post_text": "🎙️ Pro voiceovers for $0. edge-tts (Microsoft) = unlimited, 150 voices. Script @aiflowlab101. #Voiceover #AI #TTS #FreeTools #ContentCreation",
+      "seo_title": "Free AI Voiceovers: edge-tts vs ElevenLabs (Quality Test)",
+      "hashtags": ["#Voiceover", "#AI", "#TTS", "#FreeTools", "#edgeTTS", "#ElevenLabs"],
+      "cta": "Script at @aiflowlab101!"
+    },
+    {
+      "day": 16,
+      "theme": "Personalized Marketing",
+      "hooks": [
+        "Personalize marketing messages with AI!",
+        "Create tailored campaigns that convert!",
+        "Watch how AI personalizes your marketing!"
+      ],
+      "script": "[0-2s: HOOK] 'Hey [First Name]' is not personalization. This is. [2-25s: STORY/DEMO] Clay.com enriches leads → finds recent LinkedIn post → Claude writes: 'Saw your post on [topic] - loved your take on [specific point]. Thought you'd like [relevant resource].' Reply rate: 34%. Cold email avg: 1-3%. The difference: actual research, not merge tags. [25-30s: CTA] Clay + Claude workflow @aiflowlab101. #ad",
+      "post_text": "🎯 34% reply rate vs 1-3% avg. Clay + Claude = true personalization. Workflow @aiflowlab101. #Marketing #AI #Personalization #Clay #Outbound",
+      "seo_title": "34% Cold Email Reply Rate: Clay + Claude Personalization",
+      "hashtags": ["#Marketing", "#AI", "#Personalization", "#Clay", "#Outbound", "#ColdEmail"],
+      "cta": "Workflow at @aiflowlab101!"
+    },
+    {
+      "day": 17,
+      "theme": "Image Enhancement",
+      "hooks": [
+        "Enhance images with AI in one click!",
+        "Improve photo quality instantly with AI!",
+        "Watch how AI enhances your images automatically!"
+      ],
+      "script": "[0-2s: HOOK] Blurry product photo? Low-res logo? Client sent a screenshot? Fixed. [2-25s: STORY/DEMO] 3 tools, 3 use cases. 1. Remini (mobile) - faces, 4x upscale, free tier. 2. Upscayl (desktop, open source) - batch, 4x, zero cost. 3. Magnific (paid) - creative upscale, reimagines details. My workflow: Upscayl batch → Magnific hero images. [25-30s: CTA] Comparison video @aiflowlab101. #ad",
+      "post_text": "✨ 3 tools compared: Remini vs Upscayl vs Magnific. Full breakdown @aiflowlab101. #ImageEnhancement #AI #Upscale #PhotoEditing",
+      "seo_title": "AI Image Upscale Showdown: Remini vs Upscayl vs Magnific",
+      "hashtags": ["#ImageEnhancement", "#AI", "#Upscale", "#PhotoEditing", "#Remini", "#Magnific"],
+      "cta": "Comparison at @aiflowlab101!"
+    },
+    {
+      "day": 18,
+      "theme": "Cloud Backup Automation",
+      "hooks": [
+        "Automate cloud backups with AI!",
+        "Never lose your data again with AI backup!",
+        "Watch how AI secures your files automatically!"
+      ],
+      "script": "[0-2s: HOOK] Hard drive died. 10 years of work. Gone. Don't be me. [2-25s: STORY/DEMO] 3-2-1 rule automated: 1. Syncthing (local NAS ↔ desktop, real-time). 2. Restic + Backblaze B2 (encrypted, $1/TB/mo). 3. Healthchecks.io pings me if backup fails. Total: $2/mo. Zero touch. Tested restore: 47 mins for 2TB. [25-30s: CTA] My restic config @aiflowlab101. #ad",
+      "post_text": "☁️ $2/mo for bombproof 3-2-1 backup. Syncthing + Restic + B2. Config @aiflowlab101. #Backup #Security #Restic #Backblaze #DataProtection",
+      "seo_title": "Bombproof Backup for $2/Mo: Syncthing + Restic + Backblaze B2",
+      "hashtags": ["#Backup", "#Security", "#Restic", "#Backblaze", "#DataProtection", "#Syncthing"],
+      "cta": "Config at @aiflowlab101!"
+    },
+    {
+      "day": 19,
+      "theme": "Web Development AI",
+      "hooks": [
+        "Speed up web development with AI!",
+        "Write code faster with AI assistance!",
+        "Watch how AI generates web code instantly!"
+      ],
+      "script": "[0-2s: HOOK] v0.dev + Cursor = full-stack in hours, not weeks. [2-25s: STORY/DEMO] 1. v0: 'SaaS landing page, dark mode, pricing table, testimonials' → production React code. 2. Copy to Cursor. 3. 'Add Stripe checkout, Supabase auth, admin dashboard' → done. 4. Deploy Vercel. That's it. No CSS debugging. No boilerplate. [25-30s: CTA] My v0 prompts @aiflowlab101. #ad",
+      "post_text": "💻 v0 + Cursor = SaaS in hours. My prompt library @aiflowlab101. #WebDev #AI #v0 #Cursor #React #SaaS",
+      "seo_title": "Build SaaS in Hours: v0.dev + Cursor AI Workflow",
+      "hashtags": ["#WebDev", "#AI", "#v0", "#Cursor", "#React", "#SaaS", "#Vercel"],
+      "cta": "Prompt library at @aiflowlab101!"
+    },
+    {
+      "day": 20,
+      "theme": "SEO Tools",
+      "hooks": [
+        "Boost SEO with AI keyword research!",
+        "Find high-ranking keywords in seconds!",
+        "Watch how AI improves your SEO strategy!"
+      ],
+      "script": "[0-2s: HOOK] Ahrefs costs $129/mo. This free combo finds better keywords. [2-25s: STORY/DEMO] 1. Google Search Console (your actual data). 2. Keywords Everywhere (free tier: 10k credits). 3. ChatGPT: 'Cluster these 500 keywords into topical maps with search intent.' 4. Build content hubs. Result: 340% organic growth in 6 months. [25-30s: CTA] GPT prompt + cluster template @aiflowlab101. #ad",
+      "post_text": "🔍 340% organic growth, $0 tools. GSC + Keywords Everywhere + ChatGPT clustering. Template @aiflowlab101. #SEO #AI #Keywords #ContentStrategy",
+      "seo_title": "Free SEO Keyword Research: GSC + ChatGPT Clustering (340% Growth)",
+      "hashtags": ["#SEO", "#AI", "#Keywords", "#ContentStrategy", "#GSC", "#Growth"],
+      "cta": "Template at @aiflowlab101!"
+    },
+    {
+      "day": 21,
+      "theme": "Invoice Automation",
+      "hooks": [
+        "Automate invoice generation and payments!",
+        "Never miss an invoice again with AI!",
+        "Watch how AI handles invoicing automatically!"
+      ],
+      "script": "[0-2s: HOOK] Chasing invoices is not CEO work. Automate it. [2-25s: STORY/DEMO] Pipedrive deal → Won → Make.com → InvoiceNinja creates invoice → emails client → Stripe payment link → webhook marks paid → Notion logs revenue. 0 manual steps. Late payments? Auto-reminders at 3, 7, 14 days. Reconciliation: done. [25-30s: CTA] Make.com blueprint @aiflowlab101. #ad",
+      "post_text": "🧾 0 manual invoices. Pipedrive → Make → InvoiceNinja → Stripe. Blueprint @aiflowlab101. #Invoice #Automation #Make #Stripe #Finance",
+      "seo_title": "Zero-Touch Invoicing: Pipedrive + Make + Stripe Automation",
+      "hashtags": ["#Invoice", "#Automation", "#Make", "#Stripe", "#Finance", "#Pipedrive"],
+      "cta": "Blueprint at @aiflowlab101!"
+    },
+    {
+      "day": 22,
+      "theme": "Instagram Carousels",
+      "hooks": [
+        "Create engaging Instagram carousels with AI!",
+        "Design eye-catching carousels in minutes!",
+        "Watch how AI creates viral Instagram content!"
+      ],
+      "script": "[0-2s: HOOK] Carousels get 3x reach of single images. Here's my 5-min system. [2-25s: STORY/DEMO] 1. Topic → Claude: '10-slide carousel outline, hook slide, value slides, CTA slide'. 2. Canva bulk create: CSV → 10 slides in 30 secs. 3. Ideogram: custom graphics per slide. 4. Schedule Buffer. Last carousel: 184k impressions, 12% save rate. [25-30s: CTA] Canva template + CSV @aiflowlab101. #ad",
+      "post_text": "📱 184k impressions, 12% saves. Claude + Canva bulk create = 5 min carousels. Template @aiflowlab101. #Instagram #Carousel #AI #Canva #SocialMedia",
+      "seo_title": "5-Min Instagram Carousels: Claude + Canva Bulk Create (184K Impressions)",
+      "hashtags": ["#Instagram", "#Carousel", "#AI", "#Canva", "#SocialMedia", "#ContentCreation"],
+      "cta": "Template at @aiflowlab101!"
+    },
+    {
+      "day": 23,
+      "theme": "AI Translation",
+      "hooks": [
+        "Translate content with AI in seconds!",
+        "Reach global audiences with AI translation!",
+        "Watch how AI translates your content instantly!"
+      ],
+      "script": "[0-2s: HOOK] English = 17% of internet users. You're ignoring 83%. [2-25s: STORY/DEMO] DeepL API (free: 500k chars/mo) + Make.com. Auto-translates blog posts → publishes to Webflow locales → updates sitemap → pings IndexNow. Spanish traffic: +400%. Portuguese: +600%. Cost: $0. Quality: native speakers approve. [25-30s: CTA] Make.com scenario @aiflowlab101. #ad",
+      "post_text": "🌍 +600% Portuguese traffic. DeepL + Make = auto-translate blog. Scenario @aiflowlab101. #Translation #AI #DeepL #SEO #International",
+      "seo_title": "Auto-Translate Blog for Global SEO: DeepL + Make.com (+600% Traffic)",
+      "hashtags": ["#Translation", "#AI", "#DeepL", "#SEO", "#International", "#Webflow"],
+      "cta": "Scenario at @aiflowlab101!"
+    },
+    {
+      "day": 24,
+      "theme": "Meeting Notes Automation",
+      "hooks": [
+        "Automate meeting notes with AI!",
+        "Never miss important details in meetings!",
+        "Watch how AI transcribes and summarizes meetings!"
+      ],
+      "script": "[0-2s: HOOK] 'Let me take notes' → missed the point. AI captures everything. [2-25s: STORY/DEMO] Granola (free tier) joins Zoom/Meet → real-time transcript → post-meeting: summary, action items, decisions, next steps → auto-syncs to Notion + Slack. Searchable. Shareable. I haven't typed meeting notes in 6 months. [25-30s: CTA] Notion template for meeting DB @aiflowlab101. #ad",
+      "post_text": "📝 6 months, 0 typed notes. Granola + Notion = searchable meeting brain. Template @aiflowlab101. #Meetings #AI #Granola #Notion #Productivity",
+      "seo_title": "Zero-Typed Meeting Notes: Granola + Notion Automation",
+      "hashtags": ["#Meetings", "#AI", "#Granola", "#Notion", "#Productivity", "#Transcription"],
+      "cta": "Template at @aiflowlab101!"
+    },
+    {
+      "day": 25,
+      "theme": "Trend Prediction",
+      "hooks": [
+        "Predict trending content topics with AI!",
+        "Stay ahead of the curve with AI insights!",
+        "Watch how AI predicts viral content topics!"
+      ],
+      "script": "[0-2s: HOOK] Trending topics are 2 weeks old by the time you see them. Here's the early signal. [2-25s: STORY/DEMO] 1. Glimpse (free) - rising Google searches before they peak. 2. Exploding Topics - 6-month trajectory. 3. Reddit API + Claude - 'What problems are people complaining about in r/[niche]?' 4. Build content 2 weeks before peak. My last hit: 'AI agents' - caught at 12k searches, peaked at 200k. [25-30s: CTA] My research workflow @aiflowlab101. #ad",
+      "post_text": "📈 Caught 'AI agents' at 12k → 200k peak. Glimpse + Reddit + Claude workflow @aiflowlab101. #Trends #AI #ContentStrategy #Glimpse #Reddit",
+      "seo_title": "Predict Viral Topics 2 Weeks Early: Glimpse + Reddit + Claude",
+      "hashtags": ["#Trends", "#AI", "#ContentStrategy", "#Glimpse", "#Reddit", "#Viral"],
+      "cta": "Workflow at @aiflowlab101!"
+    },
+    {
+      "day": 26,
+      "theme": "Business Analytics",
+      "hooks": [
+        "Analyze business data with AI!",
+        "Get actionable insights from your data!",
+        "Watch how AI provides business analytics insights!"
+      ],
+      "script": "[0-2s: HOOK] Dashboards show what happened. AI tells you what to do. [2-25s: STORY/DEMO] PostHog + Claude. 1. Export event data (anonymized). 2. Claude: 'Analyze funnel drop-offs. Prioritize 3 fixes by revenue impact.' 3. Got: 'Remove phone field (+12% conversion)', 'Add social login (+8%)', 'Fix mobile checkout bug (+15%)'. Implemented all. Revenue: +35%. [25-30s: CTA] Analysis prompt @aiflowlab101. #ad",
+      "post_text": "📊 +35% revenue from 3 AI-suggested fixes. PostHog + Claude analysis prompt @aiflowlab101. #Analytics #AI #PostHog #CRO #Revenue",
+      "seo_title": "+35% Revenue from AI Analytics: PostHog + Claude Funnel Analysis",
+      "hashtags": ["#Analytics", "#AI", "#PostHog", "#CRO", "#Revenue", "#Funnel"],
+      "cta": "Prompt at @aiflowlab101!"
+    },
+    {
+      "day": 27,
+      "theme": "AI Automation Platforms",
+      "hooks": [
+        "Automate entire workflows with AI platforms!",
+        "Build custom automation without code!",
+        "Watch how AI automates complex business processes!"
+      ],
+      "script": "[0-2s: HOOK] Zapier? Make? n8n? I tested all 3 for 30 days. Here's the verdict. [2-25s: STORY/DEMO] Zapier: easiest, expensive at scale ($100+/mo). Make: visual, powerful, $9/mo for 10k ops. n8n: self-host free, unlimited, steep learning curve. My stack: Make for client work (easy handoff), n8n self-hosted for my high-volume flows. Best of both. [25-30s: CTA] Migration guide Zapier→Make @aiflowlab101. #ad",
+      "post_text": "🤖 Zapier vs Make vs n8n: 30-day test. Verdict + migration guide @aiflowlab101. #Automation #Zapier #Make #n8n #NoCode",
+      "seo_title": "Zapier vs Make vs n8n: 30-Day Test + Migration Guide",
+      "hashtags": ["#Automation", "#Zapier", "#Make", "#n8n", "#NoCode", "#Workflow"],
+      "cta": "Guide at @aiflowlab101!"
+    },
+    {
+      "day": 28,
+      "theme": "Sales Page Copywriting",
+      "hooks": [
+        "Create high-converting sales pages with AI!",
+        "Write persuasive copy that sells!",
+        "Watch how AI creates winning sales pages!"
+      ],
+      "script": "[0-2s: HOOK] $50k launch. Sales page written by Claude. Here's the framework. [2-25s: STORY/DEMO] PAS-O framework: Problem → Agitation → Solution → Outcome. Feed Claude: 1. Audience avatar. 2. Pain points (voice of customer). 3. Your mechanism. 4. Proof. 5. Offer. Output: complete page structure. I edit 20%. Converts at 4.2% cold. [25-30s: CTA] Full prompt + examples @aiflowlab101. #ad",
+      "post_text": "💰 4.2% cold conversion. Claude PAS-O framework. Full prompt @aiflowlab101. #Sales #Copywriting #AI #Claude #Launch",
+      "seo_title": "4.2% Cold Conversion: Claude PAS-O Sales Page Framework",
+      "hashtags": ["#Sales", "#Copywriting", "#AI", "#Claude", "#Launch", "#Conversion"],
+      "cta": "Framework at @aiflowlab101!"
+    },
+    {
+      "day": 29,
+      "theme": "AI Automation for SMBs",
+      "hooks": [
+        "Automate entire workflows for small businesses!",
+        "Save time and money with AI automation!",
+        "Watch how AI transforms small business operations!"
+      ],
+      "script": "[0-2s: HOOK] Local bakery automated 40 hrs/week for $47/mo. Here's the stack. [2-25s: STORY/DEMO] 1. Square POS → Make → Google Sheets (daily sales). 2. Instagram DM → ManyChat → FAQ auto-reply. 3. Email list → Beehiiv → weekly specials. 4. Inventory → Airtable → low-stock alerts. 5. Reviews → Make → Slack notification. Owner reclaimed weekends. [25-30s: CTA] SMB automation audit template @aiflowlab101. #ad",
+      "post_text": "🚀 Bakery reclaimed weekends. $47/mo stack: Square + Make + ManyChat + Beehiiv + Airtable. Audit template @aiflowlab101. #SMB #AI #Automation #SmallBusiness",
+      "seo_title": "SMB Automation Stack: $47/Mo Reclaims 40 Hrs/Week (Case Study)",
+      "hashtags": ["#SMB", "#AI", "#Automation", "#SmallBusiness", "#CaseStudy", "#NoCode"],
+      "cta": "Audit template at @aiflowlab101!"
+    },
+    {
+      "day": 30,
+      "theme": "AI Tool Review Roundup",
+      "hooks": [
+        "Top AI tools review for 2025!",
+        "Best AI tools for creators and businesses!",
+        "Watch our comprehensive AI tools roundup!"
+      ],
+      "script": "[0-2s: HOOK] 30 days. 30 tools tested. These 10 made the cut. [2-25s: STORY/DEMO] Rapid fire: 1. Ideogram (images) 2. Cursor (code) 3. Granola (meetings) 4. Glimpse (trends) 5. LlamaParse (PDFs) 6. DeepL (translate) 7. Motion (calendar) 8. v0 (UI) 9. Chatbase (chatbots) 10. edge-tts (voice). All free tiers. All production-ready. The meta: pick 3, go deep. [25-30s: CTA] Full comparison table @aiflowlab101. Follow for 30 more. #ad",
+      "post_text": "📦 30 days, 30 tools. Top 10 free tiers that actually work. Comparison table @aiflowlab101. #AI #Tools #Review #2025 #FreeTools",
+      "seo_title": "30 Days, 30 AI Tools: Top 10 Free Tiers That Actually Work",
+      "hashtags": ["#AI", "#Tools", "#Review", "#2025", "#FreeTools", "#Creators", "#Productivity"],
+      "cta": "Table at @aiflowlab101!"
+    }
+  ]
+}

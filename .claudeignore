@@ -1,0 +1,4 @@
+﻿sites_workspace/**/assets/*
+sites_workspace/**/node_modules/*
+node_modules/*
+.git/*

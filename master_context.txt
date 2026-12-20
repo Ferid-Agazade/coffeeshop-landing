@@ -1,0 +1,67 @@
+﻿https://vt.tiktok.com/ZSs5vsCjD/
+https://vt.tiktok.com/ZSs5vXb2w/
+https://vt.tiktok.com/ZSs5vHkTF/
+https://vt.tiktok.com/ZSs5v7YWq/
+https://vt.tiktok.com/ZSs5vuvbp/
+https://vt.tiktok.com/ZSs5vXAwx/
+https://vt.tiktok.com/ZSs5vHbGR/
+https://vt.tiktok.com/ZSs5vtLwd/
+https://vt.tiktok.com/ZSs5v9WfE/
+https://vt.tiktok.com/ZSs5v5PtM/
+https://vt.tiktok.com/ZSs5vmVBU/
+https://vt.tiktok.com/ZSs5vVRVv/
+https://vt.tiktok.com/ZSs5vbTEn/
+https://vt.tiktok.com/ZSs5vt7r7/
+https://vt.tiktok.com/ZSs5vVtws/
+https://vt.tiktok.com/ZSs5v41A/
+https://vt.tiktok.com/ZSs5vuEBt/
+https://vt.tiktok.com/ZSs5vn3Hd/
+https://vt.tiktok.com/ZSs5vQubE/
+https://vt.tiktok.com/ZSs5vvY4P/
+https://vt.tiktok.com/ZSs5v4Vw3/
+https://vt.tiktok.com/ZSs5vpSej/
+https://vt.tiktok.com/ZSs5vqo6b/
+https://vt.tiktok.com/ZSs5vbc6B/
+https://vt.tiktok.com/ZSs5vtsCa/
+https://vt.tiktok.com/ZSs5vPram/
+https://vt.tiktok.com/ZSs5vcJne/
+https://vt.tiktok.com/ZSs5v7eYV/
+https://vt.tiktok.com/ZSs5vVbAA/
+https://vt.tiktok.com/ZSs5vn354/
+https://vt.tiktok.com/ZSs5vpjvt/
+https://vt.tiktok.com/ZSs5vfBe2/
+https://vt.tiktok.com/ZSs5vXS3t/
+Market Analyzer for Baku Trends
+==================================================
+Traceback (most recent call last):
+  File "C:\Users\Fuad\Desktop\Coffeeshop landing\scripts\market_analyzer.py", line 383, in <module>
+    main()
+  File "C:\Users\Fuad\Desktop\Coffeeshop landing\scripts\market_analyzer.py", line 324, in main
+    print(f"\U0001f4f1 Fetching up to 250 TikTok videos...")
+  File "C:\Program Files\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4f1' in position 0: character maps to <undefined>
+# Coffeeshop Landing - 24/7 Telegram Webhook Bot
+# Deploy to Render.com free tier
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+requests==2.32.3
+python-dotenv==1.0.1
+google-genai==1.2.0
+edge-tts==7.4.2
+Pillow==10.4.0
+anthropic==0.39.0
+openai==1.35.0
+groq==0.8.0
+google-auth==2.35.0
+google-auth-oauthlib==1.2.1
+google-auth-httplib2==0.2.0
+google-api-python-client==2.132.0
+User-agent: *
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Crawl-delay: 5
+Sitemap: https://fincan.baku/sitemap.xml

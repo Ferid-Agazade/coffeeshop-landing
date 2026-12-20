@@ -1,0 +1,4 @@
+  File "<stdin>", line 19
+    print(f'  Has USD/$: {\"USD\" in text}')
+                           ^
+SyntaxError: unexpected character after line continuation character

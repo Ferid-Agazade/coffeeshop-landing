@@ -1,0 +1,121 @@
+{
+  "iced-latte": {
+    "original": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1",
+      "duration": "10.041667",
+      "bit_rate": "459657",
+      "nb_frames": "241",
+      "aspect": "16:9"
+    },
+    "output": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "60/1",
+      "duration": "10.000000",
+      "bit_rate": "5188844",
+      "nb_frames": "600",
+      "peak_luma_step": 0.47975458468177123,
+      "sharpness_ratio": 0.8048577691950368,
+      "max_change": 2.8285382955771303,
+      "min_change": 1.5503577849694354,
+      "loop_change": 2.738468176914779,
+      "bytes": 6494189,
+      "sha256": "45b091a07fed4ea6e569d60ee2d523987cd542414c5900fdc75522bef0619152"
+    }
+  },
+  "mocha": {
+    "original": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1",
+      "duration": "10.041667",
+      "bit_rate": "944280",
+      "nb_frames": "241",
+      "aspect": "16:9"
+    },
+    "output": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "60/1",
+      "duration": "10.000000",
+      "bit_rate": "5587626",
+      "nb_frames": "600",
+      "peak_luma_step": 0.5812081984897546,
+      "sharpness_ratio": 0.7487991967300021,
+      "max_change": 3.4418302768788207,
+      "min_change": 1.6329953254225098,
+      "loop_change": 2.702730133045667,
+      "bytes": 6992667,
+      "sha256": "dc3f9f2ae72cb87e930da6315ee2e4de054a942d05aa421df66748042515189f"
+    }
+  },
+  "matcha": {
+    "original": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1",
+      "duration": "8.041667",
+      "bit_rate": "1363060",
+      "nb_frames": "193",
+      "aspect": "16:9"
+    },
+    "output": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "60/1",
+      "duration": "8.000000",
+      "bit_rate": "4483392",
+      "nb_frames": "480",
+      "peak_luma_step": 0.4954935275080885,
+      "sharpness_ratio": 0.73573780083731,
+      "max_change": 2.675751528227256,
+      "min_change": 1.4810850413520316,
+      "loop_change": 2.3494210715569936,
+      "bytes": 4490058,
+      "sha256": "782f6a0d378e30a6bbdabdd3fa8b8b8e6f4e76600ca934d2eebde11a36bda6e2"
+    }
+  },
+  "cherry-espresso": {
+    "original": {
+      "codec_name": "h264",
+      "width": 848,
+      "height": 478,
+      "r_frame_rate": "24/1",
+      "duration": "8.000000",
+      "bit_rate": "1310875",
+      "nb_frames": "192",
+      "aspect": "424:239"
+    },
+    "output": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "60/1",
+      "duration": "8.000000",
+      "bit_rate": "5567970",
+      "nb_frames": "480",
+      "peak_luma_step": 0.46652193455591373,
+      "sharpness_ratio": 0.7742464899484963,
+      "max_change": 2.8470756921970515,
+      "min_change": 1.725319129809421,
+      "loop_change": 2.8121512046026607,
+      "bytes": 5574652,
+      "sha256": "2da2fcb1eb6b5922cebdae36569d0b9eafacd0db62fbadc79ad42b1b9bc36457"
+    }
+  },
+  "references": [
+    "index.html:36-39",
+    "sites_workspace/ember-bloom/index.html:36-39",
+    "sites_workspace/ember-bloom-original/index.html:30-33",
+    "sites_workspace/ember-bloom-original/main.js:55-64",
+    "ember-bloom-baku@b1e6837 index.html:36-39 main.js:55-64"
+  ]
+}

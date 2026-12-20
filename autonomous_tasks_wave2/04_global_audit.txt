@@ -1,0 +1,10 @@
+ВОЛНА 2 (ЭТАП 4 ИЗ 4): ВСЕОБЩАЯ ПРОВЕРКА СИСТЕМЫ И ИТОГОВЫЙ ОТЧЁТ В TELEGRAM
+1. Проведи полную ревизию: проверь HTTP 200 всех опубликованных сайтов на GitHub Pages, целостность business_system/crm_tracker.html, business_system/offer_baku.html, наличие всех 12 агентов в client_agents_pack/ и 10 сценариев в content_factory/scripts_pack/.
+2. Сделай чистый git add, коммит и git push origin main в штабной репозиторий Ferid-Agazade/Ember-bloom-cooffee.
+3. Отправь подробный финальный отчёт о проделанной работе за 2 часа мне в Telegram (Chat ID 1646307627).
+
+ЖЕСТКИЕ ПРАВИЛА:
+- Настройку freeland в ~/.claude/settings.json не трогать.
+- Строгий анти-ИИ фильтр (80/20 по WP:AISIGNS: живая речь, конкретика в AZN, без длинных тире, штампов и канцелярита).
+- Не читать большие HTML-файлы целиком. Без фейковых номеров +994..., для WhatsApp только https://wa.me...
+- Действовать автономно без вопросов.

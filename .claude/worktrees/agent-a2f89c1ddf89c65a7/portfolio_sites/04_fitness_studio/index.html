@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IronForge — Фитнес-студия в Баку</title>
+  <meta name="description" content="Фитнес-студия в Баку: тренажёрный зал, групповые тренировки, персональный тренер, йога, кроссфит. Запись онлайн.">
+  <meta name="theme-color" content="#f97316">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#f5f5f5;--muted:#a0a0a0;--bg:#0a0a0a;--bg2:#141414;--accent:#f97316;--accent2:#fb923c;--line:#2a2a2a;--radius:12px;}
+    *{box-sizing:border-box;margin:0;padding:0;}
+    html{scroll-behavior:smooth;}
+    body{background:var(--bg);color:var(--ink);font-family:Inter,sans-serif;line-height:1.6;}
+    a{color:inherit;text-decoration:none;}
+    img{max-width:100%;display:block;}
+    .wrap{width:min(1200px,calc(100%-40px));margin:0 auto;}
+    header{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);background:rgba(10,10,10,.85);border-bottom:1px solid var(--line);}
+    .nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:24px;}
+    .brand{font-family:Montserrat,sans-serif;font-size:1.6rem;font-weight:900;letter-spacing:-.02em;}
+    .brand span{color:var(--accent);}
+    .nav-links{display:flex;gap:28px;font-size:.9rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;}
+    .nav-links a:hover{color:var(--accent);}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:8px;font-weight:700;font-size:.95rem;background:var(--accent);color:#0a0a0a;transition:transform .15s,box-shadow .15s;text-transform:uppercase;letter-spacing:.05em;}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(249,115,22,.3);}
+    .btn-ghost{background:transparent;color:var(--ink);border:2px solid var(--line);}
+    .hero{padding:80px 0 60px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;}
+    .hero h1{font-family:Montserrat,sans-serif;font-size:clamp(2.5rem,6vw,4.8rem);line-height:1;font-weight:900;letter-spacing:-.03em;}
+    .hero h1 span{color:var(--accent);}
+    .lede{margin:20px 0 28px;font-size:1.1rem;color:var(--muted);max-width:32rem;}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;}
+    .hero-card{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:24px;}
+    .hero-card h3{font-family:Montserrat,sans-serif;font-size:1.3rem;margin-bottom:8px;font-weight:700;}
+    .hero-card p{color:var(--muted);font-size:.9rem;}
+    .hero-card .price{font-size:2rem;font-weight:800;color:var(--accent);margin:12px 0;}
+    section{padding:60px 0;}
+    h2{font-family:Montserrat,sans-serif;font-size:clamp(2rem,4vw,3rem);font-weight:800;margin-bottom:12px;text-transform:uppercase;letter-spacing:-.02em;}
+    .section-head p{color:var(--muted);max-width:36rem;margin-bottom:32px;}
+    .programs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+    .program{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:28px;position:relative;overflow:hidden;}
+    .program::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:var(--accent);}
+    .program h3{font-family:Montserrat,sans-serif;font-size:1.15rem;margin-bottom:8px;font-weight:700;}
+    .program p{color:var(--muted);font-size:.9rem;}
+    .program .price{color:var(--accent);font-weight:800;margin-top:12px;font-size:1.1rem;}
+    .trainers{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+    .trainer{text-align:center;}
+    .trainer .avatar{aspect-ratio:1;background:linear-gradient(135deg,var(--accent),var(--accent2));border-radius:var(--radius);margin-bottom:12px;display:grid;place-items:center;color:#0a0a0a;font-size:2rem;font-weight:800;}
+    .trainer h3{font-family:Montserrat,sans-serif;font-size:1.1rem;font-weight:700;}
+    .trainer p{color:var(--muted);font-size:.85rem;}
+    .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+    .review{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:24px;}
+    .review-stars{color:var(--accent);font-size:1.1rem;letter-spacing:2px;margin-bottom:8px;}
+    .review-text{color:var(--muted);font-size:.9rem;line-height:1.6;}
+    .review-name{font-weight:600;margin-top:12px;font-size:.85rem;}
+    .book{background:linear-gradient(135deg,#1a1a1a,#0a0a0a);border:2px solid var(--accent);border-radius:16px;padding:48px;text-align:center;}
+    .book h2{margin-bottom:8px;}
+    .book p{color:var(--muted);margin-bottom:24px;}
+    .schedule{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:32px;}
+    .day{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:12px;text-align:center;font-size:.8rem;}
+    .day .name{font-weight:700;color:var(--accent);margin-bottom:4px;text-transform:uppercase;}
+    .day .time{color:var(--muted);}
+    footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center;}
+    @media(max-width:860px){.hero{grid-template-columns:1fr;}.programs,.trainers{grid-template-columns:1fr;}.schedule{grid-template-columns:repeat(2,1fr);}.nav-links{display:none;}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">Iron<span>Forge</span></div>
+      <nav class="nav-links"><a href="#programs">Программы</a><a href="#trainers">Тренеры</a><a href="#schedule">Расписание</a></nav>
+      <a class="btn btn-ghost" href="tel:+994505551234">Записаться</a>
+    </div>
+  </header>
+  <main>
+    <div class="wrap hero">
+      <div>
+        <p style="color:var(--accent);font-size:.8rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px;">Baku · Est. 2022</p>
+        <h1>Куй железо. <span>Становись сильнее.</span></h1>
+        <p class="lede">Тренажёрный зал, групповые тренировки, персональный тренер и кроссфит. Современное оборудование и профессиональная команда.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#book">Записаться на тренировку</a>
+          <a class="btn btn-ghost" href="#programs">Программы</a>
+        </div>
+      </div>
+      <div>
+        <div class="hero-card">
+          <h3>Персональный тренер</h3>
+          <p>Индивидуальная программа, контроль питания, результат за 30 дней</p>
+          <div class="price">50 ₼/мес</div>
+          <a class="btn" href="#book" style="width:100%;">Начать</a>
+        </div>
+      </div>
+    </div>
+    <section id="programs" class="wrap">
+      <div class="section-head"><h2>Программы</h2><p>Выберите формат тренировок под ваши цели.</p></div>
+      <div class="programs">
+        <div class="program"><h3>Тренажёрный зал</h3><p>Свободные веса, кардио, функциональные зоны</p><div class="price">40 ₼/мес</div></div>
+        <div class="program"><h3>Групповые тренировки</h3><p>Йога, пилатес, зумба, HIIT</p><div class="price">35 ₼/мес</div></div>
+        <div class="program"><h3>Персональный тренер</h3><p>Индивидуальная программа, контроль питания</p><div class="price">50 ₼/мес</div></div>
+        <div class="program"><h3>Кроссфит</h3><p>Интенсивные функциональные тренировки</p><div class="price">45 ₼/мес</div></div>
+        <div class="program"><h3>Бокс</h3><p>Техника, спарринги, физподготовка</p><div class="price">40 ₼/мес</div></div>
+        <div class="program"><h3>Йога</h3><p>Хатха, виньяса, восстановление</p><div class="price">30 ₼/мес</div></div>
+      </div>
+    </section>
+    <section id="trainers" class="wrap">
+      <div class="section-head"><h2>Тренеры</h2><p>Профессиональная команда с сертификатами.</p></div>
+      <div class="trainers">
+        <div class="trainer"><div class="avatar">E</div><h3>Эмин Алиев</h3><p>Персональный тренер, 7 лет опыта</p></div>
+        <div class="trainer"><div class="avatar">S</div><h3>Сабина Мамедова</h3><p>Йога и пилатес, 5 лет опыта</p></div>
+        <div class="trainer"><div class="avatar">T</div><h3>Тимур Керимов</h3><p>Кроссфит и бокс, 8 лет опыта</p></div>
+      </div>
+    </section>
+    <section id="schedule" class="wrap">
+      <div class="section-head"><h2>Расписание</h2><p>Групповые занятия ежедневно.</p></div>
+      <div class="schedule">
+        <div class="day"><div class="name">Пн</div><div class="time">Йога 9:00<br>Кроссфит 18:00</div></div>
+        <div class="day"><div class="name">Вт</div><div class="time">Пилатес 10:00<br>Бокс 19:00</div></div>
+        <div class="day"><div class="name">Ср</div><div class="time">HIIT 9:00<br>Йога 18:00</div></div>
+        <div class="day"><div class="name">Чт</div><div class="time">Зумба 10:00<br>Кроссфит 19:00</div></div>
+        <div class="day"><div class="name">Пт</div><div class="time">Йога 9:00<br>Бокс 18:00</div></div>
+        <div class="day"><div class="name">Сб</div><div class="time">Кроссфит 10:00<br>HIIT 15:00</div></div>
+        <div class="day"><div class="name">Вс</div><div class="time">Йога 11:00<br>Восстановление</div></div>
+      </div>
+    </section>
+    <section id="reviews" class="wrap">
+      <div class="section-head"><h2>Отзывы</h2><p>Что говорят клиенты.</p></div>
+      <div class="reviews">
+        <div class="review"><div class="review-stars">★★★★★</div><p class="review-text">Лучший зал в Баку. Оборудование новое, тренеры профессиональные, результат за месяц.</p><p class="review-name">— Вугар, 2 недели назад</p></div>
+        <div class="review"><div class="review-stars">★★★★★</div><p class="review-text">Сабина — лучший йога-инструктор. Студия чистая, атмосфера мотивирует.</p><p class="review-name">— Айсель, месяц назад</p></div>
+        <div class="review"><div class="review-stars">★★★★☆</div><p class="review-text">Отличный зал, только в часы пик бывает тесно. В остальном — всё супер.</p><p class="review-name">— Ниджат, 3 дня назад</p></div>
+      </div>
+    </section>
+    <section id="book" class="wrap">
+      <div class="book">
+        <h2>Запись на тренировку</h2>
+        <p>Первая тренировка бесплатно. Выберите программу и удобное время.</p>
+        <a class="btn" href="https://wa.me/994505551234?text=Запись+в+IronForge" target="_blank">Записаться через WhatsApp</a>
+      </div>
+    </section>
+  </main>
+  <footer>IronForge · Фитнес-студия · Баку · +994 50 555 12 34</footer>
+</body>
+</html>

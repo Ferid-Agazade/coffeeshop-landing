@@ -1,0 +1,43 @@
+=== ANTI-I FILTER VERIFICATION RESULTS ===
+
+Total messages: 20
+
+1. 'ne prosto X, a Y' check:
+   OK: No 'ne prosto X, a Y' constructions found
+
+2. Triple adjective check:
+   OK: No triple consecutive adjective patterns found
+
+3. Long dash (—) check:
+   OK: No long dashes (—) found
+
+4. Comma counts per message:
+   Message 1: 3 commas
+   Message 2: 3 commas
+   Message 3: 3 commas
+   Message 4: 3 commas
+   Message 5: 3 commas
+   Message 6: 2 commas
+   Message 7: 3 commas
+   Message 8: 2 commas
+   Message 9: 3 commas
+   Message 10: 3 commas
+   Message 11: 2 commas
+   Message 12: 2 commas
+   Message 13: 2 commas
+   Message 14: 2 commas
+   Message 15: 2 commas
+   Message 16: 2 commas
+   Message 17: 2 commas
+   Message 18: 2 commas
+   Message 19: 2 commas
+   Message 20: 2 commas
+
+5. Language content sample (first 5):
+   1. Salam! TriDent haqqında baxdım, Нариманов, Təbriz axe establishmentsində xidmətləri (karies təcviyyəsi, profesionallı təmizləmə) 60 AZN-dir. Mini-sayt ilə WhatsApp-a dərhal poçt düşə bilərsiniz. Baxmaq istəyirsinizsiz?
+   2. Salam! All Dent Dental Klinika haqqında baxdım, Нариманов, Şahin Mustafayev 27/204 axe establishmentsində xidmətləri (karies təcviyyəsi, profesionallı təmizləmə) 60 AZN-dir. Mini-sayt ilə WhatsApp-a dərhal poçt düşə bilərsiniz. Baxmaq istəyirsinizsiz?
+   3. Salam! City Dental haqqında baxdım, Хатаи, 4-cü Park axe establishmentsində xidmətləri (karies təcviyyəsi, profesionallı təmizləmə) 60 AZN-dir. Mini-sayt ilə WhatsApp-a dərhal poçt düşə bilərsiniz. Baxmaq istəyirsinizsiz?
+   4. Salam! DenSar haqqında baxdım, Хатаи, Məhəmməd Hadi axe establishmentsində xidmətləri (karies təcviyyəsi, profesionallı təmizləmə) 60 AZN-dir. Mini-sayt ilə WhatsApp-a dərhal poçt düşə bilərsiniz. Baxmaq istəyirsinizsiz?
+   5. Salam! Dental Care Clinic haqqında baxdım, Насими, İzzət Həmidov 3 axe establishmentsində xidmətləri (karies təcviyyəsi, profesionallı təmizləmə) 60 AZN-dir. Mini-sayt ilə WhatsApp-a dərhal poçt düşə bilərsiniz. Baxmaq istəyirsinizsiz?
+
+=== ALL CHECKS PASSED ===

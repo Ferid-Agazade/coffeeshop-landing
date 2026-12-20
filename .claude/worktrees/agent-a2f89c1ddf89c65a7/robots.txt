@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Crawl-delay: 5
+Sitemap: https://fincan.baku/sitemap.xml

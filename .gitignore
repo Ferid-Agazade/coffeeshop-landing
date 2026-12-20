@@ -1,0 +1,63 @@
+# Bot folder (source tracked, secrets/venvs ignored)
+bot/.env
+bot/__pycache__/
+bot/*.py[cod]
+bot/venv/
+bot/env/
+bot/.venv/
+
+node_modules/
+dist/
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Content Factory output
+content_factory/output/
+content_factory/assets/test_bg.mp4
+
+# YouTube API credentials
+youtube_credentials.json
+youtube_token.json
+content_factory/sessions/
+*.mp4
+
+# Ember & Bloom site media
+!/cherry-espresso.mp4
+!/iced-latte.mp4
+!/mocha.mp4
+!/matcha.mp4
+!/sites_workspace/ember-bloom/cherry-espresso.mp4
+!/sites_workspace/ember-bloom/iced-latte.mp4
+!/sites_workspace/ember-bloom/mocha.mp4
+!/sites_workspace/ember-bloom/matcha.mp4
+!/sites_workspace/ember-bloom-original/cherry-espresso.mp4
+!/sites_workspace/ember-bloom-original/iced-latte.mp4
+!/sites_workspace/ember-bloom-original/mocha.mp4
+!/sites_workspace/ember-bloom-original/matcha.mp4
+/.eb-check/masters60/
+/.eb-check/ember-current/
+
+# Data & cache
+data/
+tiktok_parsed.json
+**/__pycache__/
+__pycache__/
+
+

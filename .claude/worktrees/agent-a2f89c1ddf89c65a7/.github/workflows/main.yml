@@ -1,0 +1,285 @@
+﻿name: Morning Briefing + Video Generation
+
+on:
+  schedule:
+    - cron: '30 5 * * *'  # 05:30 UTC = 09:30 Baku
+  workflow_dispatch:
+
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt && pip install -U google-genai groq httpx edge-tts imageio-ffmpeg pillow
+          pip install -r bot/requirements.txt
+          # Install ffmpeg for video generation
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Generate Morning Briefing + Video & Send to Telegram
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+        run: |
+          python3 << 'PYEOF'
+          import os
+          import json
+          import urllib.request
+          import urllib.error
+          import asyncio
+          import sys
+
+          # Add project root to path
+          sys.path.insert(0, '.')
+
+          GROQ_API_KEY = os.environ["GROQ_API_KEY"]
+          TELEGRAM_BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
+          TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
+          TELEGRAM_CHANNEL_ID = os.environ.get("TELEGRAM_CHANNEL_ID", "")
+
+          API_URL = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}"
+
+          def tg_api(method, payload=None, files=None):
+              url = f"{API_URL}/{method}"
+              if files:
+                  # multipart form data for video upload
+                  # urllib.parse not needed
+                  boundary = "----WebKitFormBoundary7MA4YWxkTrZu0gW"
+                  body = b""
+                  for key, value in payload.items():
+                      body += f"--{boundary}\r\n".encode()
+                      body += f'Content-Disposition: form-data; name="{key}"\r\n\r\n'.encode()
+                      body += f"{value}\r\n".encode()
+                  for key, (filename, filedata, content_type) in files.items():
+                      body += f"--{boundary}\r\n".encode()
+                      body += f'Content-Disposition: form-data; name="{key}"; filename="{filename}"\r\n'.encode()
+                      body += f"Content-Type: {content_type}\r\n\r\n".encode()
+                      body += filedata
+                      body += b"\r\n"
+                  body += f"--{boundary}--\r\n".encode()
+                  req = urllib.request.Request(
+                      url,
+                      data=body,
+                      headers={"Content-Type": f"multipart/form-data; boundary={boundary}"}
+                  )
+              else:
+                  data = json.dumps(payload).encode("utf-8") if payload else None
+                  req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as resp:
+                      return json.loads(resp.read().decode("utf-8"))
+              except Exception as e:
+                  print(f"Telegram {method} failed: {e}")
+                  return {"ok": False, "error": str(e)}
+
+          def tg_send(text, parse_mode=None):
+              if not isinstance(text, str):
+                  text = str(text)
+              payload = {"chat_id": TELEGRAM_CHAT_ID, "text": text[:4000]}
+              if parse_mode:
+                  payload["parse_mode"] = parse_mode
+              result = tg_api("sendMessage", payload)
+              if parse_mode and not result.get("ok"):
+                  print(f"Telegram sendMessage failed with parse_mode={parse_mode}, retrying without...")
+                  payload.pop("parse_mode", None)
+                  result = tg_api("sendMessage", payload)
+              return result
+
+          def tg_send_video(video_path, caption="", parse_mode=None):
+              """Send video file to Telegram."""
+              try:
+                  with open(video_path, "rb") as f:
+                      video_data = f.read()
+                  files = {"video": (os.path.basename(video_path), video_data, "video/mp4")}
+                  payload = {"chat_id": TELEGRAM_CHAT_ID, "caption": caption[:1024]}
+                  if parse_mode:
+                      payload["parse_mode"] = parse_mode
+                  return tg_api("sendVideo", payload, files)
+              except Exception as e:
+                  print(f"Telegram sendVideo failed: {e}")
+                  return {"ok": False, "error": str(e)}
+
+          def extract_content(res):
+              if not isinstance(res, dict):
+                  raise ValueError(f"Groq response is not a dict: {type(res).__name__}")
+              choices = res.get("choices")
+              if not isinstance(choices, list) or not choices:
+                  raise ValueError(f"Groq response has no choices: {str(res)[:500]}")
+              first = choices[0]
+              message = first.get("message") if isinstance(first, dict) else None
+              content = message.get("content") if isinstance(message, dict) else None
+              if isinstance(content, list):
+                  parts = []
+                  for part in content:
+                      if isinstance(part, dict) and isinstance(part.get("text"), str):
+                          parts.append(part["text"])
+                      elif isinstance(part, str):
+                          parts.append(part)
+                  content = "".join(parts)
+              if not isinstance(content, str):
+                  raise ValueError(f"Groq content is not a string (got {type(content).__name__}): {repr(content)[:200]}")
+              if not content.strip():
+                  raise ValueError("Groq content is empty string")
+              return content
+
+          async def generate_full_content():
+              """Generate content using the full multi-AI pipeline."""
+              # Import the content factory modules
+              from content_factory.ai_router import get_router
+              from content_factory.video_builder import build_complete_video
+              import json as json_lib
+
+              router = get_router()
+
+              # 1. Analyze trends
+              print("📊 Analyzing trends...")
+              trends_result = await router.analyze_trends("AI automation tools for creators", "US/AU")
+              if not trends_result.success:
+                  return {"success": False, "error": f"Trends failed: {trends_result.error}"}
+              trends = trends_result.content
+
+              # 2. Write script
+              print("✍️ Writing script...")
+              script_result = await router.write_script(
+                  "Top 3 AI automation tools that save 10+ hours/week for content creators",
+                  platform="reels",
+                  duration_sec=30
+              )
+              if not script_result.success:
+                  return {"success": False, "error": f"Script failed: {script_result.error}"}
+
+              # 3. Anti-template pass
+              print("🧠 Anti-template pass...")
+              anti_result = await router.anti_template_pass(script_result.content, "script")
+              final_script = anti_result.content if anti_result.success else script_result.content
+
+              # 4. Viral metadata
+              print("📈 Generating viral metadata...")
+              meta_result = await router.generate_viral_metadata(final_script, "reels")
+              metadata = {"title": "AI Tools That Save 10+ Hrs/Week", "hashtags": ["#AI", "#Automation", "#Productivity"], "description": ""}
+              if meta_result.success:
+                  try:
+                      metadata = json_lib.loads(meta_result.content)
+                  except:
+                      pass
+
+              # 5. Build video
+              print("🎬 Building video...")
+              video_path = "output/daily_briefing.mp4"
+              os.makedirs("output", exist_ok=True)
+              video_result = await build_complete_video(final_script, video_path)
+
+              if not video_result.get("success"):
+                  return {"success": False, "error": f"Video build failed: {video_result.get('error')}"}
+
+              return {
+                  "success": True,
+                  "script": final_script,
+                  "metadata": metadata,
+                  "video_path": video_path,
+                  "trends": trends
+              }
+
+          # Run async generation
+          print("🚀 Starting full content generation pipeline...")
+          result = asyncio.run(generate_full_content())
+
+          if not result["success"]:
+              error_msg = f"❌ Generation failed: {result['error']}"
+              print(error_msg)
+              tg_send(f"🌅 УТРЕННИЙ БРИФИНГ (09:30 Баку)\n\n{error_msg}", parse_mode="Markdown")
+              sys.exit(1)
+
+          # Success - send results
+          print("✅ Content generated successfully!")
+
+          # Send text briefing
+          briefing_text = (
+              f"🌅 *УТРЕННИЙ БРИФИНГ (09:30 Баку)*\n\n"
+              f"📊 *Тренды:*\n{result['trends'][:1500]}\n\n"
+              f"🎬 *Скрипт для Reels:*\n{result['script'][:2000]}\n\n"
+              f"📈 *Метаданные:*\n"
+              f"Title: {result['metadata'].get('title', 'N/A')}\n"
+              f"Hashtags: {' '.join(result['metadata'].get('hashtags', []))}"
+          )
+          tg_send(briefing_text, parse_mode="Markdown")
+
+          # Send video with approval buttons
+          if os.path.exists(result["video_path"]):
+              print("📤 Sending video to Telegram...")
+              # Build approval keyboard
+              keyboard = {
+                  "inline_keyboard": [
+                      [
+                          {"text": "✅ Publish Everywhere", "callback_data": "approve_all_daily"},
+                          {"text": "📢 Only @aiflowlab101", "callback_data": "approve_channel_daily"},
+                      ],
+                      [
+                          {"text": "🔄 Regenerate Video", "callback_data": "regenerate_daily"},
+                          {"text": "⏭ Skip", "callback_data": "skip_daily"},
+                      ]
+                  ]
+              }
+
+              caption = (
+                  f"🎬 *Daily AI Briefing Video*\n\n"
+                  f"📝 {result['metadata'].get('title', 'AI Tools That Save 10+ Hrs/Week')}\n"
+                  f"🏷️ {' '.join(result['metadata'].get('hashtags', ['#AI', '#Automation']))}\n\n"
+                  f"Готово к публикации. Выберите действие:"
+              )
+
+              # Send video with keyboard
+              try:
+                  with open(result["video_path"], "rb") as f:
+                      video_data = f.read()
+                  files = {"video": (os.path.basename(result["video_path"]), video_data, "video/mp4")}
+                  payload = {
+                      "chat_id": TELEGRAM_CHAT_ID,
+                      "caption": caption,
+                      "parse_mode": "Markdown",
+                      "reply_markup": json.dumps(keyboard)
+                  }
+                  result_vid = tg_api("sendVideo", payload, files)
+                  print(f"Video send result: {result_vid}")
+              except Exception as e:
+                  print(f"Video send error: {e}")
+                  tg_send(f"⚠️ Video generated but failed to send: {e}", parse_mode="Markdown")
+          else:
+              print(f"Video file not found: {result['video_path']}")
+              tg_send("⚠️ Video file not found after generation", parse_mode="Markdown")
+
+          # Register bot commands
+          commands = [
+              {"command": "start", "description": "Запустить бота"},
+              {"command": "morning", "description": "Утренний брифинг"},
+              {"command": "agents", "description": "Список 12 агентов"},
+              {"command": "web", "description": "Web-агент"},
+              {"command": "reels", "description": "Reels/Shorts агент"},
+              {"command": "seo", "description": "SEO-аналитика"},
+              {"command": "auto", "description": "Автономный swarm"},
+              {"command": "model", "description": "Выбор модели ИИ"},
+              {"command": "gemini", "description": "Использовать Gemini"},
+              {"command": "claude", "description": "Использовать Claude"},
+              {"command": "groq", "description": "Использовать Groq"},
+              {"command": "gpt", "description": "Использовать GPT"},
+              {"command": "affiliate", "description": "Партнерский пост"},
+          ]
+          tg_api("setMyCommands", {"commands": commands})
+
+          print("✅ Done!")
+          PYEOF

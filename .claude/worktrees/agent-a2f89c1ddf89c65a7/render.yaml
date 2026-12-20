@@ -1,0 +1,25 @@
+# Render.com Blueprint for Coffeeshop Landing 24/7 Telegram Bot
+# One-click deploy: https://render.com/deploy?repo=https://github.com/ferid-aghazada/Coffeeshop-landing
+
+services:
+  - type: web
+    name: coffeeshop-telegram-bot
+    runtime: python
+    plan: free
+    region: frankfurt  # Closest to Baku
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "cd bot && python webhook_server.py"
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: PORT
+        value: "8000"
+      # Required secrets (set in Render Dashboard > Environment):
+      # - TELEGRAM_BOT_TOKEN
+      # - TELEGRAM_CHAT_ID (your user ID: 1646307627)
+      # - GROQ_API_KEY
+      # - WEBHOOK_URL (auto-set after first deploy: https://<service-name>.onrender.com)
+      - key: WEBHOOK_URL
+        sync: false  # Set manually after first deploy

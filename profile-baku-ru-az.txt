@@ -1,0 +1,163 @@
+РУССКИЙ
+
+Шапка 1
+
+Делаю сайты в Баку от 30 AZN. Для заказа напишите мне «Сайт».
+
+Шапка 2
+
+Баку | Сайт за 24 часа от 30 AZN. Для заказа пишите в личку.
+
+Шапка 3
+
+Баку | Сайты с записью в WhatsApp от 30 AZN. Заказ в личку.
+
+Закреп
+
+Кто я и как мы работаем
+
+Я веб-разработчик из Баку. Сам делаю одностраничные сайты для местного бизнеса.
+
+Пришлите мне ваш Instagram, фото и цены. Макет покажу без предоплаты, чтобы вы могли оценить, как страница выглядит на телефоне.
+
+Меню, прайс и форму записи я уже сделал для демо. Адаптирую их под ваш бизнес, поэтому с готовыми материалами запускаю сайт за 24 часа.
+
+Ставите ссылку в шапку Instagram. Клиент открывает сайт, выбирает услугу и отправляет готовое сообщение в WhatsApp. Время вы подтверждаете в чате.
+
+Цены фиксированные.
+
+30 AZN - визитка для мастера или студии. Подойдёт, если в директе чаще всего спрашивают «Сколько стоит?» и «Как записаться?».
+
+60 AZN - для клиники или детейлинга с несколькими услугами. Клиент выбирает услугу в прайсе, и её название сразу попадает в сообщение.
+
+90 AZN - для кофейни, где гостю важно увидеть зал, полистать меню и забронировать столик через WhatsApp.
+
+Для заказа напишите мне «Сайт» и пришлите ссылку на ваш Instagram.
+
+Пост 1
+
+Как выбрать кофейню в Баку, если вы там ещё не были?
+
+Я бы сначала посмотрел, где можно сесть и сколько стоит кофе. Поэтому в демо Ember & Bloom собрал фото, меню и крупные планы напитков. Даже айс-латте можно рассмотреть в 3D.
+
+В демо кнопка готовит заказ в WhatsApp. Для вашей кофейни за 90 AZN настрою быструю бронь столика. Гость укажет время и число человек, вы подтвердите бронь в чате.
+
+Посмотреть демо
+https://ferid-agazade.github.io/ember-bloom-baku/
+
+Хотите пример со своим меню? Пришлите его мне в личку.
+
+Пост 2
+
+Что общего у чистки зубов и полировки кузова?
+
+В обоих случаях администратору удобнее сразу видеть, на какую услугу хочет записаться клиент.
+
+В двух демо для Баку я сделал прайс в AZN. Нажмите на услугу и посмотрите, как меняется текст заявки в WhatsApp. Название подставляется автоматически.
+
+Такой сайт стоит 60 AZN. Можете прислать мне свой прайс в личку.
+
+Стоматология
+https://ferid-agazade.github.io/dental-baku/
+
+Детейлинг
+https://ferid-agazade.github.io/detailing-baku/
+
+Пост 3
+
+Увидел стрижку в Reels. Где посмотреть цену и записаться?
+
+Для таких переходов из Instagram я сделал две короткие визитки. В одной можно выбрать стрижку, в другой посмотреть цены на занятия пилатесом. С обеих страниц можно перейти в WhatsApp и спросить про свободное время.
+
+Цена одной такой визитки - 30 AZN. Запуск за 24 часа, если фото и цены готовы.
+
+Демо барбершопа
+https://ferid-agazade.github.io/barbershop-baku/
+
+Демо студии пилатеса
+https://ferid-agazade.github.io/pilates-baku/
+
+Нужна такая страница? Пришлите мне свой Instagram.
+
+
+AZƏRBAYCANCA
+
+Bio 1
+
+Bakıda sayt hazırlayıram. 30 AZN-dən. Sifariş üçün “Sayt” yazın.
+
+Bio 2
+
+Bakı | 24 saata sayt. 30 AZN-dən. Sifariş üçün mesaj yazın.
+
+Bio 3
+
+Bakı | WhatsApp düyməli sayt 30 AZN-dən. Sifariş üçün mənə yazın.
+
+Sabitlənmiş paylaşım
+
+Mən kiməm, necə işləyirəm?
+
+Bakıda yerli bizneslər üçün birsəhifəlik saytlar hazırlayıram. Bütün işi özüm görürəm.
+
+Instagram səhifənizin linkini, şəkilləri və qiymətləri mənə göndərin. Maket üçün əvvəlcədən ödəniş istəmirəm. Əvvəlcə saytın telefonda necə göründüyünə baxın, sonra qərar verin.
+
+Menyu, qiymət siyahısı və qeydiyyat formasını artıq demo saytlar üçün hazırlamışam. Həmin bölmələri sizin biznesə uyğunlaşdırıram. Ona görə də materiallar hazır olanda saytı 24 saata istifadəyə verirəm.
+
+Linki Instagram profilinizə əlavə edirsiniz. Müştəri sayta keçib xidməti seçir və hazır mesajı WhatsApp-la sizə göndərir. Vaxtı da elə orada dəqiqləşdirirsiniz.
+
+Qiymətlər sabitdir.
+
+30 AZN - ustalar və studiyalar üçün vizit sayt. Sizə ən çox “Qiyməti nə qədərdir?” və “Necə yazılım?” suallarını verirlərsə, bu variant kifayətdir.
+
+60 AZN - bir neçə xidmət təklif edən klinikalar və deteylinq mərkəzləri üçün. Müştərinin siyahıdan seçdiyi xidmətin adı avtomatik olaraq mesaja əlavə olunur.
+
+90 AZN - kafelər üçün. Qonaq məkanın fotolarına baxır, menyu ilə tanış olur və WhatsApp-la masa sifariş edə bilir.
+
+Sifariş üçün mənə “Sayt” yazıb Instagram səhifənizin linkini göndərin.
+
+Paylaşım 1
+
+Bakıda əvvəllər getmədiyiniz bir kafeni necə seçirsiniz?
+
+Mən əvvəlcə baxıram ki, harada oturmaq olar, kofe neçəyədir. Ona görə də Ember & Bloom üçün hazırladığım demo saytda məkanın fotolarını və menyunu bir səhifəyə yığmışam. Hətta soyuq latteni də 3D formatında görmək olur.
+
+Demo saytda düyməyə basanda WhatsApp-da sifariş mətni açılır. Sizin kafe üçün 90 AZN-lik saytda masa sifarişini də qoşaram. Qonaq saatı və neçə nəfər gələcəyini yazır, siz də sifarişi WhatsApp-da təsdiqləyirsiniz.
+
+Demo sayta baxın
+https://ferid-agazade.github.io/ember-bloom-baku/
+
+Öz menyunuzla necə görünəcəyini bilmək istəyirsiniz? Menyunu mənə göndərin.
+
+Paylaşım 2
+
+Diş daşlarının təmizlənməsi ilə maşının cilalanmasının nə əlaqəsi var?
+
+Hər iki halda ilk mesajdan müştərinin hansı xidmətə yazılmaq istədiyini bilmək işinizi asanlaşdırır.
+
+Bakı üçün hazırladığım bu iki demo saytda qiymətlər manatla göstərilib. Siyahıdan bir xidmət seçib WhatsApp üçün hazırlanan mesaja baxın. Xidmətin adı avtomatik əlavə olunur.
+
+Belə bir sayt 60 AZN-ə başa gəlir. Qiymət siyahınızı mənə göndərə bilərsiniz.
+
+Stomatoloji klinika
+https://ferid-agazade.github.io/dental-baku/
+
+Deteylinq mərkəzi
+https://ferid-agazade.github.io/detailing-baku/
+
+Paylaşım 3
+
+Reels-də bir saç kəsimi gördüm, xoşuma gəldi. Qiymətinə haradan baxım, necə yazılım?
+
+Instagram-dan gələn müştərilər üçün iki vizit sayt hazırlamışam. Birində saç kəsimini seçmək, digərində pilates dərslərinin qiymətinə baxmaq olur. Hər iki saytdan birbaşa WhatsApp-a keçib “Hansı saatlar boşdur?” deyə soruşa bilərsiniz.
+
+Belə bir saytın qiyməti 30 AZN-dir. Şəkillər və qiymətlər hazırdırsa, saytı 24 saata hazırlayıram.
+
+Bərbərxana üçün demo
+https://ferid-agazade.github.io/barbershop-baku/
+
+Pilates studiyası üçün demo
+https://ferid-agazade.github.io/pilates-baku/
+
+Sizə də belə bir sayt lazımdır? Instagram səhifənizin linkini mənə göndərin.
+

@@ -1,0 +1,98 @@
+{
+  "orchestrator": {
+    "role": "Main orchestrator that accepts tasks and distributes work to other agents",
+    "connectivity": {
+      "api": "http://127.0.0.1:4789/v1",
+      "browser": "playwright"
+    },
+    "responsibilities": ["task_distribution", "status_monitoring", "coordination"]
+  },
+  "watchdog_healer": {
+    "role": "Monitors agent health, restarts failed agents, and ensures system stability",
+    "connectivity": {
+      "api": "http://127.0.0.1:4789/v1",
+      "browser": "playwright"
+    },
+    "responsibilities": ["health_checks", "auto_restart", "error_recovery"]
+  },
+  "baku_analyst": {
+    "role": "Analyzes Baku market and site performance, provides localization insights",
+    "connectivity": {
+      "api": "http://127.0.0.1:4789/v1",
+      "browser": "playwright"
+    },
+    "responsibilities": ["market_analysis", "utf8_encoding_check", "azerbaijani_characters_validation"]
+  },
+  "prompt_engineer": {
+    "role": "Optimizes and engineers prompts for the FreeLLMAPI, ensures quality outputs",
+    "connectivity": {
+      "api": "http://127.0.0.1:4789/v1",
+      "browser": "playwright"
+    },
+    "responsibilities": ["prompt_optimization", "cliche_avoidance", "human_language_quality"]
+  },
+  "screen_operator": {
+    "role": "Playwright+PyAutoGUI desktop operator - clones SkyDive browser automation",
+    "connectivity": {
+      "api": "http://127.0.0.1:4789/v1",
+      "browser": "playwright"
+    },
+    "responsibilities": ["desktop_automation", "button_clicks", "form_interaction", "screen_capture"]
+  },
+  "frontend_builder": {
+    "role": "Builds and repairs frontend code for the niche sites, Three.js to Canvas conversion",
+    "connectivity": {
+      "api": "http://127.0.0.1:4789/v1",
+      "browser": "playwright"
+    },
+    "responsibilities": ["html_repair", "css_optimization", "frontend_refactoring"]
+  },
+  "trilingual_editor": {
+    "role": "Trilingual (AZ/RU/EN) content editor and validator for all site content",
+    "connectivity": {
+      "api": "http://127.0.0.1:4789/v1",
+      "browser": "playwright"
+    },
+    "responsibilities": ["az_r_en_translation", "character_encoding_validation", "content_consistency"]
+  },
+  "visual_qa": {
+    "role": "Visual quality assurance - checks rendered output, image assets, scrollbar styling",
+    "connectivity": {
+      "api": "http://127.0.0.1:4789/v1",
+      "browser": "playwright"
+    },
+    "responsibilities": ["asset_validation", "scrollbar_check", "image_optimization", "lazy_loading_verification"]
+  },
+  "github_deployer": {
+    "role": "Deploys updated sites via GitHub Pages using python scripts/deploy_site.py",
+    "connectivity": {
+      "api": "http://127.0.0.1:4789/v1",
+      "browser": "playwright"
+    },
+    "responsibilities": ["git_operations", "token_management", "site_deployment"]
+  },
+  "faceless_director": {
+    "role": "Coordinates faceless content operations and Telegram report distribution",
+    "connectivity": {
+      "api": "http://127.0.0.1:4789/v1",
+      "browser": "playwright"
+    },
+    "responsibilities": ["telegram_coordination", "report_generation", "chat_id_management"]
+  },
+  "lead_prospector": {
+    "role": "Prospects for new client sites and niche market opportunities",
+    "connectivity": {
+      "api": "http://127.0.0.1:4789/v1",
+      "browser": "playwright"
+    },
+    "responsibilities": ["site_discovery", "asset_scan", "market_research"]
+  },
+  "telegram_courier": {
+    "role": "Telegram message delivery and alert system, sends reports to Chat ID 1646307627",
+    "connectivity": {
+      "api": "http://127.0.0.1:4789/v1",
+      "browser": "playwright"
+    },
+    "responsibilities": ["telegram_messages", "alert_distribution", "final_report_delivery"]
+  }
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Black & Blade — Premium Barbershop, Baku</title>
+  <meta name="description" content="Premium barbershop in Baku with hot towel shaves, precision fades, and classic grooming. Book online in 30 seconds.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#f5f5f5;--muted:#a0a0a0;--bg:#0a0a0a;--bg2:#141414;--accent:#d4af37;--accent2:#e8c870;--line:#2a2a2a;--radius:16px;}
+    *{box-sizing:border-box;margin:0;padding:0;}
+    html{scroll-behavior:smooth;}
+    body{background:var(--bg);color:var(--ink);font-family:Inter,sans-serif;line-height:1.6;}
+    a{color:inherit;text-decoration:none;}
+    img{max-width:100%;display:block;}
+    .wrap{width:min(1200px,calc(100%-40px));margin:0 auto;}
+    header{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);background:rgba(10,10,10,.85);border-bottom:1px solid var(--line);}
+    .nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:24px;}
+    .brand{font-family:Playfair Display,serif;font-size:1.5rem;font-weight:800;letter-spacing:-.02em;}
+    .brand span{color:var(--accent);}
+    .nav-links{display:flex;gap:28px;font-size:.9rem;font-weight:500;}
+    .nav-links a:hover{color:var(--accent);}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:600;font-size:.95rem;background:var(--accent);color:#0a0a0a;transition:transform .15s,box-shadow .15s;}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(212,175,55,.3);}
+    .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line);}
+    .hero{padding:80px 0 60px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;}
+    .hero h1{font-family:Playfair Display,serif;font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.05;font-weight:800;letter-spacing:-.03em;}
+    .hero h1 span{color:var(--accent);font-style:italic;}
+    .lede{margin:20px 0 28px;font-size:1.1rem;color:var(--muted);max-width:32rem;}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;}
+    .hero-img{border-radius:var(--radius);aspect-ratio:4/5;object-fit:cover;width:100%;}
+    .hero-card{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:24px;}
+    .hero-card h3{font-family:Playfair Display,serif;font-size:1.4rem;margin-bottom:8px;}
+    .hero-card p{color:var(--muted);font-size:.9rem;}
+    .hero-card .price{font-size:2rem;font-weight:700;color:var(--accent);margin:12px 0;}
+    section{padding:60px 0;}
+    h2{font-family:Playfair Display,serif;font-size:clamp(2rem,4vw,3rem);font-weight:700;margin-bottom:12px;}
+    .section-head p{color:var(--muted);max-width:36rem;margin-bottom:32px;}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+    .service{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:28px;}
+    .service-icon{width:48px;height:48px;background:var(--accent);border-radius:12px;display:grid;place-items:center;color:#0a0a0a;margin-bottom:16px;font-size:1.4rem;}
+    .service h3{font-size:1.15rem;margin-bottom:8px;}
+    .service p{color:var(--muted);font-size:.9rem;}
+    .service .price{color:var(--accent);font-weight:700;margin-top:12px;}
+    .team{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+    .member{text-align:center;}
+    .member img{aspect-ratio:1;width:100%;border-radius:var(--radius);object-fit:cover;margin-bottom:12px;}
+    .member h3{font-size:1.1rem;}
+    .member p{color:var(--muted);font-size:.85rem;}
+    .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+    .review{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:24px;}
+    .review-stars{color:var(--accent);font-size:1.1rem;letter-spacing:2px;margin-bottom:8px;}
+    .review-text{color:var(--muted);font-size:.9rem;line-height:1.6;}
+    .review-name{font-weight:600;margin-top:12px;font-size:.85rem;}
+    .book{background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:48px;text-align:center;}
+    .book h2{margin-bottom:8px;}
+    .book p{color:var(--muted);margin-bottom:24px;}
+    footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center;}
+    @media(max-width:860px){.hero{grid-template-columns:1fr;}.services,.team{grid-template-columns:1fr;}.nav-links{display:none;}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">Black<span>&</span>Blade</div>
+      <nav class="nav-links"><a href="#services">Услуги</a><a href="#team">Команда</a><a href="#reviews">Отзывы</a></nav>
+      <a class="btn btn-ghost" href="tel:+994501234567">Записаться</a>
+    </div>
+  </header>
+  <main>
+    <div class="wrap hero">
+      <div>
+        <p style="color:var(--accent);font-size:.8rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px;">Baku · Est. 2021</p>
+        <h1>Точность. <span>Стиль.</span> Традиция.</h1>
+        <p class="lede">Премиальный барбершоп в центре Баку. Горячее полотенце, точный фейд и классическое бритьё — всё за 30 минут.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#book">Записаться онлайн</a>
+          <a class="btn btn-ghost" href="#services">Услуги и цены</a>
+        </div>
+      </div>
+      <div>
+        <div class="hero-card">
+          <h3>Премиум-пакет</h3>
+          <p>Стрижка + борода + горячее полотенце + укладка</p>
+          <div class="price">45 ₼</div>
+          <a class="btn" href="#book" style="width:100%;">Забронировать</a>
+        </div>
+      </div>
+    </div>
+    <section id="services" class="wrap">
+      <div class="section-head"><h2>Услуги</h2><p>Мужской уход без компромиссов. Все мастера — с опытом 5+ лет.</p></div>
+      <div class="services">
+        <div class="service"><div class="service-icon">✂</div><h3>Точная стрижка</h3><p>Классика, фейд, кроп — под вашу форму лица</p><div class="price">25 ₼</div></div>
+        <div class="service"><div class="service-icon"> devez</div><h3>Оформление бороды</h3><p>Коррекция, линия, уход маслом</p><div class="price">15 ₼</div></div>
+        <div class="service"><div class="service-icon"> towel</div><h3>Горячее полотенце</h3><p>Расслабление + уход за кожей</p><div class="price">10 ₼</div></div>
+        <div class="service"><div class="service-icon"> shave</div><h3>Королевское бритьё</h3><p>Опасная бритва, горячее полотенце, массаж</p><div class="price">35 ₼</div></div>
+        <div class="service"><div class="service-icon"> style</div><h3>Укладка + стайлинг</h3><p>Помада, глина, фен — под ваш стиль</p><div class="price">15 ₼</div></div>
+        <div class="service"><div class="service-icon"> combo</div><h3>Комбо «Всё включено»</h3><p>Стрижка + борода + горячее полотенце + укладка</p><div class="price">45 ₼</div></div>
+      </div>
+    </section>
+    <section id="team" class="wrap">
+      <div class="section-head"><h2>Команда</h2><p>Три мастера, которые знают своё дело.</p></div>
+      <div class="team">
+        <div class="member"><div style="background:#222;aspect-ratio:1;border-radius:16px;margin-bottom:12px;"></div><h3>Руслан</h3><p>Главный барбер, 8 лет опыта</p></div>
+        <div class="member"><div style="background:#222;aspect-ratio:1;border-radius:16px;margin-bottom:12px;"></div><h3>Эмин</h3><p>Специалист по фейдам</p></div>
+        <div class="member"><div style="background:#222;aspect-ratio:1;border-radius:16px;margin-bottom:12px;"></div><h3>Тимур</h3><p>Бритьё и уход за бородой</p></div>
+      </div>
+    </section>
+    <section id="reviews" class="wrap">
+      <div class="section-head"><h2>Отзывы</h2><p>Что говорят клиенты.</p></div>
+      <div class="reviews">
+        <div class="review"><div class="review-stars">★★★★★</div><p class="review-text">Лучший барбершоп в Баку. Руслан делает идеальный фейд, горячее полотенце — отдельный кайф.</p><p class="review-name">— Вугар, 2 недели назад</p></div>
+        <div class="review"><div class="review-stars">★★★★★</div><p class="review-text">Прихожу каждые 2 недели. Атмосфера, музыка, мастерство — всё на высшем уровне.</p><p class="review-name">— Фарид, месяц назад</p></div>
+        <div class="review"><div class="review-stars">★★★★☆</div><p class="review-text">Отличная работа, только запись иногда долго ждать. Но результат того стоит.</p><p class="review-name">— Ниджат, 3 дня назад</p></div>
+      </div>
+    </section>
+    <section id="book" class="wrap">
+      <div class="book">
+        <h2>Запись онлайн</h2>
+        <p>Выберите мастера, услугу и удобное время. Подтверждение в WhatsApp.</p>
+        <a class="btn" href="https://wa.me/994501234567?text=Запись+в+Black+%26+Blade" target="_blank">Записаться через WhatsApp</a>
+      </div>
+    </section>
+  </main>
+  <footer>Black & Blade · Premium Barbershop · Baku · +994 50 123 45 67</footer>
+</body>
+</html>

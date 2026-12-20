@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Детейлинг автомобилей в Баку | Atelier Detail</title>
+<meta name="description" content="Полировка кузова, химчистка салона, керамическое покрытие и защитная плёнка в Баку. Услуги, цены и запись в WhatsApp.">
+<link rel="canonical" href="https://ferid-agazade.github.io/ember-bloom-baku/detailing-baku/">
+<meta property="og:title" content="Детейлинг автомобилей в Баку | Atelier Detail">
+<meta property="og:description" content="Полировка кузова, химчистка салона, керамическое покрытие и защитная плёнка в Баку. Услуги, цены и запись в WhatsApp.">
+<meta property="og:image" content="https://ferid-agazade.github.io/ember-bloom-baku/detailing-baku/assets/hero.webp">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ferid-agazade.github.io/ember-bloom-baku/detailing-baku/">
+<link rel="icon" href="./assets/icon.svg">
+<style>
+@font-face{font-family:'Manrope';src:url(./assets/manrope-latin-wght-normal.woff2) format('woff2');font-weight:200 800;font-display:swap;}
+@font-face{font-family:'Manrope';src:url(./assets/manrope-cyrillic-wght-normal.woff2) format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+0400-045F,U+2116;}
+@font-face{font-family:'Cormorant Garamond';src:url(./assets/cormorant-garamond-latin-wght-normal.woff2) format('woff2');font-weight:300 700;font-display:swap;}
+@font-face{font-family:'Cormorant Garamond';src:url(./assets/cormorant-garamond-cyrillic-wght-normal.woff2) format('woff2');font-weight:300 700;font-display:swap;unicode-range:U+0400-045F,U+2116;}
+:root{--bg:#F8F6F1;--text:#202D29;--accent:#245548;--muted:#62706A;--line:rgba(32,45,41,.16);--white:#FFFFFF;--radius:20px;--container:1280px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:22px}
+body{margin:auto;width:min(calc(100% - 40px),var(--container));background:var(--bg);color:var(--text);font:400 clamp(15px,1.24vw,18px)/1.6 Manrope,Arial,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+a,button{color:inherit;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;min-height:44px}
+button,input,select{font:inherit;background:none;border:0;padding:0}
+:focus-visible{outline:3px solid #976137;outline-offset:3px}
+h1,h2,h3,.brand{font:500 40px/1 'Cormorant Garamond',Georgia,serif;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,11.7vw,54px);letter-spacing:-.035em}
+h2{font-size:clamp(34px,9.5vw,42px);margin-bottom:24px;letter-spacing:-.025em}
+.brand{font-size:clamp(28px,2.4vw,34px);font-weight:600;letter-spacing:-.04em}
+header,nav,footer div{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 16px}
+header{padding:10px 0;border-bottom:1px solid var(--line)}
+nav{font-size:14px;font-weight:600;gap:12px}
+a:hover,button.row:hover{color:var(--accent);text-decoration:underline;text-underline-offset:5px}
+.hero,.split{display:grid;align-items:center;gap:30px}
+.hero{padding-top:36px;min-height:calc(100svh - 100px);grid-template-rows:auto minmax(300px,1fr)}
+img{display:block;width:100%;height:100%;min-height:0;object-fit:cover;object-position:center;border-radius:var(--radius)}
+.hero img{max-height:110vw}
+p{margin:18px 0;color:var(--muted);max-width:50ch}
+.facts{font-size:.94em;margin:22px 0;list-style:none;padding:0;display:flex;gap:16px;flex-wrap:wrap}
+.fact-plaque{border:1px solid var(--line);padding:10px 14px;border-radius:10px;font-size:13px;font-weight:500}
+li{padding:4px 0 4px 18px;position:relative}
+li:before{content:'';position:absolute;left:0;top:1em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.cta{background:var(--accent);color:white;justify-content:center;gap:12px;border-radius:32px;font-size:15px;font-weight:600;min-height:54px;padding:12px 20px;max-width:100%;text-align:center}
+.cta:hover{background:var(--text);color:white;text-decoration:none}
+section+section,footer{margin-top:var(--space)}
+.row{display:flex;align-items:center;width:100%;gap:12px;justify-content:space-between;border-top:1px solid var(--line);padding:16px 0;text-align:left;font-weight:500;line-height:1.45}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row b{white-space:nowrap;font-weight:600;color:var(--accent)}
+small,footer{font-size:14px;color:var(--muted)}
+footer{padding:28px 0;border-top:1px solid var(--line)}
+footer strong{font-weight:600;color:var(--text)}
+footer small{display:block;margin-top:10px}
+@media(min-width:760px){
+ body{width:min(90%,var(--container))}
+ header{padding:20px 0}
+ nav{gap:32px}
+ h2{font-size:clamp(44px,4.2vw,60px);margin-bottom:36px}
+ .hero,.split{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:5vw}
+ .hero{padding-top:48px;min-height:calc(100svh - 130px)}
+ .hero img,.split img{height:100%;max-height:none;min-height:420px;position:relative;contain:size}
+ .cta{padding:14px 28px;font-size:16px}
+ .row{font-size:clamp(17px,1.5vw,22px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{--space:76px}
+@media(max-width:570px){nav{width:100%;font-size:14px}header{justify-content:center;padding-bottom:2px}}
+button.row{min-height:74px}
+button.row b:after{content:' ↗';font-weight:400}
+button.row:hover{background:#edf0e9;text-decoration:none}
+#about img{height:auto;aspect-ratio:1.25}
+article{border-top:1px solid var(--line);padding-top:19px;display:grid;grid-template-columns:36px 1fr}
+article span{color:var(--accent);font-size:14px;padding-top:5px}
+h3{font-size:clamp(26px,2.2vw,34px);font-weight:600}
+article p{grid-column:2;margin:10px 0 20px;font-size:.95em}
+#booking{background:white;border-radius:20px;padding:clamp(16px,4vw,64px);align-items:start}
+label,input,select{display:block;width:100%;font-size:16px;color:var(--text)}
+label{font-weight:600}
+input,select{border:1px solid #89948f;border-radius:10px;padding:12px;margin-top:6px;min-height:52px}
+select{white-space:normal}
+form{min-width:0}
+form small{display:block;margin:4px 0 14px;color:#963727}
+form .cta{width:100%}
+#preview{border-top:1px solid var(--line);margin-top:24px}
+#message{white-space:pre-wrap;overflow-wrap:anywhere;user-select:all;color:var(--text)}
+#copy{color:var(--accent);text-decoration:underline}
+@media(min-width:760px){
+ body{--space:clamp(100px,9vw,140px)}
+ h1{font-size:clamp(54px,6.25vw,92px)}
+ button.row{min-height:92px}
+ #about img{height:100%;aspect-ratio:auto}
+ #services{max-width:1040px;margin-inline:auto}
+}
+@media(max-width:374px){#booking{margin-inline:-12px}.cta{padding-inline:12px}}
+.hero img{object-position:41% center}
+@media(min-width:900px){
+ .hero{grid-template-columns:42% 1fr;gap:4vw}
+ h1{font-size:clamp(68px,6vw,88px);line-height:1.03}
+ #services{display:grid;grid-template-columns:30% 1fr;max-width:none;column-gap:5%}
+ #services p{grid-column:2}
+ #about img{order:2;object-position:60% center}
+}
+</style>
+</head>
+<body>
+<header><span class="brand">Atelier Detail</span>
+<nav><a href="#services">Услуги и цены</a><a href="#about">О студии</a><a href="#booking">Записаться</a></nav></header>
+<main>
+<section class="hero">
+<div><h1>Детейлинг и защита кузова в Баку</h1>
+<div class="facts">
+<div class="fact-plaque">Запуск за 24 часа</div>
+<div class="fact-plaque">0 ₼/мес за хостинг</div>
+<div class="fact-plaque">Заказы в WhatsApp</div>
+</div>
+<a class="cta" href="#booking">Записаться в WhatsApp ↗</a></div>
+<img src="./assets/hero.webp" width="1600" height="698" alt="Мастер полирует капот синего автомобиля" fetchpriority="high">
+</section>
+<section id="services">
+<h2>Услуги и цены</h2>
+<div class="menu">
+<button class="row"><span>Комплексная мойка кузова и салона</span><b>от 40 AZN</b></button>
+<button class="row"><span>Глубокая химчистка салона</span><b>от 150 AZN</b></button>
+<button class="row"><span>Восстановительная полировка кузова</span><b>от 200 AZN</b></button>
+<button class="row"><span>Нанесение керамического покрытия</span><b>от 300 AZN</b></button>
+<button class="row"><span>Оклейка зон риска антигравийной плёнкой</span><b>от 600 AZN</b></button>
+<button class="row"><span>Полировка фар и защита</span><b>от 60 AZN</b></button>
+</div>
+<p>Точную стоимость мастер назовёт после осмотра кузова.</p>
+</section>
+<section class="split" id="about">
+<img src="./assets/studio.webp" width="1800" height="1012" alt="Чистка приборной панели мягкой кистью" loading="lazy">
+<div><h2>О студии</h2><p>Перед началом работ осматриваем автомобиль, проверяем состояние покрытия и обсуждаем, какой результат вы хотите получить.</p>
+<article><span>01</span><h3>Закрытый сухой бокс</h3><p>Работаем при направленном освещении, чтобы видеть мелкие царапины и следы полировки.</p></article>
+<article><span>02</span><h3>Бережный уход</h3><p>Подбираем составы с учётом состояния лака, кожи и других материалов салона.</p></article>
+<article><span>03</span><h3>Цена и сроки заранее</h3><p>До начала работ согласовываем стоимость и время, когда можно забрать машину.</p></article>
+</div></section>
+<section class="split" id="booking">
+<div><h2>Когда вам удобно пригнать авто?</h2><p>Выберите услугу и удобное время. Мастер подтвердит запись в WhatsApp.</p></div>
+<form id="form" novalidate>
+<label for="name">Ваше имя</label>
+<input id="name" required autocomplete="given-name" placeholder="Например, Эльвин" aria-describedby="nameError" data-error="Введите имя.">
+<small id="nameError" role="alert"></small>
+<label for="service">Услуга</label>
+<select id="service" required aria-describedby="serviceError" data-error="Выберите услугу."><option value="">Выберите услугу</option></select>
+<small id="serviceError" role="alert"></small>
+<label for="time">Удобное время</label>
+<input id="time" required placeholder="Например, в субботу после 14:00" aria-describedby="timeError" data-error="Укажите удобное время.">
+<small id="timeError" role="alert"></small>
+<button id="submit" class="cta">Продолжить в WhatsApp ↗</button>
+<div id="preview" hidden>
+<p>Демонстрационный режим. Номер WhatsApp пока не подключён.</p>
+<p id="message" aria-live="polite"></p>
+<button id="copy" type="button">Скопировать сообщение</button>
+<div id="status" role="status"></div></div>
+</form></section>
+</main>
+<footer><div><strong>Atelier Detail · Баку</strong><span>WhatsApp: <span id="phone"></span></span><span>© 2026 Atelier Detail</span></div>
+<small>Демонстрационный сайт. Услуги и цены приведены в качестве примера.</small></footer>
+<script>
+const WHATSAPP_PHONE = '+994XXXXXXXXX';
+const connected = /^\+994\d{9}$/.test(WHATSAPP_PHONE);
+function openChat(text) {
+  window.open('https://wa.me/' + WHATSAPP_PHONE.slice(1) + '?text=' + encodeURIComponent(text), '_blank', 'noopener,noreferrer');
+}
+const $ = id => document.getElementById(id);
+$('phone').textContent = WHATSAPP_PHONE;
+const fields = [$('name'), $('service'), $('time')];
+const rows = document.querySelectorAll('.row');
+rows.forEach(row => {
+  const title = row.querySelector('span').textContent;
+  $('service').add(new Option(title + ' · ' + row.querySelector('b').textContent, title));
+  row.onclick = () => {
+    $('service').value = title;
+    update();
+    $('booking').scrollIntoView();
+    (fields.find(field => !field.value.trim()) || $('submit')).focus({preventScroll:true});
+  };
+});
+function validate(field) {
+  const valid = !!field.value.trim();
+  field.setAttribute('aria-invalid', !valid);
+  $(field.id+'Error').textContent = valid ? '' : field.dataset.error;
+  return valid;
+}
+function message() {
+  const [name, service, time] = fields.map(field => field.value.trim());
+  return `Здравствуйте! Хочу записаться в Atelier Detail.
+Имя: ${name}
+Услуга: ${service}
+Удобное время: ${time}
+Подскажите, пожалуйста, свободно ли это время?`;
+}
+function update(){
+  fields.forEach(field => {
+    if(field.getAttribute('aria-invalid') === 'true') validate(field);
+  });
+  $('status').textContent = '';
+  $('message').textContent = message();
+  $('copy').disabled = fields.some(field => !field.value.trim());
+}
+$('form').oninput = update;
+$('form').onsubmit = event => {
+  event.preventDefault();
+  const errors = fields.filter(field => !validate(field));
+  if(errors.length) return errors[0].focus();
+  if(connected) return openChat(message());
+  update();
+  $('preview').hidden = false;
+  $('preview').scrollIntoView({block:'nearest'});
+};
+$('copy').onclick = async () => {
+  const value = message();
+  try {
+    await navigator.clipboard.writeText(value);
+  } catch {
+    const selection = window.getSelection();
+    selection.selectAllChildren($('message'));
+    try {
+      if(!document.execCommand('copy')) throw Error();
+    } catch {
+      $('status').textContent = 'Выделите и скопируйте текст вручную.';
+      return;
+    }
+  }
+  if(value === message()) $('status').textContent = 'Сообщение скопировано';
+};
+</script>
+</body>
+</html>

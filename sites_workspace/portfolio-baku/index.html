@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BakuSites | Сайты для бизнеса в Баку от 30 ₼</title>
+  <meta name="description" content="Посмотрите 6 сайтов для бизнеса в Баку, оцените выручку и соберите заявку на сайт от 30 ₼ в WhatsApp.">
+  <meta name="theme-color" content="#faf9f6">
+  <meta property="og:title" content="BakuSites | Bakıda biznes üçün saytlar">
+  <meta property="og:description" content="6 hazır nümunə. Saytların qiyməti 30 ₼-dən başlayır. AZ / RU / EN">
+  <meta property="og:image" content="https://ferid-agazade.github.io/portfolio-baku/assets/coffee.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ff591e' d='M0 35 12 5h8L8 35zm11 0L23 5h8L19 35zm11 0 10-25 5 12-5 13z'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js?v=portfolio-currency"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      copy.premium = 'Кофейня с меню|Menyulu kafe|Café with menu';
+      copy.whatsappOrders = 'Заказы в WhatsApp|WhatsApp ilə sifarişlər|Orders via WhatsApp';
+      document.querySelector('.facts span:last-child').dataset.t = 'whatsappOrders';
+      render();
+    });
+  </script>
+<style>
+#currency{width:auto;display:inline-block;margin:0;padding:7px 4px;border:1px solid #8887;border-radius:9px;font:600 13px system-ui;background:transparent;color:inherit;cursor:pointer}
+#currency option{background:white;color:#151519}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:22px;max-width:525px}
+.facts span{display:grid;align-content:center;min-height:66px;padding:10px 8px;border-radius:12px;font:600 clamp(12px,1vw,14px)/1.35 system-ui;text-align:center;text-wrap:balance;background:#222326;color:white}
+.facts span:nth-child(2){background:#ffe2cb;color:#32190e}
+.agency .facts span{background:#31282f;color:#fff0eb;border:1px solid #634044}
+.agency .facts span:nth-child(2){background:#ffaba1;color:#211616}
+.agency .hero img{object-position:30% center}
+.agency .eyebrow{letter-spacing:.03em;text-transform:none}
+@media(max-width:1150px){.bar .header-order{display:none}}
+@media(max-width:740px){
+header.wrap,.bar{gap:6px!important}.langs{gap:4px!important}.langs button{font-size:12px!important;padding:6px 2px!important;min-width:22px!important}
+#currency{font-size:11px;padding:6px 0;max-width:68px}
+.bar .brand{font-size:18px}.bar .brand svg{width:23px}.bar #menu{width:26px}
+.facts span{padding:9px 4px;font-size:11px}.agency .brand{font-size:15px}
+}
+@media(max-width:370px){.bar .brand svg{display:none}.agency .brand{letter-spacing:0}.facts{gap:4px}}
+</style></head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="M0 35 12 5h8L8 35zm11 0L23 5h8L19 35zm11 0 10-25 5 12-5 13z"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 12h.1M12 12h.1M16 12h.1M8 16h.1M12 16h.1M16 16h.1"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="m3 21 1.5-5A9.5 9.5 0 1 1 8 19.8Z"/><path fill="currentColor" stroke="none" d="M8 6.7q1-.5 1.5.4l1 2q.3.6-.3 1.1l-.7.8q1 2.2 3.7 3.4l.9-1.1q.4-.5 1-.2l2.2 1.1c.9.6 0 2.6-1.4 2.9-3.6.9-10.4-5.5-9.1-9.1Z"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>BakuSites</a>
+    <nav id="nav">
+      <a href="#work" data-t="navWork">Работы</a>
+      <a href="#calculator" data-t="calc">Калькулятор</a>
+      <a href="#order" data-t="plans">Тарифы</a>
+      <a href="#faq" data-t="faq">Вопросы</a>
+    </nav>
+    <div class="langs" role="group" aria-label="AZ / RU / EN">
+      <button lang="az" data-lang="az">AZ</button><button lang="ru" data-lang="ru" aria-pressed="true">RU</button><button lang="en" data-lang="en">EN</button>
+    </div>
+    <select id="currency" aria-label="Valyuta / Валюта / Currency">
+      <option value="AZN">AZN ₼</option>
+      <option value="USD">USD $</option>
+      <option value="EUR">EUR €</option>
+    </select>
+    <a class="btn black header-order" href="#order"><span data-t="order">Заказать сайт</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+    <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Меню"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap intro">
+      <div class="copy">
+        <div class="kicker"><span data-t="studio">Веб-студия</span><i></i><span data-t="from">от 30 ₼</span></div>
+        <h1><span data-t="line1">Сайты для</span><br><span data-t="line2">бизнеса в</span> <em><span data-t="city">Баку</span><svg viewBox="0 0 170 16" preserveAspectRatio="none"><path d="M3 13Q73 -1 166 7Q96 4 42 14" fill="currentColor" stroke-width="2.4"/></svg></em></h1>
+        <p data-t="lead">Клиент открывает ссылку в Instagram, видит цены и оформляет заказ в WhatsApp.</p>
+        <div class="actions">
+          <a class="btn orange" href="#work"><span data-t="see">Смотреть работы</span><svg aria-hidden="true" class="down"><use href="#arr"/></svg></a>
+          <a class="btn outline" href="#calculator"><svg aria-hidden="true"><use href="#calc"/></svg><span data-t="calc">Калькулятор</span></a>
+        </div>
+        <div class="facts">
+          <span>Запуск за 24 часа</span>
+          <span>0 ₼/мес за хостинг</span>
+          <span>Заказы в WhatsApp</span>
+        </div>
+      </div>
+      <div class="showcase">
+        <a id="feature" href="https://ferid-agazade.github.io/ember-bloom-baku/" target="_blank" rel="noopener noreferrer" aria-label="Ember &amp; Bloom">
+          <div class="devices" aria-hidden="true">
+            <svg class="rays" viewBox="0 0 76 78"><path d="M9 41 17 7m7 44L51 17M36 65l32-9"/></svg>
+            <div class="laptop"><div class="screen"></div></div><div class="base"></div>
+            <div class="phone"><div class="screen"></div></div>
+          </div>
+        </a>
+        <div class="carousel">
+          <button id="prev" aria-label="Назад"><svg aria-hidden="true"><use href="#arr"/></svg></button>
+          <div class="caption" aria-live="polite"><b id="current">01</b><span>/ 06</span><i></i><strong>Ember &amp; Bloom</strong></div>
+          <button id="next" aria-label="Далее"><svg aria-hidden="true"><use href="#arr"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="work" class="wrap section">
+    <div class="heading"><h2><span data-t="works">Наши работы</span><sup id="count">06</sup></h2>
+      <div class="filters" role="group">
+        <button data-filter="all" data-t="all" aria-pressed="true">Все</button>
+        <button data-filter="coffee" data-t="food" aria-pressed="false">Еда</button>
+        <button data-filter="dental" data-t="health" aria-pressed="false">Медицина</button>
+        <button data-filter="detailing" data-t="auto" aria-pressed="false">Авто</button>
+        <button data-filter="barber" data-t="beauty" aria-pressed="false">Красота</button>
+        <button data-filter="pilates" data-t="sport" aria-pressed="false">Спорт</button>
+        <button data-filter="agency" data-t="business" aria-pressed="false">Бизнес</button>
+      </div>
+    </div>
+    <div class="grid">
+      <article data-id="coffee">
+        <a class="photo" href="https://ferid-agazade.github.io/ember-bloom-baku/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/coffee.jpg" alt="" decoding="async">
+          <span class="tag" data-t="coffee">Кофейня</span><span class="visit"><svg aria-hidden="true"><use href="#out"/></svg></span>
+          <h3>Ember &amp; Bloom</h3>
+        </a>
+        <div class="card-info"><p data-t="coffeeDesc"></p><a href="#order" class="pick"><span data-t="pick">Хочу такой</span><svg aria-hidden="true"><use href="#arr"/></svg></a></div>
+      </article>
+      <article data-id="dental">
+        <a class="photo" href="https://ferid-agazade.github.io/dental-baku/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/dental.jpg" srcset="assets/screen/dental.jpg 1920w, assets/dental.jpg 7680w" sizes="(max-width: 650px) 95vw, (max-width: 950px) 47vw, 32vw" alt="" decoding="async">
+          <span class="tag" data-t="dental">Стоматология</span><span class="visit"><svg aria-hidden="true"><use href="#out"/></svg></span>
+          <h3>Smile &amp; Soul</h3>
+        </a>
+        <div class="card-info"><p data-t="dentalDesc"></p><a href="#order" class="pick"><span data-t="pick">Хочу такой</span><svg aria-hidden="true"><use href="#arr"/></svg></a></div>
+      </article>
+      <article data-id="detailing">
+        <a class="photo" href="https://ferid-agazade.github.io/detailing-baku/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/detailing.jpg" srcset="assets/screen/detailing.jpg 1920w, assets/detailing.jpg 7680w" sizes="(max-width: 650px) 95vw, (max-width: 950px) 47vw, 32vw" alt="" decoding="async">
+          <span class="tag" data-t="detailing">Автодетейлинг</span><span class="visit"><svg aria-hidden="true"><use href="#out"/></svg></span>
+          <h3>Detailing Baku</h3>
+        </a>
+        <div class="card-info"><p data-t="detailingDesc"></p><a href="#order" class="pick"><span data-t="pick">Хочу такой</span><svg aria-hidden="true"><use href="#arr"/></svg></a></div>
+      </article>
+      <article data-id="barber">
+        <a class="photo" href="https://ferid-agazade.github.io/barbershop-baku/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/barber.jpg" srcset="assets/screen/barber.jpg 1920w, assets/barber.jpg 7680w" sizes="(max-width: 650px) 95vw, (max-width: 950px) 47vw, 32vw" alt="" loading="lazy" decoding="async">
+          <span class="tag" data-t="barber">Барбершоп</span><span class="visit"><svg aria-hidden="true"><use href="#out"/></svg></span>
+          <h3>Baku Barber Shop</h3>
+        </a>
+        <div class="card-info"><p data-t="barberDesc"></p><a href="#order" class="pick"><span data-t="pick">Хочу такой</span><svg aria-hidden="true"><use href="#arr"/></svg></a></div>
+      </article>
+      <article data-id="pilates">
+        <a class="photo" href="https://ferid-agazade.github.io/pilates-baku/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/pilates.jpg" srcset="assets/screen/pilates.jpg 1920w, assets/pilates.jpg 7680w" sizes="(max-width: 650px) 95vw, (max-width: 950px) 47vw, 32vw" alt="" loading="lazy" decoding="async">
+          <span class="tag" data-t="pilates">Пилатес</span><span class="visit"><svg aria-hidden="true"><use href="#out"/></svg></span>
+          <h3>Pilates &amp; Reformer</h3>
+        </a>
+        <div class="card-info"><p data-t="pilatesDesc"></p><a href="#order" class="pick"><span data-t="pick">Хочу такой</span><svg aria-hidden="true"><use href="#arr"/></svg></a></div>
+      </article>
+      <article data-id="agency">
+        <a class="photo" href="https://ferid-agazade.github.io/agency-baku/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/agency.jpg" srcset="assets/screen/agency.jpg 1920w, assets/agency.jpg 7680w" sizes="(max-width: 650px) 95vw, (max-width: 950px) 47vw, 32vw" alt="" loading="lazy" decoding="async">
+          <span class="tag" data-t="agency">Веб-студия</span><span class="visit"><svg aria-hidden="true"><use href="#out"/></svg></span>
+          <h3>RENANDO</h3>
+        </a>
+        <div class="card-info"><p data-t="agencyDesc"></p><a href="#order" class="pick"><span data-t="pick">Хочу такой</span><svg aria-hidden="true"><use href="#arr"/></svg></a></div>
+      </article>
+    </div>
+  </section>
+  <section id="calculator" class="section band">
+    <div class="wrap split">
+      <div>
+        <div class="kicker" data-t="calc"></div>
+        <h2 data-t="lost">Сколько заказов вы теряете?</h2>
+        <p data-t="scenario"></p>
+        <label for="traffic"><span data-t="visits">Сколько человек в день заходят в ваш Instagram</span><output id="visits" for="traffic">60</output></label>
+        <input type="range" id="traffic" min="10" max="200" value="60">
+        <div class="ends"><span>10</span><span>200</span></div>
+        <label for="ticket"><span data-t="ticket">Средний чек в ₼</span><output id="check" for="ticket">40 ₼</output></label>
+        <input type="range" id="ticket" min="5" max="150" value="40">
+        <div class="ends"><span>5 ₼</span><span>150 ₼</span></div>
+      </div>
+      <div class="result panel">
+        <p data-t="revenue"></p>
+        <div aria-live="polite" aria-atomic="true"><strong id="lostMoney"></strong><div id="lostOrders"></div></div>
+        <hr>
+        <p id="payback"></p>
+        <small data-t="caveat"></small>
+        <a class="btn orange" href="#order"><span data-t="compare"></span><svg aria-hidden="true" class="down"><use href="#arr"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <section id="order" class="wrap section">
+    <div class="kicker" data-t="plans"></div><h2 data-t="build">Соберите свой сайт</h2>
+    <div class="split">
+      <form id="builder">
+        <fieldset><legend data-t="choose"></legend>
+          <label><input type="radio" name="plan" value="30" checked><span><b data-t="start"></b><small data-t="startInfo"></small></span><strong>30 ₼</strong></label>
+          <label><input type="radio" name="plan" value="40"><span><b data-t="biz"></b><small data-t="bizInfo"></small></span><strong>40 ₼</strong></label>
+          <label><input type="radio" name="plan" value="60"><span><b data-t="premium"></b><small data-t="premiumInfo"></small></span><strong>60 ₼</strong></label>
+        </fieldset>
+        <fieldset><legend data-t="extras"></legend>
+          <label><input type="checkbox" id="maps" value="15"><b data-t="maps"></b><strong>+15 ₼</strong></label>
+          <label><input type="checkbox" id="domain" value="10"><b data-t="domain"></b><strong>+10 ₼</strong></label>
+        </fieldset>
+      </form>
+      <aside class="panel summary">
+        <label for="example" data-t="example"></label>
+        <select id="example"><option value="" data-t="custom"></option></select>
+        <div id="lines"></div><hr>
+        <div class="total" aria-live="polite"><b data-t="total"></b><strong id="total"></strong></div>
+        <a id="whatsapp" class="btn black" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa"/></svg><span data-t="send"></span></a>
+        <small data-t="recipient"></small>
+        <p class="note" data-t="number">Номер подключается за 5 минут</p>
+      </aside>
+    </div>
+  </section>
+  <section id="faq" class="wrap section">
+    <h2 data-t="questions">Частые вопросы</h2>
+    <div><details><summary data-t="q1"></summary><p data-t="a1"></p></details>
+    <details><summary data-t="q2"></summary><p data-t="a2"></p></details>
+    <details><summary data-t="q3"></summary><p data-t="a3"></p></details>
+    <details><summary data-t="q4"></summary><p data-t="a4"></p></details>
+    <details><summary data-t="q5"></summary><p data-t="a5"></p></details>
+    <details><summary data-t="q6"></summary><p data-t="a6"></p></details></div>
+  </section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>BakuSites</a><a href="#top"><span data-t="top">Наверх</span> ↑</a></footer>
+
+
+// Currency rounding: USD to 0.10 step, RUB down to tens
+document.addEventListener('DOMContentLoaded', function() {
+    // Round USD prices to 0.10 step
+    const usdElements = document.querySelectorAll('[data-usd-price], .usd-price, .price.usd');
+    usdElements.forEach(function(el) {
+        if (el.dataset && el.dataset.usdPrice) {
+            const val = parseFloat(el.dataset.usdPrice);
+            if (!isNaN(val)) {
+                el.textContent = (Math.round(val * 10) / 10).toFixed(1) + ' AZN';
+            }
+        } else {
+            // Try to parse existing text
+            const text = el.textContent.replace(' AZN', '').replace(' manat', '').trim();
+            const num = parseFloat(text);
+            if (!isNaN(num)) {
+                el.textContent = (Math.round(num * 10) / 10).toFixed(1) + ' AZN';
+            }
+        }
+    });
+
+    // Round RUB prices down to tens
+    const rubElements = document.querySelectorAll('[data-rub-price], .rub-price, .price.rub');
+    rubElements.forEach(function(el) {
+        if (el.dataset && el.dataset.rubPrice) {
+            const val = parseFloat(el.dataset.rubPrice);
+            if (!isNaN(val)) {
+                el.textContent = (Math.floor(val / 10) * 10) + ' ₽';
+            }
+        } else {
+            const text = el.textContent.replace('₽', '').replace(' RUB', '').trim();
+            const num = parseFloat(text);
+            if (!isNaN(num)) {
+                el.textContent = (Math.floor(num / 10) * 10) + ' ₽';
+            }
+        }
+    });
+});
+<script>(function(){try{var p=new URLSearchParams(location.search);var b=p.get("brand");if(!b)return;b=decodeURIComponent(b).replace(/_/g," ");document.querySelectorAll("h1, h2, h3, p, a, span").forEach(function(el){if(el.textContent.includes("BakuSites")){el.textContent=el.textContent.replace(/BakuSites/g,b);}});}catch(e){}})();</script></body>
+</html>

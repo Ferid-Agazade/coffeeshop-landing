@@ -1,0 +1,4 @@
+"Запуск за 24 часа": FOUND
+"0 ₼/мес за хостинг": FOUND
+"Заказы в WhatsApp": FOUND
+Fact plaque class found: True

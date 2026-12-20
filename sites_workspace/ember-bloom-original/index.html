@@ -1,0 +1,116 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ember &amp; Bloom | Coffee in Baku</title>
+<meta name="description" content="Ember &amp; Bloom is a specialty coffee concept: Cherry Espresso, Mocha, Iced Latte and Matcha in 3D, plus the full menu.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ember &amp; Bloom | Coffee in Baku">
+<meta property="og:description" content="Explore our flagship drinks in 3D and browse the full menu.">
+<meta name="theme-color" content="#0d0d0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='19' r='9' fill='%23b0172b'/%3E%3Cpath d='M16 10c1-5 5-7 8-7' stroke='%2373765d' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="styles.css">
+<script defer src="menu.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body>
+<div class="season-bar" role="group" aria-label="Theme" data-ru-aria="Тема" data-az-aria="Mövzu">
+  <button class="season-btn on" aria-pressed="true" data-season="w" data-ru="Зима" data-az="Qış">Winter</button>
+  <button class="season-btn" aria-pressed="false" data-season="sp" data-ru="Весна" data-az="Yaz">Spring</button>
+  <button class="season-btn" aria-pressed="false" data-season="su" data-ru="Лето" data-az="Yay">Summer</button>
+  <button class="season-btn" aria-pressed="false" data-season="au" data-ru="Осень" data-az="Payız">Autumn</button>
+</div>
+<a class="skip" href="#menu" data-ru="Перейти к меню" data-az="Menyuya keç">Skip to the menu</a>
+<header class="nav" id="top">
+ <a class="logo" href="#home">Ember <i>&amp;</i> Bloom</a>
+ <nav id="nav" aria-label="Main" data-ru-aria="Основное" data-az-aria="Əsas"><a href="#home" data-ru="Главная" data-az="Ana səhifə">Home</a><a href="#menu" data-ru="Меню" data-az="Menyu">Menu</a><a href="#story" data-ru="Вкусы" data-az="Dadlar">Flavours</a><a href="#visit" data-ru="Контакты" data-az="Əlaqə">Contact</a></nav>
+ <select class="cartbtn" id="lang" aria-label="Dil / Язык / Language"><option value="az">AZ</option><option value="ru">RU</option><option value="en">EN</option></select>
+ <button class="cartbtn" id="cartOpen" type="button" aria-label="Open basket" data-ru-aria="Открыть корзину" data-az-aria="Səbəti aç"><span data-ru="Корзина" data-az="Səbət">Basket</span> <b id="cartCount">0</b></button>
+ <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+</header>
+<main>
+<section id="home" class="stage" aria-label="Flagship drinks" data-ru-aria="Фирменные напитки" data-az-aria="Xüsusi içkilər">
+ <div class="vids" id="vids" aria-hidden="true">
+ <video class="on" style="--fx:70%" src="cherry-espresso.mp4" poster="cherry-espresso.jpg" muted loop playsinline autoplay preload="auto"></video>
+ <video style="--fx:64%" src="mocha.mp4" poster="mocha.jpg" muted loop playsinline preload="metadata"></video>
+ <video style="--fx:63%" src="iced-latte.mp4" poster="iced-latte.jpg" muted loop playsinline preload="metadata"></video>
+ <video style="--fx:65%" src="matcha.mp4" poster="matcha.jpg" muted loop playsinline preload="metadata"></video>
+ </div>
+ <div class="copy" id="copy" aria-live="polite">
+  <h1 data-ru="Кофейня в Баку" data-az="Bakıda qəhvə evi">Coffee in Baku</h1>
+  <h2 id="dName">Cherry Espresso</h2>
+  <p class="notes" id="dNotes"></p>
+  <p id="dDesc"></p>
+  <div class="cta"><a class="btn" href="#menu" data-ru="Смотреть меню" data-az="Menyuya bax">Explore the menu</a><button class="btn ghost" id="dAdd" type="button">Add to basket</button></div>
+ </div>
+ <div class="ctrl">
+  <button class="rb" id="prev" type="button" aria-label="Previous drink" data-ru-aria="Предыдущий напиток" data-az-aria="Əvvəlki içki">&#8249;</button>
+  <div id="tabs" role="group" aria-label="Flagship drinks" data-ru-aria="Фирменные напитки" data-az-aria="Xüsusi içkilər"></div>
+  <button class="rb" id="next" type="button" aria-label="Next drink" data-ru-aria="Следующий напиток" data-az-aria="Növbəti içki">&#8250;</button>
+  <a class="scroll" href="#menu" data-ru="Вниз" data-az="Aşağı">Scroll</a>
+ </div>
+</section>
+<div class="ribbon" aria-hidden="true"><div><span data-ru="Вишня Какао Лёд Матча Крема Пена " data-az="Albalı Kakao Buz Matça Krem Köpük ">Cherry&emsp;Cocoa&emsp;Ice&emsp;Matcha&emsp;Crema&emsp;Foam&emsp;</span><span data-ru="Вишня Какао Лёд Матча Крема Пена " data-az="Albalı Kakao Buz Matça Krem Köpük ">Cherry&emsp;Cocoa&emsp;Ice&emsp;Matcha&emsp;Crema&emsp;Foam&emsp;</span></div></div>
+<section class="studio wrap" id="eb-author-box">
+  <article>
+    <div class="headline"><span class="kicker" data-ru="Напиток дня" data-az="Günün içkisi">Drink of the day</span><b>6.50 ₼</b></div>
+    <h3 data-ru="Бакинский инжирный раф" data-az="Bakı əncirli rafı">Baku fig raf</h3>
+    <p data-ru="В дождливый вечер в Ичеришехере бариста добавил к двойному эспрессо сливки и сироп из абшеронского инжира. У рафа осталось лёгкое медовое послевкусие." data-az="İçərişəhərdə yağışlı bir axşam barista ikiqat espressoya qaymaq və Abşeron ənciri şərbəti əlavə etdi. Bu rafın dadında yüngül bal çaları qalır.">One rainy evening in Icherisheher, a barista stirred cream and Absheron fig syrup into a double espresso. The raf has a delicate honey finish.</p>
+    <p class="bits" data-ru="Двойной эспрессо, сливки 10%, инжирный сироп и кардамон · 300 мл" data-az="İkiqat espresso, qaymaq, əncir şərbəti və hil · 300 ml">Double espresso, cream, fig syrup and cardamom · 300 ml</p>
+    <a class="go" id="dailyOrder" target="_blank" rel="noopener noreferrer" data-ru="Заказать в WhatsApp" data-az="WhatsApp ilə sifariş et">Order via WhatsApp</a>
+  </article>
+  <article id="builder">
+    <span class="kicker" data-ru="Авторский рецепт" data-az="Xüsusi resept">Custom recipe</span>
+    <h3 data-ru="Создай свой напиток" data-az="İçkini özün hazırla">Create your drink</h3>
+      <select id="b1" aria-label="Base" data-ru-aria="Основа" data-az-aria="Əsas">
+        <option value="4.0" data-ru="Эспрессо (4.00 ₼)" data-az="Espresso (4.00 ₼)">Espresso (4.00 ₼)</option>
+        <option value="5.0" data-ru="Доппио (5.00 ₼)" data-az="İkiqat espresso (5.00 ₼)">Double espresso (5.00 ₼)</option>
+        <option value="6.0" data-ru="Матча (6.00 ₼)" data-az="Matça (6.00 ₼)">Matcha (6.00 ₼)</option>
+      </select>
+      <select id="b2" aria-label="Milk" data-ru-aria="Молоко" data-az-aria="Süd">
+        <option value="0" data-ru="Молоко (+0 ₼)" data-az="Süd (+0 ₼)">Milk (+0 ₼)</option>
+        <option value="1.0" data-ru="Без лактозы (+1.00 ₼)" data-az="Laktozasız (+1.00 ₼)">Lactose-free (+1.00 ₼)</option>
+        <option value="1.5" data-ru="Овсяное (+1.50 ₼)" data-az="Yulaf südü (+1.50 ₼)">Oat milk (+1.50 ₼)</option>
+        <option value="1.5" data-ru="Кокосовое (+1.50 ₼)" data-az="Kokos südü (+1.50 ₼)">Coconut milk (+1.50 ₼)</option>
+      </select>
+      <select id="b3" aria-label="Syrup" data-ru-aria="Сироп" data-az-aria="Şərbət">
+        <option value="0" data-ru="Без сиропа (+0 ₼)" data-az="Şərbətsiz (+0 ₼)">No syrup (+0 ₼)</option>
+        <option value="0.8" data-ru="Солёная карамель (+0.80 ₼)" data-az="Duzlu karamel (+0.80 ₼)">Salted caramel (+0.80 ₼)</option>
+        <option value="0.8" data-ru="Фисташка (+0.80 ₼)" data-az="Püstə (+0.80 ₼)">Pistachio (+0.80 ₼)</option>
+        <option value="0.8" data-ru="Инжир (+0.80 ₼)" data-az="Əncir (+0.80 ₼)">Fig (+0.80 ₼)</option>
+      </select>
+    <div class="sum"><span data-ru="Итого" data-az="Cəmi">Total</span> <b id="b-sum" aria-live="polite"></b></div>
+    <a class="go" id="b-wa" target="_blank" rel="noopener noreferrer" data-ru="Заказать в WhatsApp" data-az="WhatsApp ilə sifariş et">Order via WhatsApp</a>
+  </article>
+</section>
+<section id="menu" class="menu"><div class="wrap">
+ <h2 class="rv" data-ru="Наше меню" data-az="Menyumuz">Our menu</h2>
+ <p class="sub rv" data-ru="Цены указаны для примера." data-az="Qiymətlər nümunə üçündür.">Sample prices.</p>
+ <div class="tools rv"><div class="chips" id="chips" role="group" aria-label="Menu categories" data-ru-aria="Категории меню" data-az-aria="Menyu bölmələri"></div>
+ <label class="srch"><span class="sr" data-ru="Поиск по меню" data-az="Menyuda axtar">Search the menu</span><input id="q" type="search" placeholder="Search the menu" data-ru-ph="Поиск по меню" data-az-ph="Menyuda axtar" autocomplete="off"></label></div>
+ <p id="found" class="sr" role="status"></p>
+ <ul id="items" class="items"></ul>
+</div></section>
+<section id="story" class="story"><div class="ring" aria-hidden="true"></div><div class="wrap">
+<h2 class="rv" data-ru="Четыре вкуса" data-az="Dörd dad">Four flavours</h2>
+<p class="lead rv" data-ru="Вишня добавляет двойному эспрессо кислинку, а тёмный шоколад смягчает вкус мокко. В жару попробуйте латте или матчу со льдом." data-az="Turşməzə dadı sevirsinizsə, albalılı ikiqat espressonu sınayın. Daha yumşaq dad üçün tünd şokoladlı mokkanı seçin. İsti günlərdə isə buzlu latte və ya buzlu matça yaxşı seçimdir.">Try double espresso with cherry for a tart finish, or dark chocolate mocha for a smoother finish. On warm days, pick an iced latte or matcha over ice.</p></div></section>
+<section id="visit" class="visit"><div class="wrap">
+<h2 data-ru="Контакты" data-az="Əlaqə">Contact</h2>
+<dl><div><dt>Ember &amp; Bloom</dt><dd data-ru="Баку" data-az="Bakı">Baku</dd></div>
+<div><dt>WhatsApp</dt><dd data-ru="Номер подключается за 5 минут" data-az="Nömrə 5 dəqiqəyə qoşulur">Phone connects in 5 min</dd></div></dl>
+<a class="btn" href="#menu" data-ru="Открыть меню" data-az="Menyunu aç">Open menu</a></div></section></main>
+<footer>Ember &amp; Bloom · <span data-ru="Демонстрация меню. Оплата не принимается." data-az="Menyu nümunəsidir. Ödəniş qəbul edilmir.">Sample menu. No payments are taken.</span></footer>
+<div class="scrim" id="scrim" hidden></div>
+<aside id="cart" class="cart" role="dialog" aria-modal="true" aria-labelledby="cartH" inert>
+<div class="ch"><h2 id="cartH" data-ru="Ваша корзина" data-az="Səbətiniz">Your basket</h2><button id="cartClose" aria-label="Close basket" data-ru-aria="Закрыть корзину" data-az-aria="Səbəti bağla">×</button></div>
+<ul id="cartList"></ul><p class="tot"><span data-ru="Итого" data-az="Cəmi">Total</span><b id="sub">0 ₼</b></p>
+<p class="fine" data-ru="Откроется черновик. Выберите получателя в WhatsApp." data-az="Mesaj hazır olacaq. WhatsApp-da alıcını seçin.">Choose the recipient in WhatsApp and review the draft.</p>
+<a id="waOrderBtn" class="wa-btn" target="_blank" rel="noopener noreferrer" data-ru="Заказать в WhatsApp" data-az="WhatsApp vasitəsilə sifariş et">Order via WhatsApp</a>
+<button class="btn ghost" id="clear" data-ru="Очистить корзину" data-az="Səbəti boşalt">Empty basket</button></aside>
+<dialog id="custModal" aria-labelledby="custTitle"><div class="cust-box">
+<div class="ch"><h3 id="custTitle"></h3><button id="custClose" aria-label="Close" data-ru-aria="Закрыть" data-az-aria="Bağla">×</button></div>
+<div id="choice"></div><button id="custConfirm" class="btn"></button></div></dialog>
+</body>
+</html>

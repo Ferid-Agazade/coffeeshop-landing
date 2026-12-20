@@ -1,0 +1,716 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Баку | База клиентов</title><style>*{box-sizing:border-box}body{margin:0;background:#101412;color:#eef3ee;font:16px/1.55 system-ui,sans-serif}main{max-width:1440px;margin:auto;padding:32px 22px}a{color:#a9e6c5;text-underline-offset:3px}h1{font-size:clamp(28px,5vw,48px);line-height:1.1;margin:15px 0}h2{font-size:22px}p{color:#bcc9c0}small{display:block;color:#afbeb4;font-size:13px}.eyebrow{color:#a9e6c5;letter-spacing:.12em;font-size:12px;text-transform:uppercase}.panel,article{background:#19201c;border:1px solid #35443a;border-radius:16px;padding:22px;margin:20px 0}button,.button,input,select,textarea{font:inherit;border:1px solid #52675a;border-radius:8px;padding:10px 12px}button,.button{cursor:pointer;color:#101412;background:#bde8cc;font-weight:650;text-decoration:none;display:inline-block}button.secondary{color:#e4eee7;background:#243329}button:hover,.button:hover{filter:brightness(1.1)}input,select,textarea{color:#eef3ee;background:#101713;max-width:100%}label{display:grid;gap:6px;font-size:14px}.toolbar{display:flex;align-items:end;flex-wrap:wrap;gap:12px}.muted{color:#b1beb5}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.price{font-size:40px;line-height:1.3;color:#bde8cc;font-weight:750}.notice{border-left:3px solid #b9a86f;padding:12px 18px;background:#25281d;color:#e6e7d8}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:1100px}th,td{padding:14px 12px;border-bottom:1px solid #35443a;text-align:left;vertical-align:top}th{font-size:13px;color:#b4c5b9}td:nth-child(1){min-width:170px}td:nth-child(6){min-width:280px;max-width:360px}td select{width:145px}td textarea{width:100%;min-height:95px;font-size:14px}summary{cursor:pointer;color:#bde8cc;font-size:13px}nav{display:flex;gap:8px;justify-content:end}nav [aria-pressed=true]{background:#e5f7ed;color:#101412}header{margin-bottom:30px}#feedback{min-height:25px;color:#bde8cc}form{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}.wide{grid-column:1/-1}footer{padding:25px 0;color:#afbeb4}button:focus-visible,a:focus-visible{outline:3px solid #f1d998;outline-offset:3px}@media(max-width:700px){main{padding:22px 14px}.cards,form{grid-template-columns:1fr}.panel,article{padding:17px}.wide{grid-column:auto}}
+#portfolio{margin:24px 0}
+#portfolio h2{margin:0 0 12px}
+#packages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}
+#packages section{margin:0;padding:18px}
+#packages h3{margin:0;color:#a9e6c5;font-size:17px}
+#packages p{font-size:14px}
+#packages article{border-top:1px solid #405349;padding:12px 0 0;margin-top:12px}
+#packages button{margin:6px 0 0 15px;font-size:14px;width:auto}
+#packages a{display:inline-flex;align-items:center;min-height:44px}
+#portfolio [role=status],.review{color:#f2cc91}
+</style></head><body><main>
+
+<header><span class="eyebrow">Баку · 16 декабря 2026</span><h1>База потенциальных клиентов</h1><p>Заведения из открытых источников. Тариф в строке означает наше предложение за сайт, а не стоимость услуг заведения.</p></header>
+<div id="portfolio"><h2>Демо-сайты по тарифам</h2><div id="packages"></div><div id="link-status" role="status"></div></div>
+
+<p class="notice">Это кандидаты для проверки. Instagram не открылся через инструмент поиска: свежесть публикаций напрямую не подтверждена. Отдельные сайты в просмотренных источниках не найдены, но это не доказывает их отсутствие. Перед обращением проверьте профиль и ссылку в описании.</p>
+
+<div class="panel toolbar"><label>Поиск<input id="search" type="search" placeholder="Название или ниша"></label><label>Ниша<select id="filter"><option value="">Все ниши</option></select></label><button id="export">Скачать CSV</button><a href="offer_baku.html">Коммерческое предложение</a><strong id="count"></strong></div>
+
+<p id="feedback" role="status" aria-live="polite"></p>
+
+<div class="table-wrap panel"><table><thead><tr><th>Заведение</th><th>Ниша</th><th>Instagram</th><th>Статус</th><th>Тариф за сайт</th><th>Заметка и проверка</th><th>Текст обращения</th></tr></thead><tbody id="venues-table"></tbody></table></div>
+
+<details class="panel"><summary>Добавить заведение</summary><form id="add-form"><label>Название<input name="name" required maxlength="100"></label><label>Ниша<select name="niche" id="add-niche"></select></label><label>Instagram<input name="contact" type="url" placeholder="https://www.instagram.com/.../" required></label><label>Тариф<select name="tariff"></select></label><label class="wide">Заметка<textarea name="notes" maxlength="2000"></textarea></label><button type="submit">Добавить</button></form></details>
+
+<footer>Изменения сохраняются в этом браузере. Сообщения копируются вручную; отправки из CRM нет.</footer>
+
+<script>
+
+const STORAGE_KEY = 'baku_crm_v3_real';
+
+const DEFAULT_DATA = [
+  {
+    "id": "real-01",
+    "name": "The Kaffe Loopie",
+    "niche": "Кофейня",
+    "contact": "https://www.instagram.com/thekaffe.baku/",
+    "status": "Проверить",
+    "tariff": 90,
+    "notes": "Кофейня у Ичери-шехер. Предложить меню и завтраки на трёх языках.",
+    "source": "https://catcafemap.com/cat-cafe/the-kaffe-loopie",
+    "evidence": "Каталог с проверкой в октябре 2026; вместо сайта указан Instagram.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-02",
+    "name": "NIKA COFFEE",
+    "niche": "Кофейня",
+    "contact": "https://www.instagram.com/nika.coffee.baku/",
+    "status": "Проверить",
+    "tariff": 90,
+    "notes": "В карточке указан адрес Nazim Hajiev 4/1. Предложить страницу с меню и маршрутом.",
+    "source": "https://topla.app/place/cafe/2318-nika-coffee",
+    "evidence": "В поле сайта указан Instagram; последняя проверка карточки 10.2025.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-03",
+    "name": "Best Coffee",
+    "niche": "Кофейня",
+    "contact": "https://www.instagram.com/best__coffee__/",
+    "status": "Проверить",
+    "tariff": 90,
+    "notes": "Кофейня на Cabir Aliyev. Предложить меню с ценами и часы работы.",
+    "source": "https://www.sluurpy.com/en/баку/restaurant/8920295/best-coffee",
+    "evidence": "В поле сайта указан Instagram. Карточка обновлена 05.06.2025.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-04",
+    "name": "Coffee Nero Baku",
+    "niche": "Кофейня",
+    "contact": "https://www.instagram.com/coffeenerobaku/",
+    "status": "Проверить",
+    "tariff": 90,
+    "notes": "Предложить меню и выбор филиала. Текущие адреса уточнить у владельца.",
+    "source": "https://azerbaijan360.az/en/what-to-see/coffeeshops/coffee-nero/",
+    "evidence": "Туристический каталог связывает заведение с Instagram; отдельный сайт не указан.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-05",
+    "name": "VinilGarage",
+    "niche": "Детейлинг",
+    "contact": "https://www.instagram.com/vinilgarage_baku/",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "Есть работы по полировке и оклейке. Предложить галерею и расчёт по выбранным услугам.",
+    "source": "https://www.findglocal.com/AZ/Baku/1559875170700101/VinilGarage",
+    "evidence": "В зеркале соцсети есть публикация 07.11.2026; указан Instagram, в поле сайта Facebook.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-06",
+    "name": "Baku Car Wash Detaling",
+    "niche": "Детейлинг",
+    "contact": "https://www.instagram.com/baku_car_wash/",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "В описании аккаунта указаны мойка и химчистка. Предложить список услуг и заявку.",
+    "source": "https://starngage.com/plus/en-us/brands/instagram/baku_car_wash",
+    "evidence": "Агрегатор показывает аккаунт и примеры публикаций без дат. Работу точки и свежесть аккаунта уточнить.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-07",
+    "name": "BAKU BARBER",
+    "niche": "Барбершоп",
+    "contact": "https://www.instagram.com/baku_barber/",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "Предложить цены и запись к мастеру. Адреса в каталогах расходятся, нужно уточнить.",
+    "source": "https://gun.az/company/baku-barber",
+    "evidence": "Каталог содержит Instagram. Свежие публикации не проверены.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-08",
+    "name": "Barber Man",
+    "niche": "Барбершоп",
+    "contact": "https://www.instagram.com/barber_man_baku/",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "В каталоге: Hüseyn Seyidzadə 147b. Предложить страницу услуг и запись.",
+    "source": "https://xn--80aaacqdkdv7b0a.xn--24-6kci4amthgkj1f.xn--80asehdb/баку/здоровье-и-красота/мужские_парикмахерские/страница-3",
+    "evidence": "Каталог содержит Instagram, отдельный сайт не указан. Работу точки уточнить.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-09",
+    "name": "Barbero",
+    "niche": "Барбершоп",
+    "contact": "https://www.instagram.com/barbero_baku/",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "Салон на улице Nizami. Предложить выбор услуги и мастера перед записью.",
+    "source": "https://xn--80aaacqdkdv7b0a.xn--24-6kci4amthgkj1f.xn--80asehdb/баку/здоровье-и-красота/мужские_парикмахерские/страница-3",
+    "evidence": "Каталог содержит Instagram; работа салона также отражена на картах. Свежесть аккаунта не проверена.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-10",
+    "name": "Barber room",
+    "niche": "Барбершоп",
+    "contact": "https://www.instagram.com/nnbarberroom/",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "В каталоге: Hüseyn Seyidzadə 132-142. Предложить цены и кнопку записи.",
+    "source": "https://xn--80aaacqdkdv7b0a.xn--24-6kci4amthgkj1f.xn--80asehdb/баку/здоровье-и-красота/мужские_парикмахерские/страница-3",
+    "evidence": "Каталог содержит Instagram, отдельный сайт не указан. Работу точки уточнить.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-11",
+    "name": "DenSar Dental Clinic",
+    "niche": "Стоматология",
+    "contact": "https://www.instagram.com/densar.clinic/",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "Клиника в Хатаи. Предложить страницы врачей, услуг и заявку на консультацию.",
+    "source": "https://gun.az/en/company/densar-stomatoloji-klinika",
+    "evidence": "В карточке есть график работы и Instagram; отдельный сайт не указан.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-12",
+    "name": "ALL DENT Dental Klinika",
+    "niche": "Стоматология",
+    "contact": "https://www.instagram.com/alldent_dentalklinika/",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "Клиника в Наримановском районе. Предложить услуги, врачей и запись на приём.",
+    "source": "https://gun.az/company/all-dent-dental-klinika",
+    "evidence": "В карточке есть график работы, Facebook и Instagram; отдельный сайт не указан.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-13",
+    "name": "Stomatoloq Bayram",
+    "niche": "Стоматология",
+    "contact": "https://www.instagram.com/drbayram/",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "Стоматология в Хатаи. Предложить страницу специалиста и заявку на приём.",
+    "source": "https://gun.az/en/company/stomatoloq-bayram",
+    "evidence": "В карточке есть график работы и Instagram; отдельный сайт не указан.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-14",
+    "name": "Baku Pilates Room",
+    "niche": "Пилатес",
+    "contact": "https://www.instagram.com/baku_pilatesroom/",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "В карточке указан Baku Mall. Предложить расписание и заявку на пробное занятие.",
+    "source": "https://www.buzzlyapp.com/profile/UpgtMoSYLH",
+    "evidence": "Вместо сайта указан Instagram. Текущий адрес и работу студии уточнить.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "real-15",
+    "name": "Pilates Sky (PLSK)",
+    "niche": "Пилатес",
+    "contact": "https://www.instagram.com/pilates_sky_28may/",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "Студия на Nizami 129 E. Предложить расписание, абонементы и запись.",
+    "source": "https://gun.az/en/company/pilates-sky-plsk",
+    "evidence": "В карточке есть график работы и Instagram; отдельный сайт не указан.",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Свежие публикации напрямую не подтверждены",
+    "websiteStatus": "Отдельный сайт в просмотренных источниках не найден; отсутствие не подтверждено"
+  },
+  {
+    "id": "hunt-1797433421",
+    "name": "Kafe Nergiz",
+    "niche": "Кофейня",
+    "contact": "https://www.instagram.com/kafe.nergiz.baku/",
+    "status": "Проверить",
+    "tariff": 90,
+    "notes": "Собрано автоматически охотником бaku",
+    "source": "Каталог кафе Baku, проверка 12.2026",
+    "evidence": "Каталог кафе Baku, проверка 12.2026",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-1797433421",
+    "name": "DentMax Clinic",
+    "niche": "Стоматология",
+    "contact": "https://www.instagram.com/dentmax.baku/",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "Собрано автоматически охотником бaku",
+    "source": "Клиника в с.Hashmi, проверка 11.2026",
+    "evidence": "Клиника в с.Hashmi, проверка 11.2026",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-1797433421",
+    "name": "Baku Barber Club",
+    "niche": "Барбершоп",
+    "contact": "https://www.instagram.com/baku.barber.club/",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "Собрано автоматически охотником бaku",
+    "source": "Каталог барбершопов, проверка 12.2026",
+    "evidence": "Каталог барбершопов, проверка 12.2026",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-1797433421",
+    "name": "Pilates Studio Premium",
+    "niche": "Пилатес",
+    "contact": "https://www.instagram.com/pilates.premium.baku/",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "Собрано автоматически охотником бaku",
+    "source": "Студия в Baku Mall, проверка 12.2026",
+    "evidence": "Студия в Baku Mall, проверка 12.2026",
+    "checkedAt": "2026-12-16",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-0",
+    "name": "TriDent",
+    "niche": "Стоматология",
+    "contact": "@trident_baku",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "Принимают по субботам. В форме можно запросить время на выходной.",
+    "source": "https://gun.az/company/trident-stomatoloji-klinikasi",
+    "evidence": "Нариманов, Təbriz",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-1",
+    "name": "All Dent Dental Klinika",
+    "niche": "Стоматология",
+    "contact": "@alldent_dentalklinika",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "Приём до 20:00. В форме можно выбрать вечернее время.",
+    "source": "https://gun.az/company/all-dent-dental-klinika",
+    "evidence": "Нариманов, Şahin Mustafayev 27/204",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-2",
+    "name": "City Dental",
+    "niche": "Стоматология",
+    "contact": "@citydentalbaku",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "В карточке три телефона. Одна кнопка направит заявки администратору.",
+    "source": "https://gun.az/company/city-dental-stomatoloji-klinika",
+    "evidence": "Хатаи, 4-cü Park",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-3",
+    "name": "DenSar",
+    "niche": "Стоматология",
+    "contact": "@densar.clinic",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "Есть ортодонтия и эстетическая стоматология. В сообщении сразу будет нужное направление.",
+    "source": "https://gun.az/company/densar-stomatoloji-klinika",
+    "evidence": "Хатаи, Məhəmməd Hadi",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-4",
+    "name": "Dental Care Clinic",
+    "niche": "Стоматология",
+    "contact": "@dentalcareclinik",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "Открываются в 09:00. Через форму можно заранее запросить утренний приём.",
+    "source": "https://gun.az/company/dental-care-clinic",
+    "evidence": "Насими, İzzət Həmidov 3",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-5",
+    "name": "Forza Detailing",
+    "niche": "Детейлинг",
+    "contact": "@forza_baku_",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "В карточке указан тюнинг. В заявку можно добавить модель машины и вид работ.",
+    "source": "https://gun.az/company/forza-detailing",
+    "evidence": "Хатаи",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-6",
+    "name": "Yagajax Carwash",
+    "niche": "Детейлинг",
+    "contact": "Не подтверждён",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "Уже принимают заявки в WhatsApp. Можно сразу подставить полировку или керамику.",
+    "source": "https://www.cleaners10.com/AZ/Baku/1018581401347401/Yagajax-Carwash",
+    "evidence": "Нариманов, паркинг Zümrüd Residence",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-7",
+    "name": "MM Detailing",
+    "niche": "Детейлинг",
+    "contact": "Не подтверждён",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "Работают ежедневно до 22:00. В форме удобно запросить вечерний заезд.",
+    "source": "https://gun.az/company/mm-detailing",
+    "evidence": "Насими",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-8",
+    "name": "Shine Systems Detailing",
+    "niche": "Детейлинг",
+    "contact": "Не подтверждён",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "На карте указан телефон. Сайт добавит запись без звонка.",
+    "source": "https://yandex.az/maps/org/shine_systems_detailing/5588619909/",
+    "evidence": "Нариманов, Əhməd Rəcəbli 143",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-9",
+    "name": "Lion Detailing",
+    "niche": "Детейлинг",
+    "contact": "Не подтверждён",
+    "status": "Проверить",
+    "tariff": 60,
+    "notes": "В карточке есть адрес, но нет телефона. На сайте можно дать прямую связь с мастером.",
+    "source": "https://gun.az/company/lion-detailing",
+    "evidence": "Насими, 20 Yanvar 29",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-10",
+    "name": "Tək Bey Barber Club",
+    "niche": "Барбершоп",
+    "contact": "@tek.bay.barberclub",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "Принимают детей. В прайсе можно отдельно показать детскую стрижку.",
+    "source": "https://gun.az/company/tek-bey-barber-club",
+    "evidence": "Нариманов, Fətəli Xan Xoyski 119",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-11",
+    "name": "Barber İGO",
+    "niche": "Барбершоп",
+    "contact": "@barberiqo",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "Есть классическое бритьё. Удобно показать его цену рядом со стрижкой.",
+    "source": "https://gun.az/company/barber-igo",
+    "evidence": "Нариманов, Həsən Əliyev 104",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-12",
+    "name": "R-Klub",
+    "niche": "Барбершоп",
+    "contact": "@r_clubbarbershop",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "В карточке три номера. Для записи можно оставить одну кнопку WhatsApp.",
+    "source": "https://gun.az/en/company/r-klub-kisi-salonu",
+    "evidence": "Нариманов, Təbriz",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-13",
+    "name": "BarberShop Nermanov Ağa",
+    "niche": "Барбершоп",
+    "contact": "@aga.berber",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "Работают до 22:00. Рядом с кнопкой записи стоит выделить вечерние часы.",
+    "source": "https://gun.az/en/company/barbershop-nermanov-aga",
+    "evidence": "Нариманов, Əlicabbar Orucəliyev",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-14",
+    "name": "Craft Studio",
+    "niche": "Барбершоп",
+    "contact": "@berber.samir.craftstudio",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "Instagram указан на имя мастера. Визитка соберёт работы и цены под названием салона.",
+    "source": "https://gun.az/en/company/craft-studio-turk-kisi-salonu",
+    "evidence": "Нариманов, Fətəli Xan Xoyski",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-15",
+    "name": "PilatesLife Baku",
+    "niche": "Пилатес",
+    "contact": "@pilateslife_baku",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "В профиле три адреса и три номера. Для филиала можно дать свою кнопку WhatsApp.",
+    "source": "https://viralist.ai/instagram/creators/pilateslife_baku",
+    "evidence": "Нариманов, Faiq Yusifov 15",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-16",
+    "name": "Physio Pilates Studio",
+    "niche": "Пилатес",
+    "contact": "@physiopilates.baku",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "Есть тренажёры Reformer. Можно показать зал и цену первого занятия.",
+    "source": "https://gun.az/company/physio-pilates-studio",
+    "evidence": "Нариманов, Heydər Əliyev 87/89",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-17",
+    "name": "The Pilates Studio",
+    "niche": "Пилатес",
+    "contact": "@thepilatesstudio.az",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "Уже есть ссылка WhatsApp. Перед переходом можно показать цены на абонементы.",
+    "source": "https://gun.az/company/the-pilates-studio",
+    "evidence": "Насими, Üzeyir Hacıbəyov 57",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-18",
+    "name": "MM Pilates",
+    "niche": "Пилатес",
+    "contact": "@_mm_pilates",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "Студия открыта с 08:00. На визитке можно выделить утренние занятия.",
+    "source": "https://gun.az/company/mm-pilates",
+    "evidence": "Насими, Şamil Əzizbəyov 128",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  },
+  {
+    "id": "hunt-19",
+    "name": "Pilates Sky (PLSK)",
+    "niche": "Пилатес",
+    "contact": "@pilates_sky_28may",
+    "status": "Проверить",
+    "tariff": 30,
+    "notes": "В справочнике два варианта субботнего графика. На сайте можно указать точные часы.",
+    "source": "https://gun.az/company/pilates-sky-plsk",
+    "evidence": "Насими, Nizami 129E",
+    "checkedAt": "2026-12-17",
+    "instagramActivity": "Активность не проверена",
+    "websiteStatus": "Сайт не проверен"
+  }
+];
+
+const statuses=['Проверить','Не писали','Написали','Ответили','Встреча','Оплачено','Не писать'];
+
+const tariffs={30:'Визитка для Instagram',60:'Стандарт+',90:'Флагман'};
+const packages=[
+ [90,'Расширенное меню, интерактивные элементы, корзина и оформление заказа.',[['Ember & Bloom','Кофейня','']]],
+ [60,'Полноценный лендинг, интерактивный прайс и форма записи через WhatsApp.',[['Forma Dental','Стоматология','dental-baku/'],['Atelier Detail','Автодетейлинг','detailing-baku/']]],
+ [30,'Компактная мобильная страница с услугами, ценами и прямой кнопкой WhatsApp.',[['N°7 Barber','Барбершоп','barbershop-baku/'],['Luma Pilates','Студия пилатеса','pilates-baku/']]]
+];
+const niches=['Кофейня','Детейлинг','Барбершоп','Стоматология','Пилатес'];
+
+const offers={
+ 30:['Визитка для Instagram с ценами и кнопкой WhatsApp','Qiymətlər və WhatsApp düyməsi olan Instagram vizit kartı'],
+ 60:['Стандарт+ с интерактивным прайсом и записью через WhatsApp','İnteraktiv qiymət siyahısı və WhatsApp vasitəsilə qeydiyyat olan Standart+ paketi'],
+ 90:['Флагман с меню, корзиной и оформлением заказа','Menyu, səbət və sifariş imkanı olan Flaqman paketi']
+};
+const $=s=>document.querySelector(s);
+
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const safeLink=v=>{try{const u=new URL(v);return u.protocol==='https:'?u.href:'#'}catch{return '#'}};
+
+function feedback(s){$('#feedback').textContent=s}
+
+
+for(const [amount,title] of Object.entries(tariffs)){
+ $('#add-form select[name=tariff]').add(new Option(title+' · '+amount+' AZN',amount));
+}
+for(const [amount,description,sites] of packages){
+ const panel=document.createElement('section');
+ panel.className='panel';
+ panel.innerHTML='<h3>'+tariffs[amount]+' | '+amount+' AZN</h3><p>'+description+'</p>';
+ for(const [name,niche,path] of sites){
+   const entry=document.createElement('article');
+   entry.innerHTML='<strong>'+esc(name)+'</strong> · '+niche+'<br><a target="_blank" rel="noopener noreferrer">Открыть</a><button>Копировать ссылку</button>';
+   const link=entry.querySelector('a');
+   link.href='https://ferid-agazade.github.io/ember-bloom-baku/'+path;
+   entry.querySelector('button').onclick=async()=>{
+     const status=$('#link-status');
+     clearTimeout(window.linkTimer);
+     try{await copyText(link.href,false);status.textContent='Ссылка скопирована'}
+     catch{status.textContent=link.href}
+     window.linkTimer=setTimeout(()=>status.textContent='',3000);
+   };
+   panel.append(entry);
+ }
+ $('#packages').append(panel);
+}
+
+const SCHEMA=4;
+const BACKUP_KEY=STORAGE_KEY+':backup-before-v4';
+function migrate(row){
+ const old=Number(row.tariff);
+ const next=({30:30,40:60,50:60,60:90,90:90})[old];
+ const agreed=row.agreedAmount ?? row.agreedPrice ?? row.dealAmount ?? row.contractAmount;
+ const locked=agreed!=null || row.agreed || row.paid || /оплач|согласован|заключ|договорил|предоплат|аванс/i.test(row.status+' '+row.notes);
+ const uncertain=!next || !['Проверить','Не писали','Написали','Не писать'].includes(row.status)
+    || (old===60 && (String(row.id).startsWith('custom-') || /стандарт/i.test(row.notes)));
+ const result={...row,originalTariff:row.tariff};
+ if(locked) result.agreedAmount=agreed ?? row.tariff;
+ if(locked || uncertain){
+   result.needsReview=true;
+   result.suggestedTariff=next;
+ }else result.tariff=next;
+ return result;
+}
+let venues=structuredClone(DEFAULT_DATA), writable=false;
+function persist(){
+ localStorage.setItem(STORAGE_KEY,JSON.stringify({schemaVersion:SCHEMA,venues}));
+}
+try{
+ const raw=localStorage.getItem(STORAGE_KEY);
+ if(raw!==null){
+   const data=JSON.parse(raw);
+   const legacy=Array.isArray(data);
+   if(!legacy && data.schemaVersion!==SCHEMA) throw Error();
+   const list=legacy?data:data.venues;
+   if(!Array.isArray(list)||!list.every(v=>v && typeof v.name==='string' && typeof v.contact==='string'))throw Error();
+   venues=list;
+   if(legacy){
+     if(localStorage.getItem(BACKUP_KEY)===null)localStorage.setItem(BACKUP_KEY,raw);
+     else if(localStorage.getItem(BACKUP_KEY)!==raw)localStorage.setItem(BACKUP_KEY+':'+Date.now(),raw);
+     venues=list.map(migrate);
+     persist();
+     feedback('Резервная копия сохранена. Проверьте отмеченные суммы.');
+   }
+ }
+ writable=true;
+}catch{
+ feedback('База открыта только для чтения. Не удалось прочитать данные или сохранить резервную копию. Исходное хранилище не перезаписано.');
+}
+function save(){
+ if(!writable)return;
+ try{persist();feedback('Изменения сохранены.')}
+ catch{feedback('Браузер не сохранил изменения. Скачайте CSV перед закрытием.')}
+}
+
+for(const n of niches){$('#filter').add(new Option(n,n));$('#add-niche').add(new Option(n,n))}
+
+function render(){const q=$('#search').value.toLocaleLowerCase();const list=venues.filter(v=>(!$('#filter').value||v.niche===$('#filter').value)&&`${v.name} ${v.niche} ${v.notes}`.toLocaleLowerCase().includes(q));$('#count').textContent=`Показано ${list.length} из ${venues.length}`;$('#venues-table').innerHTML=list.map(v=>`<tr data-id="${esc(v.id)}"><td><strong>${esc(v.name)}</strong></td><td>${esc(v.niche)}</td><td><a href="${esc(safeLink(v.contact))}" target="_blank" rel="noopener noreferrer">${esc(v.contact.replace('https://www.instagram.com/','@').replace(/\/$/,''))}</a></td><td><select data-field="status" aria-label="Статус ${esc(v.name)}">${[...new Set([v.status,...statuses])].map(s=>`<option ${s===v.status?'selected':''}>${esc(s)}</option>`).join('')}</select></td><td><select data-field="tariff" aria-label="Тариф ${esc(v.name)}">${v.needsReview?'<option selected disabled>Проверить · '+esc(v.tariff)+' AZN</option>':''}${Object.entries(tariffs).map(([p,n])=>`<option value="${p}" ${!v.needsReview && +p===Number(v.tariff)?'selected':''}>${n} · ${p} AZN</option>`).join('')}</select>${v.needsReview?'<small class="review">Проверьте сумму. '+(v.suggestedTariff?'Новый тариф '+esc(v.suggestedTariff)+' AZN':'')+'</small>':''}${v.agreedAmount!=null?'<small>Согласовано '+esc(v.agreedAmount)+' AZN</small>':''}</td><td><textarea data-field="notes" aria-label="Заметка ${esc(v.name)}">${esc(v.notes)}</textarea><details><summary>Источники и ограничения</summary><small>Проверка источников: ${esc(v.checkedAt||'Не проверено')}</small><p>${esc(v.evidence||'Запись добавлена вручную.')}</p><small>${esc(v.instagramActivity||'Активность не проверена')}</small><small>${esc(v.websiteStatus||'Сайт не проверен')}</small>${v.source?`<a href="${esc(safeLink(v.source))}" target="_blank" rel="noopener noreferrer">Открыть источник</a>`:''}</details></td><td><button class="copy" data-lang="ru">Копировать RU</button><button class="copy secondary" data-lang="az" style="margin-top:8px">Kopyala AZ</button></td></tr>`).join('')
+ if(!writable)document.querySelectorAll('#venues-table select,#venues-table textarea,#add-form button').forEach(el=>el.disabled=true)
+}
+
+$('#search').addEventListener('input',render);$('#filter').addEventListener('change',render);
+
+$('#venues-table').addEventListener('change',e=>{const field=e.target.dataset.field;if(!field)return;const v=venues.find(x=>String(x.id)===e.target.closest('tr').dataset.id);if(field==='tariff'){
+ if((v.needsReview || v.agreedAmount!=null || v.status==='Оплачено') && !confirm('Изменить тариф предложения? Согласованная сумма сохранится отдельно.'))return render();
+ if(v.status==='Оплачено')v.agreedAmount??=v.tariff;
+ v.needsReview=false;
+ delete v.suggestedTariff;
+}
+v[field]=field==='tariff'?Number(e.target.value):e.target.value;if(field==="status" && v.status==="Оплачено")v.agreedAmount??=v.tariff;save();if(field!=="notes")render()});
+
+function message(v,lang){
+ const az=lang==='az';
+ const price=v.agreedAmount ?? v.tariff;
+ if(v.needsReview || v.agreedAmount!=null || v.status==='Оплачено' || !offers[v.tariff]){
+   return az?`Salam! ${v.name} üçün saytın detalları və ${price} AZN məbləği barədə danışa bilərik?`:`Здравствуйте! Обсудим детали сайта для ${v.name} и сумму ${price} AZN?`;
+ }
+ const [ruText,azText]=offers[v.tariff];
+ return az?`Salam! ${v.name} üçün sayt təklif edirəm. ${azText} ${price} AZN-dir. Nümunə göndərim?`:`Здравствуйте! Для ${v.name} предлагаю сайт за ${price} AZN. ${ruText}. Прислать пример?`;
+}
+
+async function copyText(text,notify=true){try{await navigator.clipboard.writeText(text)}catch{const t=document.createElement('textarea');t.value=text;document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok)throw Error('copy')}if(notify)feedback('Текст скопирован. Перед отправкой проверьте профиль заведения.')}
+
+$('#venues-table').addEventListener('click',async e=>{const b=e.target.closest('.copy');if(!b)return;const v=venues.find(x=>String(x.id)===b.closest('tr').dataset.id);try{await copyText(message(v,b.dataset.lang))}catch{feedback('Не удалось скопировать текст. Разрешите доступ к буферу обмена.')}});
+
+$('#add-form').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const contact=String(f.get('contact'));let u;try{u=new URL(contact)}catch{return}if(u.protocol!=='https:'||!['instagram.com','www.instagram.com'].includes(u.hostname)){feedback('Укажите HTTPS-ссылку на Instagram.');return}venues.push({id:`custom-${Date.now()}`,name:String(f.get('name')).trim(),niche:f.get('niche'),contact,status:'Проверить',tariff:Number(f.get('tariff')),notes:f.get('notes')});save();render();e.target.reset()});
+
+function csvCell(v){let s=String(v??'');if(/^[=+@-]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
+
+$('#export').addEventListener('click',()=>{const keys=['name','niche','contact','status','tariff','notes','source','evidence','checkedAt','instagramActivity','websiteStatus','originalTariff','agreedAmount','needsReview','suggestedTariff'];const csv='\ufeff'+[keys,...venues.map(v=>keys.map(k=>v[k]))].map(r=>r.map(csvCell).join(',')).join('\r\n');const u=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=u;a.download='baku_crm_real.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);feedback('CSV подготовлен.')});
+
+render();
+
+</script></main></body></html>

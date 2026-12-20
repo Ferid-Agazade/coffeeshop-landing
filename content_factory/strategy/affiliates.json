@@ -1,0 +1,338 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-01",
+  "description": "AI Flow Lab Affiliate Links Configuration - Auto-injected into content",
+  "categories": {
+    "AI Video": {
+      "description": "AI video generation, editing, and repurposing tools",
+      "tools": {
+        "InVideo AI": {
+          "url": "https://invideo.io/ai/",
+          "ref_param": "?ref=aiflowlab",
+          "promo_code": "AIFLOWLAB20",
+          "commission": "30% recurring",
+          "cookie_days": 60,
+          "tags": ["video-gen", "text-to-video", "faceless", "shorts", "reels"],
+          "description": "Text-to-video AI for faceless channels. Generates scripts, voiceover, stock footage, music, subtitles.",
+          "best_for": ["faceless channels", "bulk video creation", "shorts/reels automation"],
+          "status": "active",
+          "priority": 10
+        },
+        "HeyGen": {
+          "url": "https://heygen.com",
+          "ref_param": "?via=aiflowlab",
+          "promo_code": "AIFLOWLAB",
+          "commission": "25% recurring",
+          "cookie_days": 90,
+          "tags": ["avatar", "lip-sync", "talking-head", "localization", "multilingual"],
+          "description": "AI avatars with lip-sync for talking-head videos. 100+ avatars, 40+ languages, instant translation.",
+          "best_for": ["talking-head without camera", "multilingual content", "personal branding"],
+          "status": "active",
+          "priority": 9
+        },
+        "Synthesia": {
+          "url": "https://synthesia.io",
+          "ref_param": "?partner=aiflowlab",
+          "promo_code": "AIFLOWLAB10",
+          "commission": "20% first year",
+          "cookie_days": 30,
+          "tags": ["avatar", "corporate", "training", "multilingual"],
+          "description": "Enterprise-grade AI video with 160+ avatars. Best for training, onboarding, corporate comms.",
+          "best_for": ["corporate videos", "training content", "B2B content"],
+          "status": "active",
+          "priority": 6
+        },
+        "OpusClip": {
+          "url": "https://opus.pro",
+          "ref_param": "?ref=aiflowlab",
+          "promo_code": "AIFLOWLAB",
+          "commission": "30% recurring",
+          "cookie_days": 60,
+          "tags": ["clipping", "repurposing", "shorts", "viral", "captions"],
+          "description": "AI clips long videos into viral Shorts/Reels/TikToks. Auto-captions, reframe, virality score.",
+          "best_for": ["podcast clipping", "long-form to shorts", "viral clip discovery"],
+          "status": "active",
+          "priority": 8
+        }
+      }
+    },
+    "AI Voice": {
+      "description": "Text-to-speech, voice cloning, and audio generation",
+      "tools": {
+        "ElevenLabs": {
+          "url": "https://elevenlabs.io",
+          "ref_param": "?ref=aiflowlab",
+          "promo_code": "AIFLOWLAB",
+          "commission": "22% recurring",
+          "cookie_days": 90,
+          "tags": ["tts", "voice-clone", "dubbing", "multilingual", "audiobooks"],
+          "description": "Best-in-class AI voice. 29 languages, voice cloning, dubbing studio, projects for long-form.",
+          "best_for": ["voiceovers", "dubbing", "audiobooks", "multilingual content"],
+          "status": "active",
+          "priority": 10
+        },
+        "PlayHT": {
+          "url": "https://play.ht",
+          "ref_param": "?via=aiflowlab",
+          "promo_code": "AIFLOWLAB20",
+          "commission": "30% recurring",
+          "cookie_days": 60,
+          "tags": ["tts", "voice-clone", "podcast", "api"],
+          "description": "Ultra-realistic TTS with 800+ voices, 142 languages. API for developers, podcast hosting.",
+          "best_for": ["developer API", "podcasts", "conversational AI"],
+          "status": "active",
+          "priority": 7
+        },
+        "Murf AI": {
+          "url": "https://murf.ai",
+          "ref_param": "?partner=aiflowlab",
+          "promo_code": "AIFLOWLAB",
+          "commission": "20% recurring",
+          "cookie_days": 30,
+          "tags": ["tts", "presentation", "elearning", "voice-over"],
+          "description": "Studio-quality voiceovers for presentations, e-learning, videos. Google Slides/Canva integration.",
+          "best_for": ["presentations", "e-learning", "corporate voiceover"],
+          "status": "active",
+          "priority": 5
+        }
+      }
+    },
+    "AI Coding/Agents": {
+      "description": "AI coding assistants, agent frameworks, and dev tools",
+      "tools": {
+        "Cursor": {
+          "url": "https://cursor.com",
+          "ref_param": "?ref=aiflowlab",
+          "promo_code": "",
+          "commission": "$10 per referral",
+          "cookie_days": 30,
+          "tags": ["ide", "code-completion", "agent", "claude", "gpt"],
+          "description": "AI-first code editor with agent mode. Cmd+K editing, Composer for multi-file changes.",
+          "best_for": ["daily coding", "refactoring", "AI-assisted development"],
+          "status": "active",
+          "priority": 9
+        },
+        "Replit": {
+          "url": "https://replit.com",
+          "ref_param": "?via=aiflowlab",
+          "promo_code": "AIFLOWLAB",
+          "commission": "20% recurring",
+          "cookie_days": 60,
+          "tags": ["ide", "agent", "deploy", "collab", "mobile"],
+          "description": "Browser IDE with Replit Agent - builds full apps from prompt. Deploy instantly, collab real-time.",
+          "best_for": ["prototyping", "full-stack agents", "mobile coding", "learning"],
+          "status": "active",
+          "priority": 8
+        },
+        "v0 by Vercel": {
+          "url": "https://v0.dev",
+          "ref_param": "?ref=aiflowlab",
+          "promo_code": "",
+          "commission": "Vercel credits",
+          "cookie_days": 30,
+          "tags": ["ui-gen", "react", "nextjs", "shadcn", "tailwind"],
+          "description": "Generates production React/Next.js UI from text. shadcn/ui + Tailwind. Copy-paste ready.",
+          "best_for": ["UI prototyping", "landing pages", "dashboards", "design-to-code"],
+          "status": "active",
+          "priority": 7
+        },
+        "Bolt.new": {
+          "url": "https://bolt.new",
+          "ref_param": "?via=aiflowlab",
+          "promo_code": "",
+          "commission": "StackBlitz credits",
+          "cookie_days": 30,
+          "tags": ["fullstack", "agent", "node", "react", "deploy"],
+          "description": "AI agent that writes, runs, and deploys full-stack web apps in browser. Node.js + Vite + any framework.",
+          "best_for": ["full-stack prototypes", "MVP in minutes", "learning full-stack"],
+          "status": "active",
+          "priority": 8
+        }
+      }
+    },
+    "Productivity/Automation": {
+      "description": "Workflow automation, no-code agents, and productivity tools",
+      "tools": {
+        "Make (formerly Integromat)": {
+          "url": "https://make.com",
+          "ref_param": "?partner=aiflowlab",
+          "promo_code": "AIFLOWLAB",
+          "commission": "20% recurring",
+          "cookie_days": 90,
+          "tags": ["automation", "no-code", "workflow", "webhooks", "scenarios"],
+          "description": "Visual workflow automation. 1000+ apps, complex logic, error handling, webhooks. Better than Zapier for power users.",
+          "best_for": ["complex automations", "data pipelines", "API orchestration", "AI agent workflows"],
+          "status": "active",
+          "priority": 10
+        },
+        "n8n": {
+          "url": "https://n8n.io",
+          "ref_param": "?ref=aiflowlab",
+          "promo_code": "AIFLOWLAB",
+          "commission": "20% recurring (cloud) / self-hosted free",
+          "cookie_days": 90,
+          "tags": ["automation", "self-hosted", "workflow", "langchain", "agents"],
+          "description": "Fair-code workflow automation. Self-host free, 400+ nodes, LangChain integration, AI agent nodes built-in.",
+          "best_for": ["self-hosted automation", "AI agent orchestration", "privacy-first", "developers"],
+          "status": "active",
+          "priority": 10
+        },
+        "Zapier": {
+          "url": "https://zapier.com",
+          "ref_param": "?partner=aiflowlab",
+          "promo_code": "",
+          "commission": "15% recurring",
+          "cookie_days": 30,
+          "tags": ["automation", "no-code", "6000-apps", "easy"],
+          "description": "Easiest automation for beginners. 6000+ apps, natural language Zap creation, tables, interfaces.",
+          "best_for": ["beginners", "simple zaps", "non-technical", "quick setup"],
+          "status": "active",
+          "priority": 6
+        },
+        "Notion": {
+          "url": "https://notion.so",
+          "ref_param": "?ref=aiflowlab",
+          "promo_code": "",
+          "commission": "$10 credit per referral",
+          "cookie_days": 30,
+          "tags": ["notes", "wiki", "projects", "ai", "database"],
+          "description": "All-in-one workspace with Notion AI. Docs, wikis, projects, databases, calendar. AI writes, summarizes, translates.",
+          "best_for": ["knowledge base", "project management", "second brain", "team wiki"],
+          "status": "active",
+          "priority": 7
+        }
+      }
+    },
+    "AI Image/Design": {
+      "description": "AI image generation, editing, and design tools",
+      "tools": {
+        "Midjourney": {
+          "url": "https://midjourney.com",
+          "ref_param": "?ref=aiflowlab",
+          "promo_code": "",
+          "commission": "No official program",
+          "cookie_days": 0,
+          "tags": ["image-gen", "artistic", "discord", "photorealistic"],
+          "description": "Best artistic AI images. Discord-based. V6 for photorealism, --style raw for natural look.",
+          "best_for": ["thumbnails", "concept art", "artistic visuals", "brand imagery"],
+          "status": "no_affiliate",
+          "priority": 5
+        },
+        "Ideogram": {
+          "url": "https://ideogram.ai",
+          "ref_param": "?via=aiflowlab",
+          "promo_code": "AIFLOWLAB",
+          "commission": "20% recurring",
+          "cookie_days": 60,
+          "tags": ["image-gen", "text-in-image", "logos", "posters", "typography"],
+          "description": "Best text rendering in AI images. Logos, posters, memes, typography. Free tier generous.",
+          "best_for": ["text-heavy graphics", "logos", "social media graphics", "memes"],
+          "status": "active",
+          "priority": 8
+        },
+        "Canva Pro": {
+          "url": "https://canva.com",
+          "ref_param": "?partner=aiflowlab",
+          "promo_code": "",
+          "commission": "15% recurring",
+          "cookie_days": 30,
+          "tags": ["design", "templates", "ai", "brand-kit", "video"],
+          "description": "Design platform with Magic Studio AI. Templates, brand kit, video editor, bulk create, resize.",
+          "best_for": ["social media design", "presentations", "brand consistency", "non-designers"],
+          "status": "active",
+          "priority": 7
+        }
+      }
+    },
+    "SEO/Analytics": {
+      "description": "SEO tools, YouTube optimization, and analytics",
+      "tools": {
+        "VidIQ": {
+          "url": "https://vidiq.com",
+          "ref_param": "?ref=aiflowlab",
+          "promo_code": "AIFLOWLAB",
+          "commission": "20% recurring",
+          "cookie_days": 30,
+          "tags": ["youtube", "seo", "keywords", "competitors", "trending", "ai-coach"],
+          "description": "YouTube growth suite. Keyword research, competitor tracking, AI Coach, daily ideas, thumbnail generator.",
+          "best_for": ["YouTube SEO", "channel growth", "keyword research", "content planning"],
+          "status": "active",
+          "priority": 9
+        },
+        "TubeBuddy": {
+          "url": "https://tubebuddy.com",
+          "ref_param": "?partner=aiflowlab",
+          "promo_code": "AIFLOWLAB",
+          "commission": "20% recurring",
+          "cookie_days": 30,
+          "tags": ["youtube", "seo", "bulk", "ab-test", "thumbnail"],
+          "description": "YouTube optimization toolkit. Bulk processing, A/B testing, thumbnail generator, SEO studio.",
+          "best_for": ["bulk optimization", "A/B testing", "channel management", "agencies"],
+          "status": "active",
+          "priority": 7
+        },
+        "Ahrefs": {
+          "url": "https://ahrefs.com",
+          "ref_param": "?via=aiflowlab",
+          "promo_code": "",
+          "commission": "20% recurring",
+          "cookie_days": 30,
+          "tags": ["seo", "keywords", "backlinks", "content-gap", "site-audit"],
+          "description": "Industry-standard SEO toolset. Site Explorer, Keywords Explorer, Content Explorer, Rank Tracker.",
+          "best_for": ["serious SEO", "competitor research", "content strategy", "link building"],
+          "status": "active",
+          "priority": 8
+        }
+      }
+    }
+  },
+  "disclaimers": {
+    "short": "#ad",
+    "medium": "Affiliate link — I earn a commission at no extra cost to you.",
+    "long": "Some links are affiliate links. If you purchase through them, I may earn a commission at no additional cost to you. I only recommend tools I personally use and trust. #ad #affiliate",
+    "youtube_pinned": "🔗 *Links in this video may be affiliate links. I earn a small commission at no extra cost to you. This supports the channel — thank you!* #ad",
+    "telegram_pinned": "🔗 *В некоторых ссылках — партнёрские (affiliate). Я получаю небольшую комиссию без доп. стоимости для вас. Рекомендую только то, чем сам пользуюсь.* #ad"
+  },
+  "auto_injection_rules": {
+    "youtube_shorts": {
+      "enabled": true,
+      "placement": "pinned_comment",
+      "max_links": 1,
+      "disclaimer": "youtube_pinned"
+    },
+    "instagram_reels": {
+      "enabled": true,
+      "placement": "caption_end",
+      "max_links": 1,
+      "disclaimer": "short"
+    },
+    "tiktok": {
+      "enabled": true,
+      "placement": "caption_end",
+      "max_links": 1,
+      "disclaimer": "short"
+    },
+    "telegram_channel": {
+      "enabled": true,
+      "placement": "post_end",
+      "max_links": 2,
+      "disclaimer": "medium"
+    },
+    "telegram_pinned_post": {
+      "enabled": true,
+      "placement": "full_showcase",
+      "max_links": 5,
+      "disclaimer": "telegram_pinned"
+    },
+    "link_in_bio": {
+      "enabled": true,
+      "placement": "full_showcase",
+      "max_links": 10,
+      "disclaimer": "long"
+    }
+  },
+  "fallback_tool": {
+    "category": "AI Video",
+    "tool": "InVideo AI"
+  }
+}

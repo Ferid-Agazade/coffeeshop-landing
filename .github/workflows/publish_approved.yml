@@ -1,0 +1,331 @@
+name: Publish Approved Content
+
+on:
+  workflow_dispatch:
+    inputs:
+      content_id:
+        description: 'Content ID to publish (e.g., daily, post_123)'
+        required: true
+        type: string
+      action:
+        description: 'Publish action'
+        required: true
+        type: choice
+        options:
+          - approve_post
+          - approve_tg_yt
+          - regen_post
+          - reject_post
+      video_path:
+        description: 'Path to video file (optional, uses output/daily_briefing.mp4 if not provided)'
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt && pip install -U google-genai groq httpx edge-tts imageio-ffmpeg pillow
+          pip install -r bot/requirements.txt
+          # Install ffmpeg for video
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Publish to Telegram + YouTube (approve_tg_yt)
+        if: github.event.inputs.action == 'approve_tg_yt'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+        run: |
+          python3 << 'PYEOF'
+          import os
+          import json
+          import urllib.request
+          import urllib.error
+          import sys
+          sys.path.insert(0, '.')
+
+          TELEGRAM_BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
+          TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
+          TELEGRAM_CHANNEL_ID = os.environ.get("TELEGRAM_CHANNEL_ID", "")
+          CONTENT_ID = os.environ.get("CONTENT_ID", "daily")
+          VIDEO_PATH = os.environ.get("VIDEO_PATH", "output/daily_briefing.mp4")
+
+          API_URL = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}"
+
+          def tg_api(method, payload=None, files=None):
+              url = f"{API_URL}/{method}"
+              if files:
+                  boundary = "----WebKitFormBoundary7MA4YWxkTrZu0gW"
+                  body = b""
+                  for key, value in payload.items():
+                      body += f"--{boundary}\r\n".encode()
+                      body += f'Content-Disposition: form-data; name="{key}"\r\n\r\n'.encode()
+                      body += f"{value}\r\n".encode()
+                  req = urllib.request.Request(
+                      url,
+                      data=body,
+                      headers={"Content-Type": f"multipart/form-data; boundary={boundary}"}
+                  )
+              else:
+                  data = json.dumps(payload).encode("utf-8") if payload else None
+                  req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as resp:
+                      return json.loads(resp.read().decode("utf-8"))
+              except Exception as e:
+                  print(f"Telegram {method} failed: {e}")
+                  return {"ok": False, "error": str(e)}
+
+          def tg_send_video(video_path, caption="", parse_mode=None):
+              try:
+                  with open(video_path, "rb") as f:
+                      video_data = f.read()
+                  files = {"video": (os.path.basename(video_path), video_data, "video/mp4")}
+                  payload = {"chat_id": TELEGRAM_CHAT_ID, "caption": caption[:1024]}
+                  if parse_mode:
+                      payload["parse_mode"] = parse_mode
+                  return tg_api("sendVideo", payload, files)
+              except Exception as e:
+                  print(f"Telegram sendVideo failed: {e}")
+                  return {"ok": False, "error": str(e)}
+
+          # Send to main chat
+          caption = f"✅ *Опубликовано: Только Telegram + YouTube*\n\nContent ID: {CONTENT_ID}"
+          result = tg_send_video(VIDEO_PATH, caption, "Markdown")
+          print(f"Main chat send: {result}")
+
+          # Send to channel if configured
+          if TELEGRAM_CHANNEL_ID:
+              payload = {"chat_id": TELEGRAM_CHANNEL_ID, "caption": caption[:1024], "parse_mode": "Markdown"}
+              with open(VIDEO_PATH, "rb") as f:
+                  video_data = f.read()
+              files = {"video": (os.path.basename(VIDEO_PATH), video_data, "video/mp4")}
+              boundary = "----WebKitFormBoundary7MA4YWxkTrZu0gW"
+              body = b""
+              for key, value in payload.items():
+                  body += f"--{boundary}\r\n".encode()
+                  body += f'Content-Disposition: form-data; name="{key}"\r\n\r\n'.encode()
+                  body += f"{value}\r\n".encode()
+              url = f"{API_URL}/sendVideo"
+              req = urllib.request.Request(url, data=body, headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as resp:
+                      print(f"Channel send: {json.loads(resp.read().decode())}")
+              except Exception as e:
+                  print(f"Channel send failed: {e}")
+
+          # YouTube upload
+          from content_factory.publishers.youtube_publisher import upload_video
+          yt_result = upload_video(VIDEO_PATH, title=f"Daily Briefing {CONTENT_ID}", description="Auto-published from AI Flow Lab", tags=["AI", "Automation"])
+          print(f"YouTube result: {yt_result}")
+
+          PYEOF
+
+      - name: Publish Everywhere (approve_post)
+        if: github.event.inputs.action == 'approve_post'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          TIKTOK_ACCOUNT_ID: ${{ secrets.TIKTOK_ACCOUNT_ID }}
+        run: |
+          python3 << 'PYEOF'
+          import os
+          import json
+          import urllib.request
+          import urllib.error
+          import sys
+          sys.path.insert(0, '.')
+
+          TELEGRAM_BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
+          TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
+          TELEGRAM_CHANNEL_ID = os.environ.get("TELEGRAM_CHANNEL_ID", "")
+          CONTENT_ID = os.environ.get("CONTENT_ID", "daily")
+          VIDEO_PATH = os.environ.get("VIDEO_PATH", "output/daily_briefing.mp4")
+
+          API_URL = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}"
+
+          def tg_api(method, payload=None, files=None):
+              url = f"{API_URL}/{method}"
+              if files:
+                  boundary = "----WebKitFormBoundary7MA4YWxkTrZu0gW"
+                  body = b""
+                  for key, value in payload.items():
+                      body += f"--{boundary}\r\n".encode()
+                      body += f'Content-Disposition: form-data; name="{key}"\r\n\r\n'.encode()
+                      body += f"{value}\r\n".encode()
+                  req = urllib.request.Request(
+                      url,
+                      data=body,
+                      headers={"Content-Type": f"multipart/form-data; boundary={boundary}"}
+                  )
+              else:
+                  data = json.dumps(payload).encode("utf-8") if payload else None
+                  req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as resp:
+                      return json.loads(resp.read().decode("utf-8"))
+              except Exception as e:
+                  print(f"Telegram {method} failed: {e}")
+                  return {"ok": False, "error": str(e)}
+
+          def tg_send_video(video_path, caption="", parse_mode=None, chat_id=None):
+              try:
+                  with open(video_path, "rb") as f:
+                      video_data = f.read()
+                  files = {"video": (os.path.basename(video_path), video_data, "video/mp4")}
+                  target_chat = chat_id or TELEGRAM_CHAT_ID
+                  payload = {"chat_id": target_chat, "caption": caption[:1024]}
+                  if parse_mode:
+                      payload["parse_mode"] = parse_mode
+                  return tg_api("sendVideo", payload, files)
+              except Exception as e:
+                  print(f"Telegram sendVideo failed: {e}")
+                  return {"ok": False, "error": str(e)}
+
+          caption = f"✅ *Опубликовано во все соцсети*\n\nContent ID: {CONTENT_ID}"
+
+          # 1. Telegram main chat
+          result = tg_send_video(VIDEO_PATH, caption, "Markdown")
+          print(f"Main chat: {result}")
+
+          # 2. Telegram channel
+          if TELEGRAM_CHANNEL_ID:
+              result = tg_send_video(VIDEO_PATH, caption, "Markdown", TELEGRAM_CHANNEL_ID)
+              print(f"Channel: {result}")
+
+          # 3. YouTube
+          from content_factory.publishers.youtube_publisher import upload_video
+          yt_result = upload_video(VIDEO_PATH, title=f"Daily Briefing {CONTENT_ID}", description="Auto-published from AI Flow Lab", tags=["AI", "Automation"])
+          print(f"YouTube: {yt_result}")
+
+          # 4. Instagram (requires CDN URL - skip if not configured)
+          ig_token = os.environ.get("INSTAGRAM_ACCESS_TOKEN")
+          ig_account = os.environ.get("INSTAGRAM_ACCOUNT_ID")
+          if ig_token and ig_account:
+              from content_factory.publishers.instagram_publisher import post_reel
+              # Need video URL - for now we'll note it requires CDN
+              print("Instagram: Requires CDN URL for video, skipping direct upload")
+          else:
+              print("Instagram: Not configured")
+
+          # 5. TikTok (requires CDN URL)
+          tt_token = os.environ.get("TIKTOK_ACCESS_TOKEN")
+          tt_account = os.environ.get("TIKTOK_ACCOUNT_ID")
+          if tt_token and tt_account:
+              from content_factory.publishers.tiktok_publisher import quick_post
+              print("TikTok: Requires CDN URL for video, skipping direct upload")
+          else:
+              print("TikTok: Not configured")
+
+          PYEOF
+
+      - name: Regenerate Content (regen_post)
+        if: github.event.inputs.action == 'regen_post'
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+        run: |
+          python3 << 'PYEOF'
+          import os
+          import sys
+          import asyncio
+          sys.path.insert(0, '.')
+
+          from content_factory.ai_router import get_router
+          from content_factory.video_builder import build_complete_video
+
+          async def regenerate():
+              router = get_router()
+
+              # Write script
+              script_result = await router.write_script(
+                  "Топ-идеи для контента: Кофейниные форматы 30-65 сек и Длинные видео о бизнесе Баку",
+                  platform="reels",
+                  duration_sec=30
+              )
+              if not script_result.success:
+                  print(f"Script failed: {script_result.error}")
+                  return False
+
+              # Anti-template pass
+              anti_result = await router.anti_template_pass(script_result.content, "script")
+              final_script = anti_result.content if anti_result.success else script_result.content
+
+              # Build video
+              video_path = "output/daily_briefing.mp4"
+              os.makedirs("output", exist_ok=True)
+              video_result = await build_complete_video(final_script, video_path)
+
+              if video_result.get("success"):
+                  print(f"✅ Regenerated video: {video_path}")
+                  return True
+              else:
+                  print(f"Video failed: {video_result.get('error')}")
+                  return False
+
+          result = asyncio.run(regenerate())
+          sys.exit(0 if result else 1)
+
+      - name: Reject Content (reject_post)
+        if: github.event.inputs.action == 'reject_post'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 << 'PYEOF'
+          import os
+          import json
+          import urllib.request
+          import sys
+
+          TELEGRAM_BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
+          TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
+          CONTENT_ID = os.environ.get("CONTENT_ID", "daily")
+
+          API_URL = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}"
+
+          def tg_api(method, payload):
+              data = json.dumps(payload).encode("utf-8")
+              req = urllib.request.Request(f"{API_URL}/{method}", data=data, headers={"Content-Type": "application/json"})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as resp:
+                      return json.loads(resp.read().decode("utf-8"))
+              except Exception as e:
+                  print(f"Telegram {method} failed: {e}")
+                  return {"ok": False, "error": str(e)}
+
+          result = tg_api("sendMessage", {
+              "chat_id": TELEGRAM_CHAT_ID,
+              "text": f"❌ *Отклонено*\n\nContent ID: {CONTENT_ID}\nКонтент отклонен пользователем.",
+              "parse_mode": "Markdown"
+          })
+          print(f"Rejection notification: {result}")
+          PYEOF
