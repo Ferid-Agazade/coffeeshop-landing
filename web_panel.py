@@ -1,278 +1,529 @@
-import sys
-if hasattr(sys.stdout, 'reconfigure'): sys.stdout.reconfigure(encoding='utf-8', errors='replace')
-if hasattr(sys.stderr, 'reconfigure'): sys.stderr.reconfigure(encoding='utf-8', errors='replace')
-#!/usr/bin/env python3
-"""Web Panel - dark mode control center for the 12-agent army on port 8787."""
-
 import json
-import glob
 import os
 import subprocess
+import sys
 import threading
 import time
-from http.server import HTTPServer, BaseHTTPRequestHandler
-from urllib.parse import urlparse, parse_qs
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+import traceback
 
-PORT = 8787
-LOG_FILE = "logs/web_panel.log"
-LOG_LINES = []
+ROOT = Path(__file__).resolve().parent
+ARMY_DIR = ROOT / "agent_army"
+PROMPTS_FILE = ARMY_DIR / "prompts_library.json"
+NOTIFY_SCRIPT = ROOT / "scripts" / "notify_telegram.py"
 
-AGENTS = ["orchestrator", "watchdog_healer", "baku_analyst", "prompt_engineer",
-          "frontend_builder", "github_deployer", "lead_prospector", "video_agent",
-          "morning_agent", "report_agent", "analytics_agent", "trend_agent", "social_agent"]
+AGENTS = [
+    "orchestrator",
+    "watchdog_healer",
+    "baku_analyst",
+    "prompt_engineer",
+    "frontend_builder",
+    "github_deployer",
+    "lead_prospector",
+    "analytics_agent",
+    "video_agent",
+    "copywriter_agent",
+    "qa_agent",
+    "crm_agent",
+]
 
-AGENT_DIR = "agent_army"
-REPORTS_DIR = os.path.join(AGENT_DIR, "reports")
+JOBS = {}
+LOCK = threading.Lock()
+LOGS = ["[init] Пульт готов к работе на 127.0.0.1:8787"]
 
-
-def log(msg):
+def append_log(msg: str):
     ts = time.strftime("%H:%M:%S")
-    line = f"[{ts}] {msg}"
-    LOG_LINES.append(line)
-    if len(LOG_LINES) > 500:
-        LOG_LINES.pop(0)
-    try:
-        os.makedirs("logs", exist_ok=True)
-        with open(LOG_FILE, "a", encoding="utf-8") as f:
-            f.write(line + "\n")
-    except Exception:
-        pass
+    with LOCK:
+        LOGS.append(f"[{ts}] {msg}")
+        if len(LOGS) > 200:
+            del LOGS[:len(LOGS) - 200]
 
-
-def latest_report(agent):
-    pattern = os.path.join(REPORTS_DIR, f"{agent}_*.json")
-    files = glob.glob(pattern)
+def find_latest_report(agent: str):
+    patterns = [f"*{agent}*_20*.json", f"{agent}_*.json"]
+    files = []
+    for pat in patterns:
+        files.extend(ARMY_DIR.rglob(pat))
+    files = [f for f in files if f.is_file()]
     if not files:
         return None
-    files.sort(key=lambda p: os.path.getctime(p), reverse=True)
-    try:
-        with open(files[0], "r", encoding="utf-8") as f:
-            return json.load(f)
-    except Exception:
-        return None
-
-
-def agent_status(agent):
-    run_file = os.path.join(AGENT_DIR, agent, "run.py")
-    report = latest_report(agent)
-    files = glob.glob(os.path.join(REPORTS_DIR, f"{agent}_*.json"))
+    latest = max(files, key=lambda p: p.stat().st_mtime)
     return {
-        "name": agent,
-        "run_exists": os.path.exists(run_file),
-        "report_file": files[0].split("/")[-1] if files else None,
-        "report_ok": report is not None
+        "name": latest.name,
+        "updated": time.strftime("%d.%m %H:%M", time.localtime(latest.stat().st_mtime)),
     }
 
-
 def load_prompts():
-    path = os.path.join(AGENT_DIR, "prompts_library.json")
-    try:
-        with open(path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-            return data.get("prompts", [])
-    except Exception:
+    if not PROMPTS_FILE.exists():
         return []
+    try:
+        data = json.loads(PROMPTS_FILE.read_text(encoding="utf-8"))
+        if isinstance(data, list):
+            return data
+        if isinstance(data, dict) and isinstance(data.get("prompts"), list):
+            return data["prompts"]
+    except Exception as e:
+        append_log(f"[warn] Ошибка чтения prompts_library.json: {e}")
+    return []
 
-
-def find_deployed_sites():
-    sites = []
-    base = "sites_workspace"
-    if not os.path.exists(base):
-        return sites
-    for name in sorted(os.listdir(base)):
-        path = os.path.join(base, name)
-        html = os.path.join(path, "index.html")
-        if os.path.isdir(path) and os.path.exists(html):
-            sites.append({"name": name, "path": path})
-    return sites
-
-
-class PanelHandler(BaseHTTPRequestHandler):
-    def do_GET(self):
-        parsed = urlparse(self.path)
-        path = parsed.path
-        log(f"GET {path}")
-        if path == "/":
-            self.serve_home()
-        elif path == "/api/agents":
-            self.serve_agents_json()
-        elif path == "/api/prompts":
-            self.serve_prompts()
-        elif path == "/api/sites":
-            self.serve_sites_json()
-        elif path == "/api/log":
-            self.serve_log()
+def send_telegram(text: str):
+    if not NOTIFY_SCRIPT.exists():
+        append_log("[warn] scripts/notify_telegram.py не найден")
+        return
+    try:
+        res = subprocess.run(
+            [sys.executable, "-X", "utf8", str(NOTIFY_SCRIPT), text],
+            cwd=str(ROOT),
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            timeout=20,
+        )
+        if res.returncode == 0:
+            append_log("[tg] Отчёт отправлен в Telegram")
         else:
-            self.send_response(404)
-            self.send_header("Content-Type", "text/plain; charset=utf-8")
-            self.end_headers()
-            self.wfile.write(b"Not found")
+            append_log(f"[tg-err] {(res.stderr or res.stdout).strip()[:200]}")
+    except Exception as e:
+        append_log(f"[tg-err] {e}")
 
-    def serve_home(self):
-        agents = {a: agent_status(a) for a in AGENTS}
-        prompts = load_prompts()
-        sites = find_deployed_sites()
-        template = render_template(agents=agents, prompts=prompts, sites=sites)
-        self.send_response(200)
-        self.send_header("Content-Type", "text/html; charset=utf-8")
-        self.end_headers()
-        self.wfile.write(template.encode("utf-8"))
+def run_agent_job(agent: str, custom_prompt: str = ""):
+    with LOCK:
+        JOBS[agent] = {"status": "running", "code": None, "note": "Выполняется..."}
+    append_log(f"[start] Агент {agent}" + (" + свой промт" if custom_prompt else ""))
 
-    def serve_agents_json(self):
-        agents = {a: agent_status(a) for a in AGENTS}
-        self.send_response(200)
-        self.send_header("Content-Type", "application/json; charset=utf-8")
-        self.end_headers()
-        self.wfile.write(json.dumps(agents, ensure_ascii=False).encode("utf-8"))
+    env = os.environ.copy()
+    env["PYTHONUTF8"] = "1"
+    if custom_prompt:
+        env["CUSTOM_PROMPT"] = custom_prompt
 
-    def serve_prompts(self):
-        prompts = load_prompts()
-        self.send_response(200)
-        self.send_header("Content-Type", "application/json; charset=utf-8")
-        self.end_headers()
-        self.wfile.write(json.dumps({"prompts": prompts}, ensure_ascii=False).encode("utf-8"))
+    module_path = ARMY_DIR / f"{agent}.py"
+    if module_path.exists():
+        cmd = [sys.executable, "-X", "utf8", str(module_path)]
+        if custom_prompt:
+            cmd.extend(["--prompt", custom_prompt])
+    else:
+        cmd = [sys.executable, "-X", "utf8", "-m", "agent_army.orchestrator.run", "--agent", agent]
+        if custom_prompt:
+            cmd.extend(["--prompt", custom_prompt])
 
-    def serve_sites_json(self):
-        sites = find_deployed_sites()
-        self.send_response(200)
-        self.send_header("Content-Type", "application/json; charset=utf-8")
-        self.end_headers()
-        self.wfile.write(json.dumps({"sites": sites}, ensure_ascii=False).encode("utf-8"))
+    try:
+        res = subprocess.run(
+            cmd,
+            cwd=str(ROOT),
+            env=env,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            timeout=300,
+        )
+        ok = res.returncode == 0
+        tail = (res.stderr or res.stdout or "").strip().splitlines()
+        last_line = tail[-1][:180] if tail else ("Готово" if ok else "Ошибка без вывода")
+        with LOCK:
+            JOBS[agent] = {"status": "ok" if ok else "fail", "code": res.returncode, "note": last_line}
+        append_log(f"[{'ok' if ok else 'fail'}] {agent} (code={res.returncode}): {last_line}")
+        send_telegram(f"{'OK' if ok else 'FAIL'} {agent}: {last_line}")
+        # Log errors to web_panel_err.log
+        if res.returncode != 0:
+            err_msg = f"[{time.strftime('%H:%M:%S')}] Agent {agent} failed with code {res.returncode}: {last_line}"
+            try:
+                with open(ROOT / "web_panel_err.log", "a", encoding="utf-8") as f:
+                    f.write(err_msg + "\n")
+            except Exception:
+                pass
+    except Exception as e:
+        with LOCK:
+            JOBS[agent] = {"status": "fail", "code": -1, "note": str(e)[:180]}
+        append_log(f"[fail] {agent}: {e}")
+        send_telegram(f"FAIL {agent}: {e}")
+        # Log to error log
+        try:
+            with open(ROOT / "web_panel_err.log", "a", encoding="utf-8") as f:
+                f.write(f"[{time.strftime('%H:%M:%S')}] Agent {agent} exception: {e}\n")
+        except Exception:
+            pass
 
-    def serve_log(self):
-        self.send_response(200)
-        self.send_header("Content-Type", "text/plain; charset=utf-8")
-        self.end_headers()
-        self.wfile.write("\n".join(LOG_LINES).encode("utf-8"))
-
-    def log_message(self, format, *args):
-        pass
-
-
-def render_template(agents, prompts, sites):
-    agent_html = ""
-    for a, info in agents.items():
-        agent_html += f'<div class="agent-card"><h3>{a}</h3>'
-        if info["run_exists"]:
-            agent_html += f'<button class="btn-run" data-agent="{a}">Запуск</button>'
-        else:
-            agent_html += '<span class="status-missing">Нет run.py</span>'
-        agent_html += "</div>"
-
-    prompt_html = ""
-    for p in prompts[:8]:
-        prompt_html += f'<div class="prompt-card"><p>{p["prompt"]}</p></div>'
-
-    site_html = ""
-    for s in sites[:6]:
-        site_html += f'<div class="site-card"><a href="https://ferid-agazade.github.io/{s["name"]}/" target="_blank">{s["name"]}</a> <button class="btn-copy" data-url="https://ferid-agazade.github.io/{s["name"]}/">Copy</button></div>'
-
-    TEMPLATE = '''<!DOCTYPE html>
-<html lang="az" style="margin:0;padding:0;font-family:'Inter','JetBrains Mono',sans-serif;background:#0B0F14;color:#F1F8F0;min-height:100vh">
+HTML_PAGE = r"""<!doctype html>
+<html lang="ru">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пульт агентов — Баку</title>
 <style>
-:root{{--bg:#0B0F14;--card:#131922;--accent:#10B981;--text:#F1F8F0;--muted:#64748B}}
-*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--text);font-family:'Inter',sans-serif}}
-a{{color:var(--accent);text-decoration:none}}a:hover{{color:#84CC16}}
-.container{{max-width:1200px;margin:0 auto;padding:20px}}
-.header{{background:var(--card);padding:20px;border-radius:8px;margin-bottom:20px}}
-.section{{background:var(--card);padding:20px;border-radius:8px;margin-bottom:20px}}
-.agent-card{{margin-bottom:12px}}
-.prompt-card{{margin-bottom:10px;padding:10px;background:#1e293b;border-radius:4px}}
-.site-card{{margin-bottom:12px}}
-.btn{{display:inline-block;padding:8px 16px;background:var(--accent);color:#000;border:none;border-radius:4px;font-family:'Inter',sans-serif;cursor:pointer}}
-.btn-copy{{background:#06B6D4;padding:4px 8px;margin-left:8px;font-size:0.8em}}
-.btn-run{{background:#F59E0B}}
-.log{{background:#0f172a;padding:10px;margin-top:20px;border-radius:4px;max-height:300px;overflow:auto;font-family:'JetBrains Mono',monospace;font-size:12px;color:#94a3b8}}
-@media(max-width:600px){{.container{{padding:10px}}}button{{width:100%;margin:4px 0}}}
+  :root {
+    --bg: #0b0d12;
+    --panel: #131722;
+    --panel-2: #191f2e;
+    --line: #262e42;
+    --text: #eef2f7;
+    --muted: #9aa6b8;
+    --accent: #4f8cff;
+    --accent-2: #22c55e;
+    --warn: #f59e0b;
+    --err: #ef4444;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  .layout {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 24px;
+    display: grid;
+    gap: 20px;
+  }
+  .topbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px 22px;
+  }
+  .title { font-size: 20px; font-weight: 700; margin: 0; }
+  .subtitle { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  button, a.btn {
+    border: 1px solid var(--line);
+    background: var(--panel-2);
+    color: var(--text);
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.15s ease;
+  }
+  button:hover, a.btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 20px;
+  }
+  @media (max-width: 960px) { .grid-2 { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px 20px;
+  }
+  .card h2 { margin: 0 0 12px; font-size: 15px; }
+  label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+  select, textarea, input {
+    width: 100%;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 13px;
+    font-family: inherit;
+  }
+  textarea { min-height: 112px; resize: vertical; }
+  .row { display: flex; gap: 10px; margin-top: 10px; align-items: center; flex-wrap: wrap; }
+  .agents-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+  }
+  .agent {
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .agent-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .agent-name { font-weight: 700; font-size: 14px; }
+  .badge {
+    font-size: 11px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: #1f2738;
+    color: var(--muted);
+  }
+  .badge.running { background: rgba(245,158,11,0.18); color: #fcd34d; }
+  .badge.ok { background: rgba(34,197,94,0.18); color: #86efac; }
+  .badge.fail { background: rgba(239,68,68,0.18); color: #fca5a5; }
+  .meta { font-size: 12px; color: var(--muted); line-height: 1.4; word-break: break-word; }
+  .logs {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px;
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    max-height: 260px;
+    overflow: auto;
+    white-space: pre-wrap;
+  }
 </style>
 </head>
 <body>
-<div class="container">
-<div class="header">
-<h1>🏎️ Agent Army Control Panel</h1>
-<p>Пульт управления 12 агентами · Порт 8787</p>
-</div>
+<div class="layout">
+  <div class="topbar">
+    <div>
+      <h1 class="title">Пульт управления агентами</h1>
+      <div class="subtitle" id="summary">127.0.0.1:8787 · Загрузка статуса...</div>
+    </div>
+    <div class="actions">
+      <button class="primary" onclick="runAll()">Запустить всех 12</button>
+      <button onclick="sendTgSummary()">Отчёт в Telegram</button>
+      <a class="btn" href="/leads" target="_blank">База клиентов</a>
+    </div>
+  </div>
 
-<div class="section">
-<h2>12 Агентов</h2>
-{agent_html}
-</div>
+  <div class="grid-2">
+    <div class="card">
+      <h2>Свой промт (на русском)</h2>
+      <label for="targetAgent">Куда отправить задачу</label>
+      <select id="targetAgent"></select>
+      <label for="customPrompt" style="margin-top:10px;">Текст промта</label>
+      <textarea id="customPrompt" placeholder="Например: Сделай оффер и WhatsApp-сообщение для клиники косметологии в центре Баку, тариф 60 AZN."></textarea>
+      <div class="row">
+        <button class="primary" onclick="runCustom()">Отправить и запустить</button>
+        <button onclick="clearPrompt()">Очистить</button>
+      </div>
+    </div>
 
-<div class="section">
-<h2>Готовые промпты (nişi Baku)</h2>
-{prompt_html}
-</div>
+    <div class="card">
+      <h2>Библиотека промтов</h2>
+      <label for="promptSelect">Выберите готовый промт из prompts_library.json</label>
+      <select id="promptSelect" onchange="applyLibraryPrompt()"></select>
+      <div class="meta" id="promptInfo" style="margin-top:10px;">Промты не загружены</div>
+      <div class="row">
+        <button onclick="applyLibraryPrompt()">Подставить в поле слева</button>
+      </div>
+    </div>
+  </div>
 
-<div class="section">
-<h2>Сайты-заказчики</h2>
-{site_html}
-</div>
+  <div class="card">
+    <h2>12 агентов</h2>
+    <div class="agents-grid" id="agentsGrid"></div>
+  </div>
 
-<div class="section">
-<h2>Свой промпт</h2>
-<input type="text" id="customPrompt" placeholder="Введите промпт..." style="width:100%;padding:8px;margin:8px 0;border:1px solid var(--muted);background:#0f172a;color:var(--text);border-radius:4px">
-<select id="agentSelect" style="width:100%;padding:8px;margin:8px 0;border:1px solid var(--muted);background:#0f172a;color:var(--text);border-radius:4px">
-<option value="">-- Выберите агента низи --</option>
-{options_html}
-</select>
-<button onclick="runCustom()" class="btn">Выполнить</button>
-</div>
-
-<div class="section">
-<h2>Живой лог</h2>
-<div class="log" id="logArea"></div>
-</div>
+  <div class="card">
+    <h2>Живой лог</h2>
+    <div class="logs" id="logsBox"></div>
+  </div>
 </div>
 
 <script>
-function updateLogs(){fetch("/api/log").then(r=>r.text()).then(d=>{document.getElementById("logArea").innerText=d})}
-setInterval(updateLogs,3000)
-updateLogs()
-document.querySelectorAll(".btn-run").forEach(b=>b.onclick=()=>{const a=b.dataset.agent;fetch(`/distribute?task=run+${a}`).then(()=>updateLogs())})
-document.querySelectorAll(".btn-copy").forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(b.dataset.url)})
-document.querySelector("#customPrompt").addEventListener("keypress",e=>{if(e.key==="Enter")runCustom()})
-function runCustom(){const p=document.getElementById("customPrompt").value;const s=document.getElementById("agentSelect").value;if(!p||!s)return;fetch(`/distribute?task=custom+${s}+${encodeURIComponent(p)}`).then(()=>{document.getElementById("customPrompt").value="";updateLogs()})}
+let libraryData = [];
+
+async function loadState() {
+  const res = await fetch('/api/state', { cache: 'no-store' });
+  const data = await res.json();
+
+  const sel = document.getElementById('targetAgent');
+  if (!sel.options.length) {
+    data.agents.forEach(a => {
+      const opt = document.createElement('option');
+      opt.value = a.name;
+      opt.textContent = a.name;
+      sel.appendChild(opt);
+    });
+  }
+
+  libraryData = data.prompts || [];
+  const pSel = document.getElementById('promptSelect');
+  if (pSel.options.length !== libraryData.length + 1) {
+    pSel.innerHTML = '<option value="">— Выберите промт —</option>';
+    libraryData.forEach((p, idx) => {
+      const opt = document.createElement('option');
+      opt.value = idx;
+      const title = p.title || p.name || p.niche || `Промт #${idx + 1}`;
+      opt.textContent = `${idx + 1}. ${title}`;
+      pSel.appendChild(opt);
+    });
+  }
+
+  // Add gallery button to actions - redirect to leads page (clients gallery)
+  const galleryBtn = document.querySelector('.actions a[href="/leads"]');
+  if (galleryBtn) {
+    galleryBtn.textContent = 'Витрина клиентов';
+    galleryBtn.style.background = 'var(--accent)';
+    galleryBtn.style.color = '#fff';
+  }
+  }
+
+  const runningCount = data.agents.filter(a => a.status === 'running').length;
+  document.getElementById('summary').textContent =
+    `127.0.0.1:8787 · Промтов в базе: ${libraryData.length} · Активно: ${runningCount}`;
+
+  const grid = document.getElementById('agentsGrid');
+  grid.innerHTML = '';
+  data.agents.forEach(a => {
+    const el = document.createElement('div');
+    el.className = 'agent';
+    const badgeClass = a.status === 'running' ? 'running' : a.status === 'ok' ? 'ok' : a.status === 'fail' ? 'fail' : '';
+    const reportText = a.latest_report ? `${a.latest_report.name} (${a.latest_report.updated})` : 'Отчётов пока нет';
+    el.innerHTML = `
+      <div>
+        <div class="agent-top">
+          <span class="agent-name">${a.name}</span>
+          <span class="badge ${badgeClass}">${a.status}</span>
+        </div>
+        <div class="meta" style="margin-top:8px;">${a.note || 'Ожидает запуска'}</div>
+        <div class="meta" style="margin-top:4px;">${reportText}</div>
+      </div>
+      <div class="row" style="margin-top:4px;">
+        <button onclick="runAgent('${a.name}')">Запустить</button>
+      </div>
+    `;
+    grid.appendChild(el);
+  });
+
+  document.getElementById('logsBox').textContent = (data.logs || []).join('\n');
+}
+
+function applyLibraryPrompt() {
+  const idx = document.getElementById('promptSelect').value;
+  if (idx === '') return;
+  const item = libraryData[Number(idx)];
+  if (!item) return;
+  const text = item.prompt || item.text || JSON.stringify(item, null, 2);
+  document.getElementById('customPrompt').value = text;
+  document.getElementById('promptInfo').textContent =
+    `Ниша: ${item.niche || '—'} · Язык: ${item.lang || 'RU/AZ'}`;
+}
+
+function clearPrompt() {
+  document.getElementById('customPrompt').value = '';
+}
+
+async function runAgent(agent, promptText = '') {
+  await fetch('/api/run', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ agent, prompt: promptText }),
+  });
+  setTimeout(loadState, 300);
+}
+
+async function runCustom() {
+  const agent = document.getElementById('targetAgent').value || 'orchestrator';
+  const promptText = document.getElementById('customPrompt').value.trim();
+  if (!promptText) {
+    alert('Введите текст промта на русском.');
+    return;
+  }
+  await runAgent(agent, promptText);
+}
+
+async function runAll() {
+  await fetch('/api/run_all', { method: 'POST' });
+  setTimeout(loadState, 300);
+}
+
+async function sendTgSummary() {
+  await fetch('/api/tg', { method: 'POST' });
+  setTimeout(loadState, 500);
+}
+
+loadState();
+setInterval(loadState, 2500);
 </script>
 </body>
-</html>'''
+</html>
+"""
 
-    options_html = "".join(f'<option value="{a}">{a}</option>' for a in AGENTS)
-
-    html = TEMPLATE
-    html = html.replace("{agent_html}", str(agent_html))
-    html = html.replace("{prompt_html}", str(prompt_html))
-    html = html.replace("{site_html}", str(site_html))
-    html = html.replace("{options_html}", str(options_html))
-    return html
-
-
-def main():
-    os.makedirs("logs", exist_ok=True)
-    server = HTTPServer(("127.0.0.1", PORT), PanelHandler)
-    log(f"Panel started on http://127.0.0.1:{PORT}")
-    print(f"Panel started on http://127.0.0.1:{PORT}")
-    try:
-        server.serve_forever()
-    except KeyboardInterrupt:
+class Handler(BaseHTTPRequestHandler):
+    def log_message(self, *args):
         pass
-    finally:
-        server.server_close()
 
+    def _send_json(self, obj, code=200):
+        raw = json.dumps(obj, ensure_ascii=False).encode("utf-8")
+        self.send_response(code)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(raw)))
+        self.end_headers()
+        self.wfile.write(raw)
+
+    def do_GET(self):
+        if self.path == "/api/state":
+            with LOCK:
+                agents_payload = []
+                for name in AGENTS:
+                    job = JOBS.get(name, {"status": "idle", "code": None, "note": "Ожидает запуска"})
+                    agents_payload.append({
+                        "name": name,
+                        "status": job["status"],
+                        "code": job["code"],
+                        "note": job["note"],
+                        "latest_report": find_latest_report(name),
+                    })
+                payload = {
+                    "agents": agents_payload,
+                    "prompts": load_prompts(),
+                    "logs": list(LOGS),
+                }
+            self._send_json(payload)
+            return
+
+        if self.path == "/leads":
+            csv_path = ROOT / "baku-leads.csv"
+            rows = csv_path.read_text(encoding="utf-8", errors="replace") if csv_path.exists() else "Файл baku-leads.csv не найден"
+            html = f"<!doctype html><meta charset='utf-8'><body style='background:#0b0d12;color:#eef2f7;font-family:monospace;padding:24px'><h2>baku-leads.csv</h2><pre>{rows}</pre></body>"
+            raw = html.encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.end_headers()
+            self.wfile.write(raw)
+            return
+
+        raw = HTML_PAGE.encode("utf-8")
+        self.send_response(200)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(raw)))
+        self.end_headers()
+        self.wfile.write(raw)
+
+    def do_POST(self):
+        length = int(self.headers.get("Content-Length", "0") or "0")
+        body = self.rfile.read(length).decode("utf-8", errors="replace") if length else "{}"
+        try:
+            data = json.loads(body) if body.strip() else {}
+        except Exception:
+            data = {}
+
+        if self.path == "/api/run":
+            agent = data.get("agent") or "orchestrator"
+            prompt_text = (data.get("prompt") or "").strip()
+            threading.Thread(target=run_agent_job, args=(agent, prompt_text), daemon=True).start()
+            self._send_json({"ok": True, "agent": agent})
+            return
+
+        if self.path == "/api/run_all":
+            def _all():
+                for a in AGENTS:
+                    run_agent_job(a, "")
+            threading.Thread(target=_all, daemon=True).start()
+            self._send_json({"ok": True})
+            return
+
+        if self.path == "/api/tg":
+            threading.Thread(target=send_telegram, args=("Пульт 8787: запрос ручного отчёта",), daemon=True).start()
+            self._send_json({"ok": True})
+            return
+
+        self._send_json({"ok": False, "error": "unknown endpoint"}, 404)
 
 if __name__ == "__main__":
-    main()
-
-def _run_checked_and_notify(cmd, task_label):
-    import subprocess, sys
-    res = subprocess.run(cmd, cwd=str(Path(__file__).resolve().parent), capture_output=True, text=True, encoding="utf-8", errors="replace")
-    notify = Path(__file__).resolve().parent / "scripts" / "notify_telegram.py"
-    if res.returncode != 0:
-        err_tail = (res.stderr or res.stdout or "Unknown error")[-400:]
-        if notify.exists():
-            subprocess.run([sys.executable, "-X", "utf8", str(notify), f"[FAIL] {task_label}: {err_tail}"])
-        raise RuntimeError(err_tail)
-    if notify.exists():
-        subprocess.run([sys.executable, "-X", "utf8", str(notify), f"[OK] {task_label} ????????? ???????."])
-    return res.stdout
+    server = ThreadingHTTPServer(("127.0.0.1", 8787), Handler)
+    server.serve_forever()

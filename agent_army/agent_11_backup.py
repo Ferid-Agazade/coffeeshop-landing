@@ -80,8 +80,8 @@ def run(ctx: C.Ctx) -> C.Result:
     for old in olds[: max(0, len(olds) - int(cfg["backup_keep"]))]:
         try:
             old.unlink()
-        except OSError:
-            pass
+        except OSError as e:
+            print(f"Warning: could not delete old backup {e.filename}: {e}")
     if skipped:
         res.bump(C.WARN, f"пропущено файлов: {len(skipped)}, например {skipped[0]}")
     res.summary = f"{n} файлов, {out.stat().st_size / 1024 / 1024:.1f} МБ → {out.name}"

@@ -95,8 +95,8 @@ def load_leads():
             data = json.loads(j.read_text(encoding="utf-8"))
             if isinstance(data, list):
                 return data, "leads.json"
-        except ValueError:
-            pass
+        except ValueError as e:
+            print(f"Warning: invalid JSON in leads.json: {e}")
     for f in sorted(bs.glob("*.csv")):
         with open(f, encoding="utf-8-sig", newline="") as fh:
             rows = list(csv.DictReader(fh))

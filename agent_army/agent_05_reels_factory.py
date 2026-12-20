@@ -28,8 +28,8 @@ def _mp4s() -> dict:
             for p in base.rglob("*.mp4"):
                 try:
                     out[str(p)] = p.stat().st_mtime
-                except OSError:
-                    pass
+                except OSError as e:
+                    print(f"Warning: could not stat {p}: {e}")
     return out
 
 

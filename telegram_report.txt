@@ -1,0 +1,20 @@
+web_panel.py (8787): итог проверки и статус запуска.
+Агентов: 12 шт.
+Промптов в базе: 44 шт.
+Статус агентов:
+  - orchestrator: idle
+  - watchdog_healer: has_report
+  - baku_analyst: has_report
+  - prompt_engineer: idle
+  - frontend_builder: idle
+  - github_deployer: idle
+  - lead_prospector: has_report
+  - analytics_agent: has_report
+  - video_agent: idle
+  - copywriter_agent: idle
+  - qa_agent: idle
+  - crm_agent: idle
+prompts_library.json: Валиден и загружается корректно
+RUN_AGENTS.bat: Проверка порта 8787, UTF-8, редирект логов
+wa.me ссылки: target=_blank, rel=noopener noreferrer (обновлено)
+ValueError: обработан через try/except и ведение лога ошибок web_panel_err.log
