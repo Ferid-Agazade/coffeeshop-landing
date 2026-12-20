@@ -9,6 +9,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+
+<style id="emerald-scroll">
+  html { scrollbar-color: #c9a84c #061812; }
+  ::-webkit-scrollbar { width: 10px; background: #061812; }
+  ::-webkit-scrollbar-track { background: #061812; }
+  ::-webkit-scrollbar-thumb { background: #c9a84c; border-radius: 5px; }
+</style>
+
 </head>
 <body>
 <header>
@@ -45,5 +53,40 @@
 
 <footer data-i="ft"></footer>
 <script type="module" src="app.js"></script>
+<a href="https://wa.me994500000000" class="wa-float" target="_blank" rel="noopener">WhatsApp</a>
+
+<section id="perfume-renders" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:32px 5%;background:#061812;">
+  <img src="assets/perfume-1.png" alt="?meraude Priv? 01" style="width:100%;border-radius:12px;object-fit:cover;">
+  <img src="assets/perfume-2.png" alt="?meraude Priv? 02" style="width:100%;border-radius:12px;object-fit:cover;">
+  <img src="assets/perfume-3.png" alt="?meraude Priv? 03" style="width:100%;border-radius:12px;object-fit:cover;">
+  <img src="assets/perfume-4.png" alt="?meraude Priv? 04" style="width:100%;border-radius:12px;object-fit:cover;">
+  <img src="assets/perfume-5.png" alt="?meraude Priv? 05" style="width:100%;border-radius:12px;object-fit:cover;">
+  <img src="assets/perfume-6.png" alt="?meraude Priv? 06" style="width:100%;border-radius:12px;object-fit:cover;">
+</section>
+<canvas id="gold-drops-canvas" style="position:fixed;inset:0;pointer-events:none;z-index:1;"></canvas>
+<script>
+(function(){
+  const c = document.getElementById('gold-drops-canvas');
+  if (!c) return;
+  const ctx = c.getContext('2d');
+  let w = c.width = window.innerWidth, h = c.height = window.innerHeight;
+  window.addEventListener('resize', () => { w = c.width = window.innerWidth; h = c.height = window.innerHeight; });
+  const drops = Array.from({length: 28}, () => ({
+    x: Math.random() * w, y: Math.random() * h,
+    r: 1.5 + Math.random() * 2.5, vy: 0.4 + Math.random() * 0.9
+  }));
+  function tick(){
+    ctx.clearRect(0, 0, w, h);
+    ctx.fillStyle = 'rgba(212, 175, 55, 0.45)';
+    for (const d of drops) {
+      ctx.beginPath(); ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2); ctx.fill();
+      d.y += d.vy; if (d.y > h) { d.y = -10; d.x = Math.random() * w; }
+    }
+    requestAnimationFrame(tick);
+  }
+  tick();
+})();
+</script>
+
 </body>
 </html>
