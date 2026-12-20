@@ -1,11 +1,13 @@
 {
-  "owner_repo": "Ferid-Agazade/Ember-bloom-cooffee",
+  "owner_repo": "Ferid-Agazade/niche-perfume-baku",
   "chat_id": "1646307627",
   "reference_site": "agency-baku",
   "expected_sites": 8,
   "bot_username": "ferid_claude_helper_bot",
-  "render_url": "",
-  "pages_overrides": {},
+  "render_url": "https://onrender.com",
+  "pages_overrides": {
+    "niche-perfume-baku": "https://github.io"
+  },
   "sender_name": "",
   "demo_by_keyword": {
     "кофе": "ember-bloom",
@@ -28,5 +30,9 @@
   ],
   "backup_keep": 7,
   "backup_extra_dir": "",
-  "backup_max_file_mb": 25
+  "backup_max_file_mb": 25,
+  "ignore_sites": [
+    "ember-bloom",
+    "ember-bloom-original"
+  ]
 }
