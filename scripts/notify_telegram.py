@@ -1,3 +1,41 @@
+"""Send a single verified report using the existing bot account."""
+import argparse
+import os
+import sys
+from pathlib import Path
+import requests
+from dotenv import dotenv_values
+
+
+def send_verified_report(message, chat_id=None):
+    root = Path(__file__).resolve().parents[1]
+    target = str(chat_id or '1646307627')
+    if target != '1646307627':
+        raise ValueError('Unexpected recipient')
+    token = (os.getenv('TELEGRAM_BOT_TOKEN') or dotenv_values(root/'.env').get('TELEGRAM_BOT_TOKEN')
+             or dotenv_values(root/'bot/.env').get('TELEGRAM_BOT_TOKEN'))
+    if not token:
+        return False
+    try:
+        r = requests.post(f'https://api.telegram.org/bot{token}/sendMessage',
+                          json={'chat_id':target,'text':message,'disable_web_page_preview':True},
+                          timeout=25,allow_redirects=False)
+        data = r.json()
+        if r.ok and data.get('ok') and str(data['result']['chat']['id']) == target:
+            print('Telegram confirmed',data['result']['message_id'])
+            return True
+        print('Telegram HTTP',r.status_code)
+    except Exception as exc:
+        print(type(exc).__name__)
+    return False
+
+
+if __name__ == '__main__' and '--text' in sys.argv:
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--text', '--report', '--alert', required=True)
+    sys.exit(0 if send_verified_report(parser.parse_args().text) else 1)
+
+
 #!/usr/bin/env python3
 """Telegram notification script for the agent army system.
 

@@ -49,7 +49,7 @@ function render() {
         ${[4, 5, 6].map((j, r) => `<p><b>${t[['nt', 'nm', 'nb'][r]]}</b>${p[j].split(',').map(nn).join(', ')}</p>`).join('')}
         <h4>${t.vol}</h4>
         <div class="vols">${[0, 1, 2].map(v => `<button class="v${vol[i] === v ? ' on' : ''}" data-k="${i}" data-v="${v}">${volLabel(i, v)}<b>${p[3][v]} ₼</b></button>`).join('')}</div>
-        <a class="ord" target="_blank" rel="noopener" href="${wa(i)}">${t.ord}</a>
+        <a class="ord" target="_blank" href="${wa(i)}" rel="noopener noreferrer">${t.ord}</a>
       </div></div></div>
     </article>`).join('');
 }

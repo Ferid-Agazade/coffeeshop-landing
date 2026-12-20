@@ -280,7 +280,33 @@ def deploy_site(
     return live_url
 
 
+def deploy_perfume_links():
+    """Update only order links on the existing Pages branch, preserving public assets."""
+    import subprocess, tempfile
+    from pathlib import Path
+    with tempfile.TemporaryDirectory() as folder:
+        def git(*args):
+            subprocess.run(['git','-c','credential.helper=','-c','credential.helper=!gh auth git-credential',*args],cwd=folder,check=True)
+        git('clone','--depth','1','--filter=blob:none','--sparse','--branch','master','https://github.com/Ferid-Agazade/niche-perfume-baku.git','.')
+        for name in ('index.html','app.js'):
+            p=Path(folder)/name
+            before=p.read_text(encoding='utf8')
+            after=before.replace('wa.me/994500000000"', 'wa.me/?text=Salam%2C%20parfum%20sifari%C5%9Fi"').replace('wa.me/994500000000?', 'wa.me/?').replace("const WA = '994500000000';", "const WA = '';").replace('rel="noopener"','rel="noopener noreferrer"')
+            if '994500000000' in after or 'noopener noreferrer' not in after or 'wa.me/' not in after:
+                raise ValueError('Unexpected order markup')
+            if before!=after:
+                p.write_bytes(after.encode('utf8'))
+        git('diff','--stat')
+        if subprocess.run(['git','diff','--quiet'],cwd=folder).returncode==1:
+            git('add','index.html','app.js')
+            git('commit','-m','Use recipient picker until the boutique supplies its WhatsApp number')
+            git('push','origin','master')
+        git('rev-parse','HEAD')
 def main():
+    import sys
+    if sys.argv[1:] == ['niche-perfume-baku','--links-only']:
+        return deploy_perfume_links()
+
     import argparse
 
     parser = argparse.ArgumentParser(description="Deploy site to GitHub Pages")
