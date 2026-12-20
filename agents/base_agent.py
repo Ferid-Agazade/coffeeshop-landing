@@ -17,7 +17,12 @@ import requests
 from dotenv import load_dotenv
 
 # Load environment variables from .env at project root
-PROJECT_ROOT = Path(__file__).parent.parent
+# Resolve PROJECT_ROOT: handle both package and direct imports
+try:
+    from agents.__init__ import PROJECT_ROOT as _PKG_ROOT
+    PROJECT_ROOT = Path(_PKG_ROOT).parent
+except ImportError:
+    PROJECT_ROOT = Path(__file__).parent.parent
 load_dotenv(PROJECT_ROOT / ".env")
 
 

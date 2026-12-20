@@ -274,10 +274,11 @@ def deploy_site(
         run_git_command(["git", "config", "user.name", github_username], str(repo_dir))
         run_git_command(["git", "config", "user.email", f"{github_username}@users.noreply.github.com"], str(repo_dir))
 
-        # Add, commit, push
+        # Add, commit, push (without force -- prohibited by project rules)
         run_git_command(["git", "add", "."], str(repo_dir))
         run_git_command(["git", "commit", "-m", f"Deploy {project_name} to GitHub Pages"], str(repo_dir))
-        run_git_command(["git", "push", "-u", "origin", "HEAD:main", "--force"], str(repo_dir))
+        # Push without --force; if branch diverges, pull first then push
+        run_git_command(["git", "push", "-u", "origin", "HEAD:main"], str(repo_dir))
 
         print(f"Files pushed to {repo_url}")
 
