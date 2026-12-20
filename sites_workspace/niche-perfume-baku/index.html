@@ -1,195 +1,49 @@
-<!DOCTYPE html>
-<html lang="az">
+<!doctype html>
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Niche Perfume - Baku</title>
-    <style>
-        body::-webkit-scrollbar { width: 8px; height: 8px; }
-        body::-webkit-scrollbar-track { background: rgba(6, 24, 18, 0.88); }
-        body::-webkit-scrollbar-thumb { background: rgba(6, 24, 18, 0.88); border: 2px solid #ffd700; border-radius: 4px; }
-        body::-webkit-scrollbar-thumb:hover { background: #b8e0e8; }
-        body { scrollbar-color: rgba(6, 24, 18, 0.88) #ffffff; }
-        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
-        .perfume-bottle { width: 180px; height: 280px; margin: 20px auto; position: relative; }
-        .bottle-img { width: 100%; height: 100%; object-fit: contain; border-radius: 8px; display: block; }
-        .aroma-label { text-align: center; margin-top: 8px; font-size: 13px; color: #666; }
-        .whatsapp-btn { display: inline-block; margin: 20px 0; padding: 10px 20px; background: #25d366; color: white; text-decoration: none; border-radius: 20px; font-size: 14px; }
-        .whatsapp-btn:hover { background: #128c7e; }
-        .price { font-size: 12px; color: #666; margin-top: 10px; }
-        .aromas { display: grid; gap: 15px; }
-        .aroma-btn { padding: 8px 16px; background: #eee; border: none; border-radius: 20px; font-size: 12px; cursor: pointer; }
-        .aroma-btn.active { background: #ff938b; color: white; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ÉMERAUDE PRIVÉ BAKU</title>
+<meta name="description" content="ÉMERAUDE PRIVÉ BAKU. Распив от 5 мл в Баку. Цены в AZN. Выберите получателя в WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-        <div class="container">
-        <h1>Niche Perfume - Baku</h1>
-        <p>Azerbaijani luxury fragrances</p>
-        
-        <div class="aromas" id="aromas">
-            <button class="aroma-btn active" data-aroma="1" aria-label="Aroma 1: Fresh Citrus">1</button>
-            <button class="aroma-btn" data-aroma="2" aria-label="Aroma 2: Ocean Breeze">2</button>
-            <button class="aroma-btn" data-aroma="3" aria-label="Aroma 3: Marine Notes">3</button>
-            <button class="aroma-btn" data-aroma="4" aria-label="Aroma 4: Herbal Garden">4</button>
-            <button class="aroma-btn" data-aroma="5" aria-label="Aroma 5: Spiced Warmth">5</button>
-            <button class="aroma-btn" data-aroma="6" aria-label="Aroma 6: Elegant Floral">6</button>
-        </div>
-        
-        
+<header>
+  <a class="logo" href="#top">ÉMERAUDE PRIVÉ</a>
+  <nav class="lg" aria-label="Language">
+    <button data-l="az">AZ</button><button data-l="ru">RU</button><button data-l="en">EN</button>
+  </nav>
+</header>
 
-        <!-- Perfume bottle images with lazy loading -->
-        <div class="bottle-images" style="margin: 20px 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
-            <img class="bottle-img" src="assets/images/1.png" alt="Perfume bottle 1: Fresh Citrus" loading="lazy" decoding="async" data-aroma="1">
-            <img class="bottle-img" src="assets/images/2.png" alt="Perfume bottle 2: Ocean Breeze" loading="lazy" decoding="async" data-aroma="2">
-            <img class="bottle-img" src="assets/images/3.png" alt="Perfume bottle 3: Marine Notes" loading="lazy" decoding="async" data-aroma="3">
-            <img class="bottle-img" src="assets/images/4.png" alt="Perfume bottle 4: Herbal Garden" loading="lazy" decoding="async" data-aroma="4">
-            <img class="bottle-img" src="assets/images/5.png" alt="Perfume bottle 5: Spiced Warmth" loading="lazy" decoding="async" data-aroma="5">
-            <img class="bottle-img" src="assets/images/6.png" alt="Perfume bottle 6: Elegant Floral" loading="lazy" decoding="async" data-aroma="6">
-        </div>
+<div class="cv" id="cv"><div id="bottles"></div><canvas id="c" aria-hidden="true"></canvas></div>
 
-<!-- Photorealistic Canvas scene - center floating perfume bottle with click-to-switch -->
-        <canvas id="perfumeCanvas" width="400" height="500" style="display: block; margin: 0 auto;"></canvas>
-        
-        <a class="whatsapp-btn" href="https://wa.me/+994501234567" target="_blank" rel="noopener noreferrer">+994 12 345 6789</a>
-        <p class="price">Əcəmi: ₼ 85.000</p>
+<section class="stage" id="top">
+  <div class="pin">
+
+    <div class="copy">
+      <h1>ÉMERAUDE PRIVÉ BAKU</h1>
+      <p data-i="sub"></p>
+      <button class="btn" id="go" data-i="cta"></button>
     </div>
-    <script>
-        // Perfume Canvas photorealistic scene
-        const aromas = [
-            { id: 1, name: "Fresh Citrus", color: "#FF6B6B" },
-            { id: 2, name: "Ocean Breeze", color: "#4ECDC4" },
-            { id: 3, name: "Marine Notes", color: "#45B7D1" },
-            { id: 4, name: "Herbal Garden", color: "#96CEB4" },
-            { id: 5, name: "Spiced Warmth", color: "#FFE65A" },
-            { id: 6, name: "Elegant Floral", color: "#AF52DE" }
-        ];
+    <p class="hint" data-i="hint"></p>
+    <div class="notes">
+      <div class="n n1"><h3 data-i="nt"></h3><small data-i="tt"></small><p data-n="saf,jas"></p></div>
+      <div class="n n2"><h3 data-i="nm"></h3><small data-i="tm"></small><p data-n="ar,amb"></p></div>
+      <div class="n n3"><h3 data-i="nb"></h3><small data-i="tb"></small><p data-n="fir,ced"></p></div>
+    </div>
+  </div>
+</section>
 
-        let currentAroma = 1;
+<main id="shop">
+  <h2 data-i="sh"></h2>
+  <p class="lead" data-i="ss"></p>
+  <div class="grid" id="grid"></div>
+</main>
 
-        // Create canvas context and render floating bottle
-        const canvas = document.getElementById('perfumeCanvas');
-        const ctx = canvas.getContext('2d');
-        canvas.width = 400;
-        canvas.height = 500;
-
-        // Golden micro-droplet particles
-        let droplets = [];
-        const dropletCount = 30;
-
-        function createDroplets() {
-            droplets = [];
-            for (let i = 0; i < dropletCount; i++) {
-                droplets.push({
-                    x: Math.random() * canvas.width,
-                    y: Math.random() * canvas.height,
-                    vx: (Math.random() - 0.5) * 0.5,
-                    vy: (Math.random() - 0.5) * 0.5,
-                    radius: Math.random() * 2 + 1,
-                    opacity: Math.random() * 0.5 + 0.2
-                });
-            }
-        }
-
-        // Draw perfume bottle silhouette
-        function drawBottle(centerX, centerY, aroma) {
-            const a = aromas.find(a => a.id === aroma);
-            if (!a) return;
-
-            ctx.save();
-            ctx.translate(centerX, centerY);
-
-            // Bottle body
-            ctx.fillStyle = a.color;
-            ctx.beginPath();
-            ctx.ellipse(0, 0, 60, 100, 0, 0, Math.PI * 2);
-            ctx.fill();
-            ctx.closePath();
-
-            // Neck
-            ctx.fillStyle = '#fff';
-            ctx.beginPath();
-            ctx.ellipse(0, -40, 15, 40, 0, 0, Math.PI * 2);
-            ctx.fill();
-
-            // Liquid level
-            ctx.fillStyle = 'rgba(255,255,255,0.8)';
-            ctx.beginPath();
-            ctx.ellipse(0, -20, 25, 8, 0, 0, Math.PI * 2);
-            ctx.fill();
-
-            ctx.restore();
-        }
-
-        // Draw golden micro-droplets
-        function drawDroplets() {
-            droplets.forEach(d => {
-                ctx.beginPath();
-                ctx.arc(d.x, d.y, d.radius, 0, Math.PI * 2);
-                ctx.fillStyle = 'rgba(255, 215, 0, ' + d.opacity + ')';
-                ctx.fill();
-            });
-        }
-
-        // Animation loop
-        function animate() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-            // Move and draw droplets
-            droplets.forEach(d => {
-                d.x += d.vx;
-                d.y += d.vy;
-
-                // Wrap around edges
-                if (d.x < 0) d.x = canvas.width;
-                if (d.x > canvas.width) d.x = 0;
-                if (d.y < 0) d.y = canvas.height;
-                if (d.y > canvas.height) d.y = 0;
-            });
-
-            drawBottle(canvas.width / 2, canvas.height * 0.6, currentAroma);
-            drawDroplets();
-
-            requestAnimationFrame(animate);
-        }
-
-        // Click-to-switch aroma functionality
-        const bottleImages = document.querySelectorAll('.bottle-img');
-        bottleImages.forEach(img => {
-            img.addEventListener('click', () => {
-                currentAroma = parseInt(img.dataset.aroma);
-
-                // Update active state on aroma buttons
-                document.querySelectorAll('.aroma-btn').forEach(btn => {
-                    btn.classList.toggle('active', parseInt(btn.dataset.aroma) === currentAroma);
-                });
-
-                // Update bottle image opacity feedback
-                bottleImages.forEach(i => i.style.opacity = '0.7');
-                img.style.opacity = '1';
-            });
-        });
-
-        // Scroll reaction - adjust droplet dispersion
-        let lastScrollY = 0;
-        window.addEventListener('scroll', () => {
-            const scrollY = window.scrollY;
-            const delta = scrollY - lastScrollY;
-
-            if (delta !== 0) {
-                droplets.forEach(d => {
-                    if (delta > 0) {
-                        d.vx *= 1.01;
-                    } else {
-                        d.vx *= 0.99;
-                    }
-                });
-            }
-            lastScrollY = scrollY;
-        }, { passive: true });
-
-        // Initialize
-        createDroplets();
-        animate();
-    </script></body>
+<footer data-i="ft"></footer>
+<script type="module" src="app.js"></script>
+</body>
 </html>

@@ -143,33 +143,24 @@ async def groq_chat(system_prompt: str, user_text: str, temperature: float = 0.7
         max_retries = 5
         base_delay = 1.0  # seconds
 
-    for attempt in range(max_retries):
-        try:
-            # Reduced timeout from 60s to 15s for faster response
-            response = requests.post(GROQ_URL, json=payload, headers=headers, timeout=15)
-            response.raise_for_status()
-            res = response.json()
+        for attempt in range(max_retries):
+            try:
+                response = requests.post(GROQ_URL, json=payload, headers=headers, timeout=15)
+                if response.status_code in (429, 502, 503):
+                    if attempt < max_retries - 1:
+                        jitter = random.uniform(0, 0.5 * base_delay)
+                        delay = (base_delay * (2 ** attempt)) + jitter
+                        time.sleep(delay)
+                        continue
+                    raise RuntimeError(f"Groq HTTP {response.status_code}: {response.text[:500]}")
+                response.raise_for_status()
+                res = response.json()
+                break
+            except requests.HTTPError as err:
+                if err.response is not None and err.response.status_code == 422:
+                    raise
+                raise
 
-            # Retry on transient errors (429, 502, 503) with exponential backoff + jitter
-            if response.status_code in (429, 502, 503):
-                if attempt < max_retries - 1:
-                    jitter = random.uniform(0, 0.5 * base_delay)
-                    delay = (base_delay * (2 ** attempt)) + jitter
-                    print(f"Groq HTTP {response.status_code} (attempt {attempt + 1}/{max_retries}). "
-                          f"Retrying in {delay:.2f}s...")
-                    time.sleep(delay)
-                    continue
-                # Last attempt failed - raise
-                raise RuntimeError(f"Groq HTTP {response.status_code}: {response.text[:500]}")
-
-        except requests.HTTPError as e:
-            # Re-raise 422 as-is, retry transient errors
-            if e.response is not None and e.response.status_code == 422:
-                raise  # 422 does not retry, propagate immediately
-            # Other HTTP errors - retry logic already handled above
-            raise
-
-        # Robust content extraction
         if not isinstance(res, dict):
             raise ValueError(f"Groq response is not a dict: {type(res).__name__}")
         choices = res.get("choices")
@@ -179,7 +170,6 @@ async def groq_chat(system_prompt: str, user_text: str, temperature: float = 0.7
         message = first.get("message") if isinstance(first, dict) else None
         content = message.get("content") if isinstance(message, dict) else None
 
-        # Handle content as list of parts (some providers)
         if isinstance(content, list):
             parts = []
             for part in content:
@@ -189,9 +179,41 @@ async def groq_chat(system_prompt: str, user_text: str, temperature: float = 0.7
                     parts.append(part)
             content = "".join(parts)
 
-        # Reject non-strings (numbers, dicts, None)
         if not isinstance(content, str) or not content.strip():
             raise ValueError(f"Groq content is not a non-empty string: {type(content).__name__}")
+
+        return content
+
+    except requests.HTTPError as e:
+                # Re-raise 422 as-is, retry transient errors
+                if e.response is not None and e.response.status_code == 422:
+                raise  # 422 does not retry, propagate immediately
+                # Other HTTP errors - retry logic already handled above
+                raise
+
+        # Robust content extraction
+        if not isinstance(res, dict):
+        raise ValueError(f"Groq response is not a dict: {type(res).__name__}")
+        choices = res.get("choices")
+        if not isinstance(choices, list) or not choices:
+        raise ValueError(f"Groq response has no choices: {str(res)[:500]}")
+        first = choices[0]
+        message = first.get("message") if isinstance(first, dict) else None
+        content = message.get("content") if isinstance(message, dict) else None
+
+        # Handle content as list of parts (some providers)
+        if isinstance(content, list):
+                parts = []
+                for part in content:
+                if isinstance(part, dict) and isinstance(part.get("text"), str):
+                parts.append(part["text"])
+                elif isinstance(part, str):
+                parts.append(part)
+        content = "".join(parts)
+
+        # Reject non-strings (numbers, dicts, None)
+        if not isinstance(content, str) or not content.strip():
+        raise ValueError(f"Groq content is not a non-empty string: {type(content).__name__}")
 
         return content
 
