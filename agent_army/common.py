@@ -244,7 +244,7 @@ def git(*args: str, timeout: int = 60):
     return run(["git", *args], timeout=timeout)
 
 
-def port_open(port: int, host: str = "127.0.0.1", timeout: float = 1.0) -> bool:
+def port_open(port: int, host: str = "127.0.0.1", timeout: float = 0.5) -> bool:
     try:
         with socket.create_connection((host, port), timeout=timeout):
             return True
