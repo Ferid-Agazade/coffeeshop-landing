@@ -1,0 +1,15 @@
+$ErrorActionPreference = "Stop"
+$ProjectDir = "C:\Users\Fuad\Desktop\Coffeeshop landing"
+$OutFile = Join-Path $ProjectDir "ready_to_post\chatgpt_animation.txt"
+
+$clip = Get-Clipboard -Raw
+if ([string]::IsNullOrWhiteSpace($clip)) {
+    Write-Host "[WARN] Буфер обмена пуст. Если файлы/видео от ChatGPT уже лежат в папке проекта — переходите сразу к Шагу 2." -ForegroundColor Yellow
+    exit 0
+}
+
+$outDir = Split-Path $OutFile -Parent
+if (-not (Test-Path $outDir)) { New-Item -ItemType Directory -Path $outDir | Out-Null }
+
+[System.IO.File]::WriteAllText($OutFile, $clip, (New-Object System.Text.UTF8Encoding($false)))
+Write-Host "[OK] Новая анимация от ChatGPT сохранена в $OutFile" -ForegroundColor Green

@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:\\Program Files\\Python312\\python.exe\" \"C:\\Users\\Fuad\\Desktop\\Coffeeshop landing\\scripts\\notify_telegram.py\" \"Claude Code ???????? ??????\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
