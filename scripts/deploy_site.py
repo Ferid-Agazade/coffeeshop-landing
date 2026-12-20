@@ -277,7 +277,7 @@ def deploy_site(
         # Add, commit, push
         run_git_command(["git", "add", "."], str(repo_dir))
         run_git_command(["git", "commit", "-m", f"Deploy {project_name} to GitHub Pages"], str(repo_dir))
-        run_git_command(["git", "push", "-u", "origin", "HEAD:main"], str(repo_dir))
+        run_git_command(["git", "push", "-u", "origin", "HEAD:main", "--force"], str(repo_dir))
 
         print(f"Files pushed to {repo_url}")
 
