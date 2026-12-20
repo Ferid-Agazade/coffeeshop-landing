@@ -61,3 +61,8 @@ tiktok_parsed.json
 __pycache__/
 
 
+agent_army/logs/
+agent_army/state/
+agent_army/backups/
+agent_army/reports/
+agent_army/_pre_kit/

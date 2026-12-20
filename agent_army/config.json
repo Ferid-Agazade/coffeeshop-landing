@@ -1,0 +1,32 @@
+{
+  "owner_repo": "Ferid-Agazade/Ember-bloom-cooffee",
+  "chat_id": "1646307627",
+  "reference_site": "agency-baku",
+  "expected_sites": 8,
+  "bot_username": "ferid_claude_helper_bot",
+  "render_url": "",
+  "pages_overrides": {},
+  "sender_name": "",
+  "demo_by_keyword": {
+    "кофе": "ember-bloom",
+    "парфюм": "niche-perfume-baku",
+    "детейлинг": "detailing-baku",
+    "автомойк": "detailing-baku"
+  },
+  "services": [
+    {
+      "name": "FreeLLMAPI",
+      "port": 4789,
+      "exe_name": "FreeLLMAPI.exe",
+      "exe_path": ""
+    },
+    {
+      "name": "smart_shield_proxy",
+      "port": 8089,
+      "script": "scripts/smart_shield_proxy.py"
+    }
+  ],
+  "backup_keep": 7,
+  "backup_extra_dir": "",
+  "backup_max_file_mb": 25
+}
