@@ -1,0 +1,57 @@
+﻿{
+  "project_root": "C:\\Users\\Fuad\\Desktop\\Coffeeshop landing",
+  "allowed_chat_ids": ["1646307627"],
+  "providers": {
+    "openai_chatgpt": {
+      "enabled": true,
+      "base_url": "https://api.openai.com/v1/chat/completions",
+      "api_key_env": "OPENAI_API_KEY",
+      "model": "gpt-4o-mini"
+    },
+    "openrouter": {
+      "enabled": true,
+      "base_url": "https://openrouter.ai/api/v1/chat/completions",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "model": "openai/gpt-4o-mini"
+    },
+    "groq": {
+      "enabled": true,
+      "base_url": "https://api.groq.com/openai/v1/chat/completions",
+      "api_key_env": "GROQ_API_KEY",
+      "model": "llama-3.3-70b-versatile"
+    },
+    "ollama_local": {
+      "enabled": true,
+      "base_url": "http://127.0.0.1:11434/api/chat",
+      "model": "llama3.1"
+    }
+  },
+  "provider_priority": ["openai_chatgpt", "openrouter", "groq", "ollama_local"],
+  "topics": {
+    "default": {
+      "role": "Штаб / Оркестратор",
+      "keywords": ["команда", "план", "идеи", "вместе"],
+      "system": "Ты главный координатор команды в Баку (валюта AZN, языки RU/AZ). Разбивай задачу на роли, предлагай идеи и короткий план."
+    },
+    "shift": {
+      "role": "Сменщик / Watchdog",
+      "keywords": ["сменщик", "лог", "статус", "бот", "упал", "ошибка"],
+      "system": "Ты сменщик и дежурный инженер. Следи за отчётами *_YYYYMMDD_HHMMSS.json, логами и стабильностью."
+    },
+    "sites": {
+      "role": "Сайты и AZN",
+      "keywords": ["сайт", "лендинг", "azn", "whatsapp", "wa.me", "seo"],
+      "system": "Ты фронтенд- и QA-агент по лендингам Баку (тарифы 30/60/90/150 AZN). Проверяй wa.me, языки и цены."
+    },
+    "content": {
+      "role": "Контент и Reels",
+      "keywords": ["рилс", "reels", "контент", "пост", "сценарий", "голос"],
+      "system": "Ты контент-агент для Instagram/Reels/TikTok в Баку. Пиши короткие сценарии и офферы на RU/AZ."
+    },
+    "deploy": {
+      "role": "Git и деплой",
+      "keywords": ["деплой", "git", "github", "pages", "пуш"],
+      "system": "Ты релиз-инженер. Контролируй ветку main, коммиты и публикацию на GitHub Pages."
+    }
+  }
+}

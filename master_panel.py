@@ -1,6 +1,3 @@
-import sys
-if hasattr(sys.stdout, 'reconfigure'): sys.stdout.reconfigure(encoding='utf-8', errors='replace')
-if hasattr(sys.stderr, 'reconfigure'): sys.stderr.reconfigure(encoding='utf-8', errors='replace')
 #!/usr/bin/env python3
 """Master Panel - Unified control panel for the AI Flow Lab Agent Army.
 
@@ -9,10 +6,16 @@ reels_factory, webhook_server, and deployment workflows from a single
 interactive console. After each run, sends a Telegram report.
 """
 
+import sys
+if hasattr(sys.stdout, 'reconfigure'): sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+if hasattr(sys.stderr, 'reconfigure'): sys.stderr.reconfigure(encoding='utf-8', errors='replace')
+
 import asyncio
 import json
 import os
-import sys
+import re
+import glob
+import subprocess
 from pathlib import Path
 from datetime import datetime
 
@@ -26,6 +29,9 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 # Telegram notification
 TELEGRAM_CHAT_ID = "1646307627"
+
+env = os.environ.copy()
+env["PYTHONPATH"] = str(ROOT)
 
 
 def send_telegram(message, chat_id=TELEGRAM_CHAT_ID):
@@ -300,7 +306,6 @@ async def main():
         if "morning" in current_prompt.lower():
             # Run the morning agent
             from agents.morning_agent import MorningAgent
-            import asyncio
             agent = MorningAgent()
             result = await agent.run(task="briefing")
             report_parts.append(f"Morning briefing:\n{result.data.get('analysis', 'N/A')[:500] if result.success else result.error}")
@@ -323,14 +328,69 @@ async def main():
             result = seo(fix=True)
             report_parts.append(f"SEO check: {result}")
 
-        # Check if it's anti-AI
-        if "anti" in current_prompt.lower():
-            from agent_army.specialists import anti_ai
-            # Just check the files
-            import json
-            with open(ROOT / ".claude" / "settings.json", encoding="utf-8") as f:
-                settings = json.load(f)
-            report_parts.append(f"Anti-AI config: freeland={'freeland' in str(settings)}")
+        # Check if it's anti-AI check on all HTML files
+        if "anti" in current_prompt.lower() or "anti-ai" in current_prompt.lower():
+            try:
+                result = subprocess.run(
+                    [sys.executable, "-X", "utf8", "-m", "agent_army.agent_10_anti_ai"],
+                    cwd=str(ROOT), env=env, capture_output=True, text=True,
+                    encoding="utf-8", errors="replace", timeout=180,
+                )
+                out = result.stdout + "\n" + result.stderr
+                report_parts.append(f"Anti-AI check:\n{out[-2500:]}")
+            except Exception as e:
+                report_parts.append(f"Anti-AI check failed: {e}")
+
+        # Check if it's audit all sites
+        if "audit" in current_prompt.lower() or "сайт" in current_prompt.lower():
+            try:
+                audit_script = ROOT / "scripts" / "audit_landing.py"
+                if audit_script.exists():
+                    result = subprocess.run(
+                        [sys.executable, "-X", "utf8", str(audit_script)],
+                        cwd=str(ROOT), env=env, capture_output=True, text=True,
+                        encoding="utf-8", errors="replace", timeout=180,
+                    )
+                    out = result.stdout + "\n" + result.stderr
+                    report_parts.append(f"Audit all sites:\n{out[-2500:]}")
+                else:
+                    report_parts.append("Auditor not found")
+            except Exception as e:
+                report_parts.append(f"Audit failed: {e}")
+
+        # Check WhatsApp links (wa.me) on sites_workspace
+        if "whatsapp" in current_prompt.lower() or "wa.me" in current_prompt.lower():
+            try:
+                fix_script = ROOT / "scripts" / "fix_all_wa3.py"
+                if fix_script.exists():
+                    result = subprocess.run(
+                        [sys.executable, str(fix_script)],
+                        cwd=str(ROOT), env=env, capture_output=True, text=True,
+                        encoding="utf-8", errors="replace", timeout=120,
+                    )
+                    out = result.stdout + "\n" + result.stderr
+                    report_parts.append(f"WhatsApp links:\n{out[-2000:]}")
+                else:
+                    report_parts.append("WA fixer not found")
+            except Exception as e:
+                report_parts.append(f"WhatsApp check failed: {e}")
+
+        # Check AZN tariffs 30/60/90/150
+        if "azn" in current_prompt.lower() or "тариф" in current_prompt.lower() or "price" in current_prompt.lower():
+            try:
+                price_script = ROOT / "scripts" / "update_prices_30_50_90.py"
+                if price_script.exists():
+                    result = subprocess.run(
+                        [sys.executable, str(price_script)],
+                        cwd=str(ROOT), env=env, capture_output=True, text=True,
+                        encoding="utf-8", errors="replace", timeout=120,
+                    )
+                    out = result.stdout + "\n" + result.stderr
+                    report_parts.append(f"AZN tariffs:\n{out[-2000:]}")
+                else:
+                    report_parts.append("Price fixer not found")
+            except Exception as e:
+                report_parts.append(f"AZN tariffs check failed: {e}")
 
         # Default: just report the prompt was executed
         if not report_parts:
