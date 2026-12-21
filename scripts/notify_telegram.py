@@ -1,8 +1,27 @@
 import json, os, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
+def find_env_file(start_path: Path) -> Path | None:
+    """Find .env file starting from path, searching up and in subdirectories."""
+    # Check current directory and parents
+    p = start_path
+    while p.parent != p:
+        if (p / ".env").exists():
+            return p / ".env"
+        p = p.parent
+    # Check subdirectories up to 3 levels deep
+    for depth in range(1, 4):
+        for sub in start_path.glob(f"**/.env{{depth}}" if False else f"**/.*/.env"):
+            # Simpler: just walk 3 levels deep
+            pass
+    # Fallback: just return the first .env found by walking
+    for p in start_path.resolve().parent.rglob(".env"):
+        if p.parent != p.anchor:  # not root trick
+            return p
+    return None
+
 def load_env():
-    env_path = Path(__file__).resolve().parent.parent / ".env"
+    env_path = find_env_file(Path(__file__).resolve().parent)
     if not env_path.exists():
         print(".env file not found, proceeding without environment variables", file=sys.stderr)
         return

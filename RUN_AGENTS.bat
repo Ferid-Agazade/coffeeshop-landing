@@ -14,3 +14,6 @@ if %errorlevel%==0 (
 start "" pythonw.exe -X utf8 web_panel.py > logs\web_panel.log 2>&1
 timeout /t 2 >nul
 start "" http://127.0.0.1:8787
+:: Auto-kill after 30 minutes if still running
+timeout /t 1800 >nul
+taskkill /f /im pythonw.exe >nul

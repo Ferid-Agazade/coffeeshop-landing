@@ -1,0 +1,137 @@
+[
+  {
+    "niche": "niche-perfume-baku",
+    "file": "niche-perfume-baku\\index.html",
+    "issues": [
+      "❌ Нет блока «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me/?text=Salam%2C%20Baku%20-%20parfum%20sifari%C5%9Fi",
+      "✅ Есть мета-тег viewport",
+      "✅ Title OK: 'ÉMERAUDE PRIVÉ BAKU'",
+      "⚠️ Возможные битые относительные пути к картинкам: ['assets/perfume-1.png', 'assets/perfume-2.png', 'assets/perfume-3.png', 'assets/perfume-4.png', 'assets/perfume-5.png']"
+    ]
+  },
+  {
+    "niche": "barbershop-baku",
+    "file": "ember-bloom-baku\\barbershop-baku\\index.html",
+    "issues": [
+      "❌ Нет блока «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me/${WHATSAPP_PHONE.replace('+',",
+      "✅ Есть мета-тег viewport",
+      "✅ Title OK: 'MansWell Baku | Партер барбершопа в Баку'",
+      "⚠️ Возможные битые относительные пути к картинкам: ['assets/hero.jpg']"
+    ]
+  },
+  {
+    "niche": "dental-baku",
+    "file": "ember-bloom-baku\\dental-baku\\index.html",
+    "issues": [
+      "❌ Нет блока «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me/?text='+encodeURIComponent(lines.join('\\n'));else",
+      "✅ Есть мета-тег viewport",
+      "✅ Title OK: 'Smile & Soul · Bakı · Stomatologiya'",
+      "✅ Картинки: нет явных битых путей"
+    ]
+  },
+  {
+    "niche": "detailing-baku",
+    "file": "ember-bloom-baku\\detailing-baku\\index.html",
+    "issues": [
+      "❌ Нет блока «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me/${WHATSAPP_PHONE.replace('+',",
+      "✅ Есть мета-тег viewport",
+      "✅ Title OK: 'AutoClean Baku | Детейлинг студия в Баку'",
+      "⚠️ Возможные битые относительные пути к картинкам: ['assets/hero.jpg']"
+    ]
+  },
+  {
+    "niche": "pilates-baku",
+    "file": "ember-bloom-baku\\pilates-baku\\index.html",
+    "issues": [
+      "❌ Нет блока «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me/${WHATSAPP_PHONE.replace('+',",
+      "✅ Есть мета-тег viewport",
+      "✅ Title OK: 'FlexCore Baku | Студия пилатеса в Баку'",
+      "⚠️ Возможные битые относительные пути к картинкам: ['assets/hero.jpg']"
+    ]
+  },
+  {
+    "niche": "dental-baku",
+    "file": "dental-baku\\index.html",
+    "issues": [
+      "❌ Нет блока «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me",
+      "⚠️ wa.me ссылка неполная: wa.me/'",
+      "✅ Есть мета-тег viewport",
+      "✅ Title OK: 'Стоматология в Баку | Forma Dental'",
+      "✅ Картинки: нет явных битых путей"
+    ]
+  },
+  {
+    "niche": "barbershop-baku",
+    "file": "barbershop-baku\\index.html",
+    "issues": [
+      "❌ Нет блока «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me",
+      "⚠️ wa.me ссылка неполная: wa.me/'",
+      "✅ Есть мета-тег viewport",
+      "✅ Title OK: 'Мужские стрижки в Баку | N°7 Barber'",
+      "✅ Картинки: нет явных битых путей"
+    ]
+  },
+  {
+    "niche": "pilates-baku",
+    "file": "pilates-baku\\index.html",
+    "issues": [
+      "❌ Нет блока «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me",
+      "⚠️ wa.me ссылка неполная: wa.me/'",
+      "✅ Есть мета-тег viewport",
+      "✅ Title OK: 'Пилатес на реформере в Баку | Luma Pilates'",
+      "✅ Картинки: нет явных битых путей"
+    ]
+  },
+  {
+    "niche": "tuning-baku",
+    "file": "tuning-baku\\index.html",
+    "issues": [
+      "❌ Нет блока «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me/994501234567?text=Salam!",
+      "✅ Есть мета-тег viewport",
+      "✅ Title OK: 'Tuning Baku - Professional Car Detailing Services'",
+      "✅ Картинки: нет явных битых путей"
+    ]
+  },
+  {
+    "niche": "cosmetology-baku",
+    "file": "cosmetology-baku\\index.html",
+    "issues": [
+      "❌ Нет блока «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me/994501234567?text=Salam!",
+      "✅ Есть мета-тег viewport",
+      "✅ Title OK: 'Cosmetology Baku - Beauty Services in Baku'",
+      "✅ Картинки: нет явных битых путей"
+    ]
+  },
+  {
+    "niche": "catering-baku",
+    "file": "catering-baku\\index.html",
+    "issues": [
+      "❌ Нет блока «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me/994501234567?text=Salam!",
+      "✅ Есть мета-тег viewport",
+      "✅ Title OK: 'Catering Baku - Gourmet Food Services'",
+      "✅ Картинки: нет явных битых путей"
+    ]
+  },
+  {
+    "niche": "agency-baku",
+    "file": "agency-baku\\index.html",
+    "issues": [
+      "❌ Нет блока «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me/?text='+encodeURIComponent(lines.join('\\n'));else",
+      "✅ Есть мета-тег viewport",
+      "✅ Title OK: 'RENANDO · Bakı · Saytların hazırlanması'",
+      "✅ Картинки: нет явных битых путей"
+    ]
+  }
+]

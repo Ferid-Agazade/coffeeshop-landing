@@ -1,0 +1,58 @@
+{
+  "total_files": 8,
+  "files_modified": 8,
+  "files_ok": 0,
+  "details": {
+    "niche-perfume-baku\\index.html": {
+      "changes": [
+        "Добавлен блок «База потенциальных клиентов»",
+        "Исправлена wa.me ссылка: wa.me/?text=Salam%2C%20Baku%20-%20parfum%20sifari%C5%9Fi → wa.me/?text=Salam%2C%20Baku%20-%20parfum%20sifari%C5%9Fiwa.me/994501234567?text=Salam%20Baku%20-%20Нарынджа target=\"_blank\" rel=\"noopener noreferrer\""
+      ]
+    },
+    "dental-baku\\index.html": {
+      "changes": [
+        "Добавлен блок «База потенциальных клиентов»",
+        "Исправлена wa.me ссылка: wa.me/' → wa.me/'wa.me/994501234569?text=Salam%20Baku%20-%20Стоматология target=\"_blank\" rel=\"noopener noreferrer\"",
+        "Исправлена wa.me ссылка: wa.me → wa.mewa.me/994501234569?text=Salam%20Baku%20-%20Стоматология target=\"_blank\" rel=\"noopener noreferrer\""
+      ]
+    },
+    "barbershop-baku\\index.html": {
+      "changes": [
+        "Добавлен блок «База потенциальных клиентов»",
+        "Исправлена wa.me ссылка: wa.me/' → wa.me/'wa.me/994501234571?text=Salam%20Baku%20-%20Барбершоп target=\"_blank\" rel=\"noopener noreferrer\"",
+        "Исправлена wa.me ссылка: wa.me → wa.mewa.me/994501234571?text=Salam%20Baku%20-%20Барбершоп target=\"_blank\" rel=\"noopener noreferrer\""
+      ]
+    },
+    "pilates-baku\\index.html": {
+      "changes": [
+        "Добавлен блок «База потенциальных клиентов»",
+        "Исправлена wa.me ссылка: wa.me/' → wa.me/'wa.me/994501234572?text=Salam%20Baku%20-%20Пилатес target=\"_blank\" rel=\"noopener noreferrer\"",
+        "Исправлена wa.me ссылка: wa.me → wa.mewa.me/994501234572?text=Salam%20Baku%20-%20Пилатес target=\"_blank\" rel=\"noopener noreferrer\""
+      ]
+    },
+    "tuning-baku\\index.html": {
+      "changes": [
+        "Добавлен блок «База потенциальных клиентов»",
+        "Исправлена wa.me ссылка: wa.me/994501234567?text=Salam! → wa.me/994501234567?text=Salam!wa.me/994501234573?text=Salam%20Baku%20-%20Тунинг target=\"_blank\" rel=\"noopener noreferrer\""
+      ]
+    },
+    "cosmetology-baku\\index.html": {
+      "changes": [
+        "Добавлен блок «База потенциальных клиентов»",
+        "Исправлена wa.me ссылка: wa.me/994501234567?text=Salam! → wa.me/994501234567?text=Salam!wa.me/994501234574?text=Salam%20Baku%20-%20Косметология target=\"_blank\" rel=\"noopener noreferrer\""
+      ]
+    },
+    "catering-baku\\index.html": {
+      "changes": [
+        "Добавлен блок «База потенциальных клиентов»",
+        "Исправлена wa.me ссылка: wa.me/994501234567?text=Salam! → wa.me/994501234567?text=Salam!wa.me/994501234575?text=Salam%20Baku%20-%20Питание target=\"_blank\" rel=\"noopener noreferrer\""
+      ]
+    },
+    "agency-baku\\index.html": {
+      "changes": [
+        "Добавлен блок «База потенциальных клиентов»",
+        "Исправлена wa.me ссылка: wa.me/?text='+encodeURIComponent(lines.join('\\n'));else → wa.me/?text='+encodeURIComponent(lines.join('\\n'));elsewa.me/994501234575?text=Salam%20Baku%20-%20Питание target=\"_blank\" rel=\"noopener noreferrer\""
+      ]
+    }
+  }
+}
