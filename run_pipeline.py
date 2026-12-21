@@ -59,7 +59,10 @@ summary = f"Pipeline done | {prompt[:120]}"
 print(summary)
 
 notify = root / "scripts" / "notify_telegram.py"
-if notify.exists():
-    subprocess.run(
-        [sys.executable, str(notify), summary], cwd=root, env=env, check=False,
-    )
+try:
+    if notify.exists() and notify.is_file():
+        subprocess.run(
+            [sys.executable, str(notify), summary], cwd=root, env=env, check=False,
+        )
+except (ModuleNotFoundError, FileNotFoundError, OSError):
+    pass

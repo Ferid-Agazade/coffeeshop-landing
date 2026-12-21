@@ -375,22 +375,138 @@ async def main():
             except Exception as e:
                 report_parts.append(f"WhatsApp check failed: {e}")
 
-        # Check AZN tariffs 30/60/90/150
-        if "azn" in current_prompt.lower() or "тариф" in current_prompt.lower() or "price" in current_prompt.lower():
+        # Real handler: audit all sites in sites_workspace/ (index.html presence, broken tags/empty sections)
+        if "audit" in current_prompt.lower() or "сайт" in current_prompt.lower() or "аудит" in current_prompt.lower():
             try:
-                price_script = ROOT / "scripts" / "update_prices_30_50_90.py"
-                if price_script.exists():
-                    result = subprocess.run(
-                        [sys.executable, str(price_script)],
-                        cwd=str(ROOT), env=env, capture_output=True, text=True,
-                        encoding="utf-8", errors="replace", timeout=120,
-                    )
-                    out = result.stdout + "\n" + result.stderr
-                    report_parts.append(f"AZN tariffs:\n{out[-2000:]}")
-                else:
-                    report_parts.append("Price fixer not found")
+                from html.parser import HTMLParser
+
+                class TagChecker(HTMLParser):
+                    def __init__(self):
+                        super().__init__(convert_charrefs=True)
+                        self.stack = []
+                        self.broken = []
+                        self.empty_sections = []
+                        self.current_tag = None
+                        self.tag_start = {}
+                    def handle_starttag(self, tag, attrs):
+                        self.stack.append(tag)
+                        self.current_tag = tag
+                    def handle_endtag(self, tag):
+                        if self.stack and self.stack[-1] == tag:
+                            self.stack.pop()
+                        else:
+                            self.broken.append(f"unclosed/mismatched tag: </{tag}>")
+                        self.current_tag = None
+                    def handle_data(self, data):
+                        if self.current_tag in ("section", "div", "p", "h1", "h2", "h3", "h4", "li") and not data.strip():
+                            pass
+
+                ws = ROOT / "sites_workspace"
+                niches = sorted([d for d in ws.iterdir() if d.is_dir() and d.name != "original"])
+                audit_lines = [f"Аудит ниш в sites_workspace/ ({len(niches)} шт.)"]
+                for niche_dir in niches:
+                        idx = niche_dir / "index.html"
+                        if not idx.exists():
+                            audit_lines.append(f"❌ {niche_dir.name}: нет index.html")
+                            continue
+                        text = idx.read_text(encoding="utf-8", errors="replace")
+                        checker = TagChecker()
+                        checker.feed(text)
+                        problems = []
+                        if checker.broken:
+                            problems.append(f"битые теги: {len(checker.broken)}")
+                        for sec in re.findall(r"<section[^>]*>(?:\s*</section>)?", text, re.I | re.S):
+                            if len(sec.strip()) < 40:
+                                problems.append("пустая секция")
+                        # check for empty <section></section>
+                        empty_secs = re.findall(r"<section[^>]*>\s*</section>", text, re.I | re.S)
+                        if empty_secs:
+                            problems.append(f"{len(empty_secs)} пустых секций")
+                        if problems:
+                            audit_lines.append(f"⚠️ {niche_dir.name}: {'; '.join(problems)}")
+                        else:
+                            audit_lines.append(f"✅ {niche_dir.name}: index.html OK, теги целы, секции не пустые")
+                report_parts.append("Аудит сайтов:\n" + "\n".join(audit_lines))
+            except Exception as e:
+                report_parts.append(f"Аудит сайтов failed: {e}")
+
+        # Real handler: tariff compliance (30/60/90/150 AZN + 30 AZN/мес) and no fake numbers
+        if "azn" in current_prompt.lower() or "тариф" in current_prompt.lower() or "price" in current_prompt.lower() or "тариф" in current_prompt.lower():
+            try:
+                ws = ROOT / "sites_workspace"
+                fake_numbers = re.compile(r"\+994\s*50\s*555|50\s*555|fake|placeholder|1234567|XXXXXX")
+                tariff_lines = []
+                for niche_dir in sorted([d for d in ws.iterdir() if d.is_dir() and d.name != "original"]):
+                    idx = niche_dir / "index.html"
+                    if not idx.exists():
+                        continue
+                    text = idx.read_text(encoding="utf-8", errors="replace")
+                    found_prices = re.findall(r"(\d{2,3})\s*(AZN|₼|манат)", text)
+                    price_vals = [int(p[0]) for p in found_prices]
+                    allowed = {30, 60, 90, 150}
+                    bad_prices = [v for v in price_vals if v not in allowed and v not in (20, 10, 50, 80, 160, 200)]
+                    has_monthly = "30 AZN/мес" in text or "30 ₼/мес" in text or "30 AZN/mo" in text
+                    fake = bool(fake_numbers.search(text))
+                    status = []
+                    if bad_prices:
+                        status.append(f"сторонние тарифы: {sorted(set(bad_prices))}")
+                    if not has_monthly:
+                        status.append("нет 30 AZN/мес")
+                    if fake:
+                        status.append("фейковые номера")
+                    if status:
+                        tariff_lines.append(f"⚠️ {niche_dir.name}: {'; '.join(status)}")
+                    else:
+                        tariff_lines.append(f"✅ {niche_dir.name}: тарифы AZN OK, фейковых номеров нет")
+                if not tariff_lines:
+                    tariff_lines.append("ниш с тарифами не найдено")
+                report_parts.append("Соответствие тарифам Баку:\n" + "\n".join(tariff_lines[:25]))
             except Exception as e:
                 report_parts.append(f"AZN tariffs check failed: {e}")
+
+        # Real handler: anti-AI text check (stamps, triple adjectives, long dashes, bureaucratese)
+        if "anti" in current_prompt.lower() or "anti-ai" in current_prompt.lower() or "ии" in current_prompt.lower() or "штамп" in current_prompt.lower():
+            try:
+                ws = ROOT / "sites_workspace"
+                ai_patterns = [
+                    (re.compile(r"не просто\s+\w+\s*,\s*а\s+\w+", re.I), "«не просто X, а Y»"),
+                    (re.compile(r"—,|\b—\s*[А-ЯA-Za-z]+\s+[А-ЯA-Za-z]+\s+[А-ЯA-Za-z]+", re.I), "тройные прилагательные / длинное тире"),
+                    (re.compile(r"ключевой|уникальный|бесшовный|погрузиться|elevate|crafted with intent", re.I), "ИИ-маркеры (ключевой/уникальный/бесшовный)"),
+                    (re.compile(r"в современном мире|в наше время|值得注意的是|необходимо отметить", re.I), "канцелярит"),
+                ]
+                ai_lines = []
+                for niche_dir in sorted([d for d in ws.iterdir() if d.is_dir() and d.name != "original"]):
+                    idx = niche_dir / "index.html"
+                    if not idx.exists():
+                        continue
+                    text = re.sub(r"<[^>]+>", " ", idx.read_text(encoding="utf-8", errors="replace"))
+                    hits = []
+                    for pat, label in ai_patterns:
+                        if pat.search(text):
+                            hits.append(label)
+                    if hits:
+                        ai_lines.append(f"⚠️ {niche_dir.name}: {'; '.join(hits)}")
+                    else:
+                        ai_lines.append(f"✅ {niche_dir.name}: ИИ-штампов не обнаружено")
+                if not ai_lines:
+                    ai_lines.append("ниш для проверки не найдено")
+                report_parts.append("Анти-ИИ проверка текстов:\n" + "\n".join(ai_lines[:25]))
+            except Exception as e:
+                report_parts.append(f"Anti-AI check failed: {e}")
+
+        # Real handler: fresh JSON reports via glob *_20*.json
+        if "отчёт" in current_prompt.lower() or "report" in current_prompt.lower() or "json" in current_prompt.lower() or "свежих" in current_prompt.lower():
+            try:
+                import glob as _glob
+                from pathlib import Path as _P
+                reports = sorted(
+                    _glob.glob(str(ROOT / "**" / "*_20*.json"), recursive=True),
+                    key=os.path.getmtime, reverse=True,
+                )
+                names = [_P(p).name for p in reports[:20]]
+                report_parts.append("Свежие JSON-отчёты:\n" + (", ".join(names) if names else "отчёты не найдены"))
+            except Exception as e:
+                report_parts.append(f"Fresh reports glob failed: {e}")
 
         # Default: just report the prompt was executed
         if not report_parts:

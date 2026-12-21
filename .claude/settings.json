@@ -1,12 +1,12 @@
-{
+﻿{
   "hooks": {
     "Stop": [
       {
+        "matcher": "",
         "hooks": [
           {
             "type": "command",
-            "command": "\"C:\\Program Files\\Python312\\python.exe\" \"C:\\Users\\Fuad\\Desktop\\Coffeeshop landing\\scripts\\notify_telegram.py\" \"Claude Code ???????? ??????\"",
-            "timeout": 15
+            "command": "python -X utf8 scripts/notify_telegram.py \"Claude Code завершил задачу в Coffeeshop landing.\""
           }
         ]
       }
