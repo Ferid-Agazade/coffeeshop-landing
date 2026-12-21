@@ -26,7 +26,12 @@ def _sanitize_ascii_token(token: str) -> str:
     elif token.lower().startswith("token "):
         token = token[6:].strip()
     token = re.sub(r"\s+", "", token)
-    token.encode("ascii")
+    # Explicit validation: print message instead of raising UnicodeEncodeError
+    try:
+        token.encode("ascii")
+    except UnicodeEncodeError:
+        print("Укажите валидный GITHUB_TOKEN в .env")
+        return ""
     return token
 
 
