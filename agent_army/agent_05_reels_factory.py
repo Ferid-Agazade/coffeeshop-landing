@@ -80,8 +80,14 @@ def run(ctx: C.Ctx) -> C.Result:
         res.summary = "аудит не пройден, запуск пропущен"
         return res
     if not ctx.act:
-        res.summary = "аудит пройден; для рендера запусти с act"
+        res.summary = "аудит пройден; для рендера и генерации запусти с act"
         return res
+
+    # Автопилот контента перед рендером
+    autopilot = C.ROOT / "scripts" / "content_autopilot.py"
+    if autopilot.is_file():
+        C.run([sys.executable, autopilot, "reels_pack", "--niche", "кофейня"], timeout=60)
+
     before = _mp4s()
     rc, out = C.run([sys.executable, script, *ctx.args], 1800)
     new = [p for p, t in _mp4s().items() if p not in before or t > before[p]]

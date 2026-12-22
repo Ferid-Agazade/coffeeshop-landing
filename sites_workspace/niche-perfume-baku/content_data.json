@@ -1,0 +1,218 @@
+{
+  "site": "niche-perfume-baku",
+  "title": {
+    "az": "ÉMERAUDE PRIVÉ BAKU",
+    "ru": "ЭМЕРОД ПРИВЕ БАКУ",
+    "en": "ÉMERAUDE PRIVÉ BAKU"
+  },
+  "description": {
+    "az": "ÉMERAUDE PRIVÉ BAKU. Rəsmi səhifə. 5 ml rəspivdən başlayın. Qiymətlər AZN. WhatsApp-dəBuyurun.",
+    "ru": "ЭМЕРОД ПРИВЕ БАКУ. Распыв от 5 мл. Цены в AZN. Закажите в WhatsApp.",
+    "en": "ÉMERAUDE PRIVÉ BAKU. Try 5 ml samples. Prices in AZN. Order via WhatsApp."
+  },
+  "demo_prices": true,
+  "currency": "AZN",
+  "whatsapp_number": "99499887766",
+  "catalog": [
+    {
+      "id": 1,
+      "name": {
+        "az": "ÉMERAUDE PRIVÉ 01",
+        "ru": "ЭМЕРОД ПРИВЕ 01",
+        "en": "ÉMERAUDE PRIVÉ 01"
+      },
+      "notes": {
+        "az": "saf,jas",
+        "ru": "шафран, жасмин",
+        "en": "saffron, jasmine"
+      },
+      "price": {
+        "5ml": 58,
+        "10ml": 105,
+        "flakon": 780
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "az": "Creed Aventus",
+        "ru": "Крид Авентус",
+        "en": "Creed Aventus"
+      },
+      "notes": {
+        "az": "ana,ber",
+        "ru": "ананас, бергамот",
+        "en": "pineapple, bergamot"
+      },
+      "price": {
+        "5ml": 42,
+        "10ml": 78,
+        "flakon": 560
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "az": "Tom Ford Lost Cherry",
+        "ru": "Том Форд Лост Черри",
+        "en": "Tom Ford Lost Cherry"
+      },
+      "notes": {
+        "az": "che,alm",
+        "ru": "вишня, миндаль",
+        "en": "cherry, almond"
+      },
+      "price": {
+        "5ml": 64,
+        "10ml": 118,
+        "flakon": 890
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "az": "Amouage Interlude Man",
+        "ru": "Амуаж Интерльюд Мэн",
+        "en": "Amouage Interlude Man"
+      },
+      "notes": {
+        "az": "ber,ore",
+        "ru": "бергамот, орегано",
+        "en": "bergamot, oregano"
+      },
+      "price": {
+        "5ml": 46,
+        "10ml": 85,
+        "flakon": 610
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "az": "Parfums de Marly Layton",
+        "ru": "Парфюмс де Марли Лейтон",
+        "en": "Parfums de Marly Layton"
+      },
+      "notes": {
+        "az": "app,lav",
+        "ru": "яблоко, лаванда",
+        "en": "apple, lavender"
+      },
+      "price": {
+        "5ml": 38,
+        "10ml": 70,
+        "flakon": 470
+      }
+    },
+    {
+      "id": 6,
+      "name": {
+        "az": "Byredo Blanche",
+        "ru": "Байредо Бланш",
+        "en": "Byredo Blanche"
+      },
+      "notes": {
+        "az": "ald,pep",
+        "ru": "альдегиды, розовый перец",
+        "en": "aldehydes, pink pepper"
+      },
+      "price": {
+        "5ml": 36,
+        "10ml": 66,
+        "flakon": 430
+      }
+    }
+  ],
+  "wa_links": [
+    {
+      "item": 1,
+      "volume": "5ml",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 1 5ml"
+    },
+    {
+      "item": 1,
+      "volume": "10ml",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 1 10ml"
+    },
+    {
+      "item": 1,
+      "volume": "flakon",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 1 flakon"
+    },
+    {
+      "item": 2,
+      "volume": "5ml",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 2 5ml"
+    },
+    {
+      "item": 2,
+      "volume": "10ml",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 2 10ml"
+    },
+    {
+      "item": 2,
+      "volume": "flakon",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 2 flakon"
+    },
+    {
+      "item": 3,
+      "volume": "5ml",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 3 5ml"
+    },
+    {
+      "item": 3,
+      "volume": "10ml",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 3 10ml"
+    },
+    {
+      "item": 3,
+      "volume": "flakon",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 3 flakon"
+    },
+    {
+      "item": 4,
+      "volume": "5ml",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 4 5ml"
+    },
+    {
+      "item": 4,
+      "volume": "10ml",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 4 10ml"
+    },
+    {
+      "item": 4,
+      "volume": "flakon",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 4 flakon"
+    },
+    {
+      "item": 5,
+      "volume": "5ml",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 5 5ml"
+    },
+    {
+      "item": 5,
+      "volume": "10ml",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 5 10ml"
+    },
+    {
+      "item": 5,
+      "volume": "flakon",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 5 flakon"
+    },
+    {
+      "item": 6,
+      "volume": "5ml",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 6 5ml"
+    },
+    {
+      "item": 6,
+      "volume": "10ml",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 6 10ml"
+    },
+    {
+      "item": 6,
+      "volume": "flakon",
+      "url": "https://wa.me/99499887766?text=Salam! Niche Perfume Baku order item 6 flakon"
+    }
+  ]
+}

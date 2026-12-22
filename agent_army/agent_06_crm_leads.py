@@ -131,6 +131,13 @@ def _offer(name: str, cat: str, cfg: dict, urls: dict) -> str:
 
 def run(ctx: C.Ctx) -> C.Result:
     res = C.Result(NUM, NAME)
+
+    if ctx.act:
+        # Генерируем свежий пак офферов через автопилот
+        autopilot = C.ROOT / "scripts" / "content_autopilot.py"
+        if autopilot.is_file():
+            C.run([sys.executable, autopilot, "whatsapp_pack", "--niche", "кофейня"], timeout=60)
+
     cfg = C.config()
     leads, src = load_leads()
     if not leads:

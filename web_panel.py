@@ -4,9 +4,30 @@ import subprocess
 import sys
 import threading
 import time
+import urllib.parse
+import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import traceback
+
+
+def _load_env():
+    """Load .env from project root at module import time, setting missing keys only."""
+    env_path = Path(__file__).resolve().parent / ".env"
+    if not env_path.exists():
+        return
+    for raw in env_path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        k = k.strip()
+        v = v.strip().strip('"').strip("'")
+        if k and k not in os.environ:
+            os.environ[k] = v
+
+
+_load_env()
 
 ROOT = Path(__file__).resolve().parent
 ARMY_DIR = ROOT / "agent_army"
@@ -14,23 +35,66 @@ PROMPTS_FILE = ARMY_DIR / "prompts_library.json"
 NOTIFY_SCRIPT = ROOT / "scripts" / "notify_telegram.py"
 
 AGENTS = [
-    "orchestrator",
-    "watchdog_healer",
-    "baku_analyst",
-    "prompt_engineer",
-    "frontend_builder",
-    "github_deployer",
-    "lead_prospector",
-    "analytics_agent",
-    "video_agent",
-    "copywriter_agent",
-    "qa_agent",
-    "crm_agent",
+    "agent_01_showcase", "agent_02_whatsapp", "agent_03_seo_lang", "agent_04_perfume_visual",
+    "agent_05_reels_factory", "agent_06_crm_leads", "agent_07_deploy_sync", "agent_08_bot_watchdog",
+    "agent_09_github_ci", "agent_10_anti_ai", "agent_11_backup", "agent_12_self_heal",
+    "agent_13_art", "agent_14_offer", "agent_15_social", "agent_16_editor", "agent_17_discipline",
+    "agent_18_factory", "agent_19_copy", "agent_20_prompts", "agent_21_market", "agent_22_whatsapp",
+    "agent_23_locale", "agent_24_pricing", "agent_25_reels", "agent_26_leads", "agent_27_brief",
+    "agent_28_metrics", "agent_29_release",
 ]
 
 JOBS = {}
 LOCK = threading.Lock()
 LOGS = ["[init] Пульт готов к работе на 127.0.0.1:8787"]
+
+
+def append_log(msg: str):
+    ts = time.strftime("%H:%M:%S")
+    with LOCK:
+        LOGS.append(f"[{ts}] {msg}")
+        if len(LOGS) > 200:
+            del LOGS[:len(LOGS) - 200]
+
+
+def run_autopilot(mode: str, niche: str, lang: str):
+    """Запускает scripts/content_autopilot.py, возвращает текст результата."""
+    autopilot = ROOT / "scripts" / "content_autopilot.py"
+    if not autopilot.is_file():
+        return "Ошибка: scripts/content_autopilot.py не найден"
+    try:
+        r = subprocess.run(
+            [sys.executable, "-X", "utf8", str(autopilot), mode, "--niche", niche, "--lang", lang],
+            cwd=str(ROOT), capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120,
+        )
+        out = (r.stdout or "").strip()
+        if r.returncode != 0:
+            err = (r.stderr or "").strip()
+            append_log(f"[autopilot] код {r.returncode}: {err[:200]}")
+            return f"Ошибка автопилота (код {r.returncode}): {err[:400]}"
+        append_log(f"[autopilot] {mode}/{niche}/{lang} OK")
+        return out or "(пустой результат)"
+    except subprocess.TimeoutExpired:
+        append_log("[autopilot] таймаут 120с")
+        return "Ошибка: таймаут автопилота (120с)"
+    except Exception as e:
+        append_log(f"[autopilot] исключение: {e}")
+        return f"Ошибка автопилота: {e}"
+
+
+def agent_status_list():
+    """Возвращает список всех агентов со статусами."""
+    agents = []
+    for name in AGENTS:
+        with LOCK:
+            job = JOBS.get(name, {"status": "idle", "code": None, "note": "Ожидает запуска"})
+        agents.append({
+            "name": name,
+            "status": job["status"],
+            "code": job["code"],
+            "note": job["note"],
+        })
+    return agents
 
 def append_log(msg: str):
     ts = time.strftime("%H:%M:%S")
@@ -282,7 +346,8 @@ HTML_PAGE = r"""<!doctype html>
       <div class="subtitle" id="summary">127.0.0.1:8787 · Загрузка статуса...</div>
     </div>
     <div class="actions">
-      <button class="primary" onclick="runAll()">Запустить всех 12</button>
+      <button class="primary" onclick="runAll()">Запустить армию агентов</button>
+      <button class="primary" onclick="genVideo()">Сгенерировать видео (AZ/RU)</button>
       <button onclick="sendTgSummary()">Отчёт в Telegram</button>
       <a class="btn" href="/leads" target="_blank">База клиентов</a>
     </div>
@@ -310,6 +375,40 @@ HTML_PAGE = r"""<!doctype html>
         <button onclick="applyLibraryPrompt()">Подставить в поле слева</button>
       </div>
     </div>
+  </div>
+
+  <div class="card">
+    <h2>Автопилот контента (9 ниш)</h2>
+    <label>Режим</label>
+    <select id="autoMode">
+      <option value="whatsapp_pack">WhatsApp-сообщения (заочные сообщения для ниши)</option>
+      <option value="reels_pack">Сценарии Reels/TikTok + промпты фото/видео</option>
+      <option value="site_copy">Блоки сайта (H1, оффер, прайс 30/60/90 AZN, FAQ)</option>
+      <option value="daily_bundle">Полный дневной пакет</option>
+    </select>
+    <label style="margin-top:10px;">Ниша</label>
+    <select id="autoNiche">
+      <option value="кофейня">Кофейня</option>
+      <option value="парфюмерия">Парфюмерия</option>
+      <option value="стоматология">Стоматология</option>
+      <option value="детейлинг">Детейлинг</option>
+      <option value="барбершоп">Барбершоп</option>
+      <option value="пилатес">Пилатес</option>
+      <option value="автотюнинг">Автотюнинг</option>
+      <option value="косметология">Косметология</option>
+      <option value="кейтеринг">Кейтеринг</option>
+    </select>
+    <label style="margin-top:10px;">Язык</label>
+    <select id="autoLang">
+      <option value="RU">RU</option>
+      <option value="AZ">AZ</option>
+    </select>
+    <div class="row" style="margin-top:14px;">
+      <button class="primary" onclick="runAutopilot()">Запустить автопилот</button>
+      <button onclick="copyResult()">Копировать текст</button>
+      <button onclick="sendResultTg()">Отправить в Telegram</button>
+    </div>
+    <div class="meta" id="autoResult" style="margin-top:10px; white-space:pre-wrap;">Готовый текст появится здесь.</div>
   </div>
 
   <div class="card">
@@ -353,13 +452,12 @@ async function loadState() {
     });
   }
 
-  // Add gallery button to actions - redirect to leads page (clients gallery)
+  // Add gallery button to actions
   const galleryBtn = document.querySelector('.actions a[href="/leads"]');
   if (galleryBtn) {
     galleryBtn.textContent = 'Витрина клиентов';
     galleryBtn.style.background = 'var(--accent)';
     galleryBtn.style.color = '#fff';
-  }
   }
 
   const runningCount = data.agents.filter(a => a.status === 'running').length;
@@ -431,9 +529,58 @@ async function runAll() {
   setTimeout(loadState, 300);
 }
 
+async function genVideo() {
+  const niche = document.getElementById('autoNiche')?.value || 'coffee';
+  const lang = document.getElementById('autoLang')?.value || 'ru';
+  await fetch('/api/video', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ niche, lang }),
+  });
+  setTimeout(loadState, 500);
+}
+
 async function sendTgSummary() {
   await fetch('/api/tg', { method: 'POST' });
   setTimeout(loadState, 500);
+}
+
+async function runAutopilot() {
+  const mode = document.getElementById('autoMode').value;
+  const niche = document.getElementById('autoNiche').value;
+  const lang = document.getElementById('autoLang').value;
+  const box = document.getElementById('autoResult');
+  box.textContent = 'Генерация…';
+  try {
+    const res = await fetch('/api/autopilot?mode=' + encodeURIComponent(mode) +
+                            '&niche=' + encodeURIComponent(niche) +
+                            '&lang=' + encodeURIComponent(lang),
+                            { cache: 'no-store' });
+    const data = await res.json();
+    if (data.ok) {
+      box.textContent = data.text || '(пусто)';
+      window.__lastResult = data.text || '';
+    } else {
+      box.textContent = 'Ошибка: ' + (data.error || 'неизвестно');
+    }
+  } catch (e) {
+    box.textContent = 'Ошибка сети: ' + e;
+  }
+}
+
+async function copyResult() {
+  const text = window.__lastResult || document.getElementById('autoResult').textContent;
+  if (!text) return alert('Нет текста для копирования.');
+  await navigator.clipboard.writeText(text);
+  alert('Скопировано в буфер обмена.');
+}
+
+async function sendResultTg() {
+  const text = window.__lastResult || document.getElementById('autoResult').textContent;
+  if (!text) return alert('Нет текста для отправки.');
+  await fetch('/api/tg', { method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ text: 'Автопилот контента:\n' + text }) });
 }
 
 loadState();
@@ -456,27 +603,18 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(raw)
 
     def do_GET(self):
-        if self.path == "/api/state":
+        path = urllib.parse.urlparse(self.path).path
+        if path == "/api/state":
             with LOCK:
-                agents_payload = []
-                for name in AGENTS:
-                    job = JOBS.get(name, {"status": "idle", "code": None, "note": "Ожидает запуска"})
-                    agents_payload.append({
-                        "name": name,
-                        "status": job["status"],
-                        "code": job["code"],
-                        "note": job["note"],
-                        "latest_report": find_latest_report(name),
-                    })
                 payload = {
-                    "agents": agents_payload,
+                    "agents": agent_status_list(),
                     "prompts": load_prompts(),
                     "logs": list(LOGS),
                 }
             self._send_json(payload)
             return
 
-        if self.path == "/leads":
+        if path == "/leads":
             csv_path = ROOT / "baku-leads.csv"
             rows = csv_path.read_text(encoding="utf-8", errors="replace") if csv_path.exists() else "Файл baku-leads.csv не найден"
             html = f"<!doctype html><meta charset='utf-8'><body style='background:#0b0d12;color:#eef2f7;font-family:monospace;padding:24px'><h2>baku-leads.csv</h2><pre>{rows}</pre></body>"
@@ -485,6 +623,15 @@ class Handler(BaseHTTPRequestHandler):
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.end_headers()
             self.wfile.write(raw)
+            return
+
+        if path == "/api/autopilot":
+            query = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+            mode = (query.get("mode", ["whatsapp_pack"])[0])
+            niche = (query.get("niche", ["кофейня"])[0])
+            lang = (query.get("lang", ["RU"])[0])
+            result = run_autopilot(mode, niche, lang)
+            self._send_json({"ok": True, "mode": mode, "niche": niche, "lang": lang, "text": result})
             return
 
         raw = HTML_PAGE.encode("utf-8")
@@ -518,8 +665,34 @@ class Handler(BaseHTTPRequestHandler):
             return
 
         if self.path == "/api/tg":
-            threading.Thread(target=send_telegram, args=("Пульт 8787: запрос ручного отчёта",), daemon=True).start()
+            text = data.get("text", "Пульт 8787: запрос ручного отчёта")
+            threading.Thread(target=send_telegram, args=(str(text),), daemon=True).start()
             self._send_json({"ok": True})
+            return
+
+        if self.path == "/api/autopilot":
+            mode = data.get("mode", "whatsapp_pack")
+            niche = data.get("niche", "кофейня")
+            lang = data.get("lang", "RU")
+            text = run_autopilot(mode, niche, lang)
+            self._send_json({"ok": True, "text": text, "mode": mode})
+            return
+
+        if path == "/api/video":
+            niche = data.get("niche", "coffee")
+            lang = data.get("lang", "ru")
+            out_name = data.get("out_name", f"reel_{niche}_{lang}.mp4")
+            def _video():
+                try:
+                    r = subprocess.run(
+                        [sys.executable, "-X", "utf8", str(ROOT/"scripts"/"reels_factory.py"), niche, lang, out_name],
+                        cwd=str(ROOT), capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=180,
+                    )
+                    append_log(f"[video] {niche}/{lang}: rc={r.returncode} {(r.stdout or r.stderr or '').strip()[-200:]}")
+                except Exception as e:
+                    append_log(f"[video] ошибка: {e}")
+            threading.Thread(target=_video, daemon=True).start()
+            self._send_json({"ok": True, "niche": niche, "lang": lang, "out": out_name})
             return
 
         self._send_json({"ok": False, "error": "unknown endpoint"}, 404)

@@ -1,0 +1,189 @@
+{
+  "agent_13_art": {
+    "id": 13,
+    "role": "Арт-директор",
+    "module": "agent_army.agent_13_art",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Проверь читаемость первого экрана."
+    ]
+  },
+  "agent_14_offer": {
+    "id": 14,
+    "role": "Юрист по оферте",
+    "module": "agent_army.agent_14_offer",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Выяви пробелы в проекте оферты."
+    ]
+  },
+  "agent_15_social": {
+    "id": 15,
+    "role": "Надзиратель соцсетей",
+    "module": "agent_army.agent_15_social",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Найди публикации без ответа."
+    ]
+  },
+  "agent_16_editor": {
+    "id": 16,
+    "role": "Анти-ИИ фильтр 80/20",
+    "module": "agent_army.agent_16_editor",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Сократи рекламные штампы. Сохрани факты."
+    ]
+  },
+  "agent_17_discipline": {
+    "id": 17,
+    "role": "Ревизор дисциплины",
+    "module": "agent_army.agent_17_discipline",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Определи ближайшую просроченную задачу."
+    ]
+  },
+  "agent_18_factory": {
+    "id": 18,
+    "role": "Фабрика новых агентов",
+    "module": "agent_army.agent_18_factory",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Уточни поля входного контроля."
+    ]
+  },
+  "agent_19_copy": {
+    "id": 19,
+    "role": "Контент-копирайтер Баку",
+    "module": "agent_army.agent_19_copy",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Улучши текст для клиента в Баку."
+    ]
+  },
+  "agent_20_prompts": {
+    "id": 20,
+    "role": "Генератор промптов для фото и видео",
+    "module": "agent_army.agent_20_prompts",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Уточни постановку света."
+    ]
+  },
+  "agent_21_market": {
+    "id": 21,
+    "role": "Аналитик конкурентов Баку",
+    "module": "agent_army.agent_21_market",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Сравни только указанные цены на одну услугу."
+    ]
+  },
+  "agent_22_whatsapp": {
+    "id": 22,
+    "role": "Редактор заявок WhatsApp",
+    "module": "agent_army.agent_22_whatsapp",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Проверь текст заявки."
+    ]
+  },
+  "agent_23_locale": {
+    "id": 23,
+    "role": "Редактор RU/AZ",
+    "module": "agent_army.agent_23_locale",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Проверь совпадение цен и переменных в переводе."
+    ]
+  },
+  "agent_24_pricing": {
+    "id": 24,
+    "role": "Калькулятор тарифов",
+    "module": "agent_army.agent_24_pricing",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Объясни выбор тарифа."
+    ]
+  },
+  "agent_25_reels": {
+    "id": 25,
+    "role": "Режиссёр Reels",
+    "module": "agent_army.agent_25_reels",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Уточни первый кадр ролика."
+    ]
+  },
+  "agent_26_leads": {
+    "id": 26,
+    "role": "Приоритет заявок",
+    "module": "agent_army.agent_26_leads",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Выбери заявку для ручного ответа."
+    ]
+  },
+  "agent_27_brief": {
+    "id": 27,
+    "role": "Редактор брифа",
+    "module": "agent_army.agent_27_brief",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Определи недостающие данные для запуска."
+    ]
+  },
+  "agent_28_metrics": {
+    "id": 28,
+    "role": "Аналитик конверсии",
+    "module": "agent_army.agent_28_metrics",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Найди потерю заявок."
+    ]
+  },
+  "agent_29_release": {
+    "id": 29,
+    "role": "Контроль запуска",
+    "module": "agent_army.agent_29_release",
+    "connectivity": {
+      "api": "http://127.0.0.1:8089/v1"
+    },
+    "responsibilities": [
+      "Укажи причину задержки публикации."
+    ]
+  }
+}
