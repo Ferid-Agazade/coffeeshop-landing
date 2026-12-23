@@ -1,5 +1,5 @@
 """
-Bot Commands Upgrade - Telegram bot command handlers for /sites, /lead, /morning, /health.
+Bot Commands Upgrade - Telegram bot command handlers for /sites, /lead, /morning, /health, /fix_with_claude.
 
 This module provides the `reply` function that the Render webhook server calls
 when handling special bot commands. It replaces the need for `phone_cli.py`.
@@ -11,6 +11,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+
+# Claude Code bridge
+CLAUDE_BRIDGE = ROOT / "scripts" / "claude_bridge.py"
 
 
 def reply(command: str, args: str = "") -> str:
@@ -101,6 +104,43 @@ def reply(command: str, args: str = "") -> str:
 
         else:
             return f"🤷 Неизвестная команда: {command}. Доступные: sites, lead, morning, health"
+
+
+        elif command == "fix_with_claude":
+            # Only allow for the main chat ID
+            if args.strip():
+                chat_id = args.strip()
+            else:
+                chat_id = os.environ.get("TELEGRAM_CHAT_ID", "1646307627")
+
+            if chat_id != "1646307627":
+                return "❌ Команда /fix_with_claude доступна только для Chat ID 1646307627 (главный чат)"
+
+            # Queue Claude Code assist for typical layout/HTML issues
+            try:
+                # Summarize common issues - ask user or use generic prompt
+                claude_prompt = (
+                    "Fix HTML and layout issues in the Coffeeshop landing project at C:/Users/Fuad/Desktop/Coffeeshop landing. "
+                    "Check for: missing viewport meta tag, forbidden phrases 'не просто X, а Y', three consecutive adjectives, "
+                    "bold **Term:** text format, forbidden marker words (ключевой, погрузиться, уникальный опыт, бесшовный, crafted with intent, elevate), "
+                    "and missing AZN pricing mentions. Provide code fixes for any issues found. "
+                    "Use claude -p mode. Keep response concise, no AI cliches."
+                )
+                bridge_cmd = [sys.executable, str(CLAUDE_BRIDGE), "--prompt", claude_prompt]
+                result = subprocess.run(
+                    bridge_cmd,
+                    capture_output=True, text=True, timeout=120, cwd=str(ROOT)
+                )
+                output = result.stdout + result.stderr
+                # Return summary to user
+                if result.returncode == 0 and output:
+                    return f"🤖 Claude Code assist launched. Output: {output[:1000]}"
+                else:
+                    return f"🤖 Claude Code assist launched (exit code {result.returncode}). Output: {output[:1000]}"
+            except subprocess.TimeoutExpired:
+                return "⏰ Claude Code assist timed out after 120s"
+            except Exception as e:
+                return f"❌ Ошибка при запуске Claude Code assist: {e}"
 
     except Exception as e:
         return f"❌ Внутренняя ошибка: {type(e).__name__}: {e}"

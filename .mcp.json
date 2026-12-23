@@ -3,6 +3,10 @@
     "desktop-control": {
       "command": "python",
       "args": ["scripts/desktop_mcp.py"]
+    },
+    "agent-army": {
+      "command": "python",
+      "args": ["agent_army/mcp_bridge.py"]
     }
   }
 }

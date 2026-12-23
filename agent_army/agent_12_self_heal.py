@@ -5,6 +5,7 @@
 Алерт шлётся при смене состояния (падение, восстановление), а не каждую минуту.
 Защита от «петли»: больше 5 перезапусков одной службы за час, автоперезапуск останавливается.
 Работает всегда в режиме лечения: перезапуск и есть задача агента.
+Имеет возможность вызывать Claude Code для решения проблем с вёрсткой/конфигурацией.
 """
 from __future__ import annotations
 
@@ -18,6 +19,9 @@ from agent_army import common as C
 
 NUM, NAME, TITLE = 12, "self_heal", "Самолечение 95/5: локальные службы"
 MAX_PER_HOUR = 5
+
+# Claude Code bridge path
+CLAUDE_BRIDGE = C.ROOT / "scripts" / "claude_bridge.py"
 
 
 def _find_exe(svc: dict):
@@ -109,4 +113,30 @@ def run(ctx: C.Ctx) -> C.Result:
             C.alert_on_change(f"svc_{name}", False, f"🚨 {name} упал и не поднялся после 2 перезапусков (порт {port}). Смотри логи.", "")
     C.save_state("self_heal", hist)
     res.summary = f"вылечено: {len(healed)} {healed}; требуют человека: {len(dead)}" if (healed or dead) else "все службы работают"
+
+    # Offer Claude Code assistance for unresolved issues (~5% cases)
+    # Check if --no-claude-assist flag was passed via ctx.args
+    no_claude = getattr(ctx, 'args', None) and any(str(a).startswith('--no-claude-assist') for a in ctx.args) if ctx.args else False
+    if dead and not no_claude:
+        # Summarize dead services
+        dead_summary = "; ".join(dead[:3])
+        claude_prompt = (
+            f"Fix the following issue with the Coffeeshop landing project. "
+            f"Services that failed self-heal: {dead_summary}. "
+            f"Use scripts/claude_bridge.py to invoke Claude Code in headless mode. "
+            f"Provide a fix attempt and any code changes needed."
+        )
+        # Queue Claude Code invocation via bridge (non-blocking, fire-and-forget)
+        try:
+            bridge_cmd = [sys.executable, str(CLAUDE_BRIDGE), "--prompt", claude_prompt]
+            _ = subprocess.Popen(
+                bridge_cmd,
+                cwd=str(C.ROOT),
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+            )
+            _log(f"Queued Claude Code assist for: {dead_summary[:80]}")
+        except Exception as e:
+            _log(f"Could not queue Claude Code assist: {e}")
+
     return res

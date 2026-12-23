@@ -343,6 +343,7 @@ HTML_PAGE = r"""<!doctype html>
     </div>
     <div class="actions">
       <button class="primary" onclick="runAll()">Запустить армию агентов</button>
+      <button class="primary" onclick="runFullAutopilot()" style="background:#e11d48;border-color:#e11d48;">Полный автопилот</button>
       <button class="primary" onclick="genVideo()">Сгенерировать видео (AZ/RU)</button>
       <button onclick="sendTgSummary()">Отчёт в Telegram</button>
       <a class="btn" href="/leads" target="_blank">База клиентов</a>
@@ -674,7 +675,7 @@ class Handler(BaseHTTPRequestHandler):
             self._send_json({"ok": True, "text": text, "mode": mode})
             return
 
-        if path == "/api/video":
+        if self.path == "/api/video":
             niche = data.get("niche", "coffee")
             lang = data.get("lang", "ru")
             out_name = data.get("out_name", f"reel_{niche}_{lang}.mp4")
@@ -689,6 +690,20 @@ class Handler(BaseHTTPRequestHandler):
                     append_log(f"[video] ошибка: {e}")
             threading.Thread(target=_video, daemon=True).start()
             self._send_json({"ok": True, "niche": niche, "lang": lang, "out": out_name})
+            return
+
+        if self.path == "/api/autopilot_full":
+            def _autopilot():
+                try:
+                    r = subprocess.run(
+                        [sys.executable, "-X", "utf8", str(ROOT/"scripts"/"autonomous_autopilot.py")],
+                        cwd=str(ROOT), capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600,
+                    )
+                    append_log(f"[autopilot_full] rc={r.returncode} {(r.stdout or r.stderr or '').strip()[-200:]}")
+                except Exception as e:
+                    append_log(f"[autopilot_full] ошибка: {e}")
+            threading.Thread(target=_autopilot, daemon=True).start()
+            self._send_json({"ok": True, "message": "Автопилот запущен в фоне"})
             return
 
         self._send_json({"ok": False, "error": "unknown endpoint"}, 404)
