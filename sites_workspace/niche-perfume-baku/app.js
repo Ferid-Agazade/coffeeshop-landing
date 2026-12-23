@@ -1,5 +1,5 @@
 // RENANDO uses the recipient picker until the shop supplies its number.
-const WA = '99499887766';
+const WA = '994775958501';
 const LI = { az: 0, ru: 1, en: 2 };
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 
