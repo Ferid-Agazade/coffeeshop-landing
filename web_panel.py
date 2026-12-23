@@ -42,6 +42,7 @@ AGENTS = [
     "agent_18_factory", "agent_19_copy", "agent_20_prompts", "agent_21_market", "agent_22_whatsapp",
     "agent_23_locale", "agent_24_pricing", "agent_25_reels", "agent_26_leads", "agent_27_brief",
     "agent_28_metrics", "agent_29_release",
+    "agent_30_social_grid", "agent_31_morning_autopilot",
 ]
 
 JOBS = {}
@@ -83,25 +84,20 @@ def run_autopilot(mode: str, niche: str, lang: str):
 
 
 def agent_status_list():
-    """Возвращает список всех агентов со статусами."""
+    """Возвращает список всех агентов со статусами и последними отчётами."""
     agents = []
     for name in AGENTS:
         with LOCK:
             job = JOBS.get(name, {"status": "idle", "code": None, "note": "Ожидает запуска"})
+        report = find_latest_report(name)
         agents.append({
             "name": name,
             "status": job["status"],
             "code": job["code"],
             "note": job["note"],
+            "latest_report": report,
         })
     return agents
-
-def append_log(msg: str):
-    ts = time.strftime("%H:%M:%S")
-    with LOCK:
-        LOGS.append(f"[{ts}] {msg}")
-        if len(LOGS) > 200:
-            del LOGS[:len(LOGS) - 200]
 
 def find_latest_report(agent: str):
     patterns = [f"*{agent}*_20*.json", f"{agent}_*.json"]
@@ -412,7 +408,7 @@ HTML_PAGE = r"""<!doctype html>
   </div>
 
   <div class="card">
-    <h2>12 агентов</h2>
+    <h2>Агенты армии</h2>
     <div class="agents-grid" id="agentsGrid"></div>
   </div>
 

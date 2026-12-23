@@ -6,8 +6,33 @@
 субтитры, оффер со ссылкой wa.me, результат сохраняется в ready_to_post/reels_out/.
 """
 
-import json, os, subprocess, sys, glob, tempfile, math
+import json, os, subprocess, sys, glob, tempfile, math, shlex
 from pathlib import Path
+
+CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "1646307627")
+
+def send_video_telegram(video_path: Path, caption: str) -> bool:
+    """Отправляет видео в Telegram через sendVideo."""
+    token = os.getenv("TELEGRAM_BOT_TOKEN")
+    if not token:
+        print("TELEGRAM_BOT_TOKEN не найден, видео не отправлено в Telegram")
+        return False
+    try:
+        import requests
+        url = f"https://api.telegram.org/bot{token}/sendVideo"
+        with open(video_path, "rb") as f:
+            files = {"video": (video_path.name, f, "video/mp4")}
+            data = {"chat_id": CHAT_ID, "caption": caption[:1024]}
+            r = requests.post(url, files=files, data=data, timeout=120)
+        if r.status_code == 200:
+            print(f"✅ sendVideo OK: {r.json().get('result', {}).get('message_id')}")
+            return True
+        else:
+            print(f"❌ sendVideo failed: {r.status_code} {r.text[:200]}")
+            return False
+    except Exception as e:
+        print(f"❌ sendVideo error: {e}")
+        return False
 
 ROOT = Path(__file__).resolve().parent.parent
 PACK = ROOT / "ready_to_post" / "baku_autopilot_pack.json"
@@ -44,18 +69,19 @@ def tts_edge(text: str, lang: str, out_mp3: Path):
         if out_mp3.exists() and out_mp3.stat().st_size > 1000:
             return
     except Exception as e:
-        print(f"TTS недоступен ({e}), генерация тишины")
+        print(f"TTS unavailable ({e}), generating silence")
     # Fallback: тишина 18 секунд
     subprocess.run(
         ["ffmpeg","-y","-f","lavfi","-i","anullsrc=r=44100:cl=stereo","-t","18","-q:a","9","-acodec","mp3",str(out_mp3)],
-        capture_output=True, text=True, timeout=60)
+        capture_output=True, timeout=60)
 
 def get_audio_duration(mp3: Path) -> float:
     try:
         r = subprocess.run(
             ["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",str(mp3)],
-            capture_output=True, text=True, timeout=30)
-        return float(r.stdout.strip() or "5")
+            capture_output=True, timeout=30)
+        stdout = r.stdout.decode("utf-8", errors="ignore") if isinstance(r.stdout, bytes) else (r.stdout or "")
+        return float(stdout.strip() or "5")
     except Exception:
         return 5.0
 
@@ -63,7 +89,7 @@ def build_video(niche: str, lang: str, out_name: str):
     pack = load_pack()
     script, lang = reels_for_niche(pack, niche, lang)
     if not script:
-        print(f"Нет сценария для ниши {niche}")
+        print(f"No script for niche {niche}")
         return None
 
     voiceover = script.get(f"voiceover_{lang}", script.get("voiceover_ru", ""))
@@ -73,7 +99,7 @@ def build_video(niche: str, lang: str, out_name: str):
 
     cards = sorted(glob.glob(str(CARDS_DIR / "*.png")))
     if not cards:
-        print("Нет карточек в visual_pack/Stories_Reels/")
+        print("No cards in visual_pack/Stories_Reels/")
         return None
 
     # Распределяем каждую карточку на равный отрезок времени
@@ -87,14 +113,13 @@ def build_video(niche: str, lang: str, out_name: str):
         for card in cards:
             f.write(f"file '{card}'\n")
             f.write(f"duration {seg:.3f}\n")
-        f.write(f"file '{cards[-1]}'\n")
 
     raw_mp4 = work / "raw.mp4"
     subprocess.run([
         "ffmpeg","-y","-f","concat","-safe","0","-i",str(list_file),
         "-vf","scale=1080:1920,fps=25","-c:v","libx264","-pix_fmt","yuv420p",
         "-t",str(dur),str(raw_mp4)
-    ], capture_output=True, text=True, timeout=120)
+    ], capture_output=True, timeout=120)
 
     # Озвучка
     mp3 = work / "voice.mp3"
@@ -107,21 +132,24 @@ def build_video(niche: str, lang: str, out_name: str):
         "ffmpeg","-y","-i",str(raw_mp4),"-i",str(mp3),
         "-map","0:v:0","-map","1:a:0","-c:v","copy","-c:a","aac","-b:a","128k",
         "-shortest","-t",str(min(dur, adur+1)),str(out_path)
-    ], capture_output=True, text=True, timeout=120)
+    ], capture_output=True, timeout=120)
 
     # Субтитры (простой вариант: текст hook + cta накладываем через drawtext)
+    # Используем временные файлы для текста, чтобы избежать проблем с кодировкой Windows
     sub = work / "sub.mp4"
-    safe_hook = hook.replace("'", "\\'").replace(":","\\:")
-    safe_cta = cta.replace("'", "\\'").replace(":","\\:")
-    vf = f"drawtext=text='{safe_hook}':fontfile=Arial:fontsize=40:fontcolor=white:x=(w-text_w)/2:y=h/3:enable='between(t,0,3)',drawtext=text='{safe_cta}':fontfile=Arial:fontsize=40:fontcolor=white:x=(w-text_w)/2:y=2*h/3:enable='between(t,3,{dur})'"
+    hook_file = work / "hook.txt"
+    cta_file = work / "cta.txt"
+    hook_file.write_text(hook, encoding="utf-8")
+    cta_file.write_text(cta, encoding="utf-8")
+    vf = f"drawtext=textfile='{hook_file}':fontfile=Arial:fontsize=40:fontcolor=white:x=(w-text_w)/2:y=h/3:enable='between(t,0,3)',drawtext=textfile='{cta_file}':fontfile=Arial:fontsize=40:fontcolor=white:x=(w-text_w)/2:y=2*h/3:enable='between(t,3,{dur})'"
     subprocess.run([
         "ffmpeg","-y","-i",str(out_path),"-vf",vf,
         "-c:a","copy","-c:v","libx264","-preset","fast",str(sub)
-    ], capture_output=True, text=True, timeout=120)
+    ], capture_output=True, timeout=120)
     if sub.exists() and sub.stat().st_size>0:
         out_path.write_bytes(sub.read_bytes())
 
-    print(str(out_path))
+    print(f"Output: {out_path}")
     return out_path
 
 if __name__ == "__main__":
@@ -129,4 +157,8 @@ if __name__ == "__main__":
     lang = sys.argv[2] if len(sys.argv)>2 else "ru"
     out = sys.argv[3] if len(sys.argv)>3 else f"reel_{niche}_{lang}.mp4"
     res = build_video(niche, lang, out)
-    sys.exit(0 if res else 1)
+    if res:
+        caption = f"🎬 Reel: {niche} ({lang}), сгенерировано в Coffeeshop landing конвейере"
+        send_video_telegram(Path(res), caption)
+        sys.exit(0)
+    sys.exit(1)
