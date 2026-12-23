@@ -68,12 +68,25 @@ def process_downloads():
         "perfume_150azn_scroll_assets.zip", "instagram_dm_30_pack.json",
         "baku_b2b_outreach_kit.zip", "baku_social_30days_pack.json"
     ]
+    # Dynamic: any *_pack.json / *_scripts.json in Downloads
+    if DOWNLOADS.exists():
+        for f in DOWNLOADS.iterdir():
+            if f.is_file() and (f.name.endswith("_pack.json") or f.name.endswith("_scripts.json")):
+                if f.name not in targets:
+                    targets.append(f.name)
     for t in targets:
         src = DOWNLOADS / t
         if src.exists():
             _log(f"Processing {t}...")
-            # Move to processed
             shutil.move(src, PROCESSED / t)
+            # Also copy JSON packs/scripts into ready_to_post
+            if t.endswith(".json"):
+                import shutil as _sh
+                dest = ROOT / "ready_to_post" / t
+                try:
+                    _sh.copy2(PROCESSED / t, dest)
+                except Exception as e:
+                    _log(f"copy err {e}")
     _log("Downloads processing done.")
 
 

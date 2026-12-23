@@ -112,7 +112,7 @@ header.wrap,.bar{gap:6px!important}.langs{gap:4px!important}.langs button{font-s
 <nav><a href="#gallery" data-i="5"></a><a href="#order" data-i="4"></a><a href="#contact" data-i="contact"></a></nav>
 <div class="langs" role="group" aria-label="Dil / Язык / Language"><button data-lang="az">AZ</button><button data-lang="ru">RU</button><button data-lang="en">EN</button><select id="currency" aria-label="Valyuta / Валюта / Currency"><option value="AZN">AZN ₼</option><option value="USD">USD $</option><option value="EUR">EUR €</option></select></div></header>
 <main>
-<section class="hero"><img src="./assets/hero.jpg" srcset="./assets/screen/hero.jpg 1920w, ./assets/hero.jpg 7680w" sizes="(max-width: 740px) 95vw, (max-width: 1200px) 80vw, 100vw" data-alt="0" alt="Noutbukda sayt" fetchpriority="high" decoding="async">
+<section class="hero"><img src="./assets/cherry-espresso.jpg" srcset="./assets/screen/hero.jpg 1920w, ./assets/cherry-espresso.jpg 7680w" sizes="(max-width: 740px) 95vw, (max-width: 1200px) 80vw, 100vw" data-alt="0" alt="Noutbukda sayt" fetchpriority="high" decoding="async">
 <div class="wrap"><div class="copy"><p class="eyebrow" data-i="0">30 ₼-dən • 24 saata hazır</p><h1 data-i="1">Biznesiniz üçün sayt</h1>
 <p class="lede" data-i="2">Müştəri telefonda qiymətlərə baxır, xidmət seçir və sizə WhatsApp-da yazır. Hazır nümunələri özünüz yoxlayın.</p>
 <a class="btn" href="#order" data-i="3">Tarifləri müqayisə et</a><div class="facts"><span></span><span></span><span></span></div></div></div></section>
@@ -125,6 +125,36 @@ header.wrap,.bar{gap:6px!important}.langs{gap:4px!important}.langs button{font-s
 <a class="btn wa" id="whatsapp" target="_blank" rel="noopener noreferrer" data-i="wa"></a>
 <p class="note" data-i="note"></p></aside></section>
 <section id="gallery"><div><h2 data-i="5">Sayt nümunələri</h2><div class="links"><a data-site="ember-bloom" data-title="Qəhvə evi|Кофейня|Coffee shop" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/ember-bloom-baku/">Qəhvə evi</a><a data-site="dental" data-title="Stomatologiya|Стоматология|Dentistry" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/dental-baku/">Stomatologiya</a><a data-site="detailing" data-title="Avtomobilə qulluq|Уход за автомобилем|Car care" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/detailing-baku/">Avtomobilə qulluq</a><a data-site="barbershop" data-title="Kişi bərbərxanası|Мужская парикмахерская|Barbershop" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/barbershop-baku/">Kişi bərbərxanası</a><a data-site="pilates" data-title="Pilates studiyası|Студия пилатеса|Pilates studio" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/pilates-baku/">Pilates studiyası</a><a data-site="catering" data-title="Katerinq|Кейтеринг|Catering" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/catering-baku/">Katerinq</a><a data-site="cosmetology" data-title="Kosmetologiya|Косметология|Cosmetology" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/cosmetology-baku/">Kosmetologiya</a><a data-site="niche-perfume" data-title="Parfümü|Парфюмерия|Perfume" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/niche-perfume-baku/">Parfümü</a><a data-site="tuning" data-title="Tüninq|Автотюнинг|Car tuning" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/tuning-baku/">Tüninq</a><a data-site="agency" data-title="RENANDO|RENANDO|Studio" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/agency-baku/">RENANDO</a></div></div><div class="photos"><figure><img src="./assets/work.jpg"  data-alt="1" alt="Telefonda və planşetdə saytlar" loading="lazy" decoding="async"><figcaption data-alt-label="1">Telefonda və planşetdə saytlar</figcaption></figure></div></section>
+<div class="wrap"><section id="compare"><h2 data-i="4">Model müqayisəsi / Сравнение моделей / Model comparison</h2>
+<table style="width:100%;border-collapse:collapse;margin:1rem 0">
+<tr><th>Feature</th><th>30 ₼</th><th>60 ₼</th><th>90 ₼</th><th>150 ₼</th><th>Custom</th></tr>
+<tr><td>Blocks/pages</td><td>1</td><td>6</td><td>multi</td><td>full</td><td>slider</td></tr>
+<tr><td>AZ/RU/EN</td><td>—</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Scroll 60 frames</td><td>—</td><td>—</td><td>✓</td><td>✓</td><td>—</td></tr>
+<tr><td>Launch 24h</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+</table>
+<div style="margin:1rem 0">
+<label>Custom budget: <input type="range" id="budget" min="30" max="180" step="5" value="30"> <span id="budgetVal">30 ₼</span></label>
+<div id="budgetCard" style="margin-top:.5rem;padding:1rem;background:var(--surface);border-radius:var(--round)">Seçiminiz: 30 ₼</div>
+</div>
+</section></div>
+<script>
+(function(){
+ var sl=document.getElementById('budget'),bv=document.getElementById('budgetVal'),bc=document.getElementById('budgetCard');
+ function upd(){
+   var v=+sl.value; bv.textContent=v+' ₼';
+   var mods=[];
+   if(v>=30) mods.push('Start');
+   if(v>=60) mods.push('Standard (6 blocks, gallery, WhatsApp form, basic SEO)');
+   if(v>=90) mods.push('Business (3 langs)');
+   if(v>=120) mods.push('Premium menu/catalog');
+   if(v>=150) mods.push('Scroll 60 frames');
+   bc.textContent='Seçiminiz: '+v+' ₼ — '+mods.join(', ');
+   var wa=document.getElementById('whatsapp'); if(wa) wa.href='https://wa.me/994775958501?text='+encodeURIComponent('Custom budget: '+v+' ₼ — '+mods.join(', '));
+ }
+ sl.addEventListener('input',upd); upd();
+})();
+</script>
 </div></main>
 <footer class="wrap" id="contact"><div><strong data-i="contact"></strong><p>WhatsApp · <span data-i="number">Nömrə 5 dəqiqəyə qoşulur</span></p></div>
 <a href="#top"><span data-i="top"></span> ↑</a></footer>
@@ -166,16 +196,21 @@ const config={
       "Start|Старт|Start"
     ],
     [
-      40,
+      60,
+      "Standard|Стандарт|Standard"
+    ],
+    [
+      90,
       "Biznes|Бизнес|Business"
     ],
     [
-      60,
+      150,
       "Premium · Menyu və ya kataloq|Премиум · Кофейня или каталог|Premium · Café or catalogue"
     ]
   ],
   "options": [
     "Bir səhifə, xidmətlər, qiymətlər və WhatsApp düyməsi.|Одна страница с услугами, ценами и кнопкой WhatsApp.|One page with services, prices and a WhatsApp button.",
+    "Genişləndirilmiş landing 6 blok, qalereya, WhatsApp form/kalkulyator və əsas SEO.|Расширенный лендинг до 6 блоков, галерея работ, форма/калькулятор заявки в WhatsApp и базовая SEO.|Extended landing up to 6 blocks, gallery, WhatsApp form/calculator and basic SEO.",
     "Start tarifi, üstəlik üç dil və xidmət seçimi.|Всё из тарифа «Старт», три языка и выбор услуг.|Everything in Start plus three languages and service selection.",
     "Qəhvə evi üçün interaktiv menyu, ölçü, süd və əlavələr seçimi, səbət və WhatsApp vasitəsilə sifariş.|Кофейня с интерактивным меню, выбором размера, молока и добавок, корзиной и заказом в WhatsApp.|A café site with an interactive menu, size, milk and extra options, a basket and WhatsApp ordering."
   ]
@@ -190,7 +225,7 @@ if(!langs.includes(lang))lang='az';
 const t=s=>s.split('|')[langs.indexOf(lang)];
 
 const selector=document.getElementById('currency');
-const rates={AZN:[30,90,150],USD:[29,89,139],EUR:[27,79,129]};
+const rates={AZN:[30,60,90,150],USD:[29,59,89,139],EUR:[27,57,79,129]};
 try{selector.value=new URLSearchParams(location.search).get('currency')||localStorage.getItem('web.currency')||'AZN'}catch{}
 if(!selector.value)selector.value='AZN';
 const tier=i=>rates[selector.value][i];
@@ -204,7 +239,7 @@ function marketUI(){
  document.querySelectorAll('input[name=plan],#maps,#domain').forEach(el=>el.closest('label').querySelector('strong').textContent=(el.name==='plan'?'':'+')+money(quotePrice(el)));
  document.querySelectorAll('#calculator .ends span').forEach(el=>{if(el.textContent.match(/[₼$€]/))el.textContent=money(el.textContent.match(/\d+/)[0])});
 }
-const quotePrice=el=>el.name==='plan'?tier(['30','40','60'].indexOf(el.value)):+el.value;
+const quotePrice=el=>el.name==='plan'?tier(['30','60','90','150'].indexOf(el.value)):+el.value;
 selector.onchange=()=>{
  try{localStorage.setItem('web.currency',selector.value);const u=new URL(location.href);u.searchParams.set('currency',selector.value);history.replaceState(null,'',u)}catch{}
  render();
