@@ -48,6 +48,8 @@ AGENTS = [
 JOBS = {}
 LOCK = threading.Lock()
 LOGS = ["[init] Пульт готов к работе на 127.0.0.1:8787"]
+_REPORT_CACHE = {}
+_REPORT_TTL = 5.0
 
 
 def append_log(msg: str):
@@ -85,11 +87,18 @@ def run_autopilot(mode: str, niche: str, lang: str):
 
 def agent_status_list():
     """Возвращает список всех агентов со статусами и последними отчётами."""
+    with LOCK:
+        snapshot = {name: dict(JOBS.get(name, {"status": "idle", "code": None, "note": "Ожидает запуска"})) for name in AGENTS}
+    now = time.time()
     agents = []
     for name in AGENTS:
-        with LOCK:
-            job = JOBS.get(name, {"status": "idle", "code": None, "note": "Ожидает запуска"})
-        report = find_latest_report(name)
+        job = snapshot[name]
+        cached = _REPORT_CACHE.get(name)
+        if cached and now - cached[0] < _REPORT_TTL:
+            report = cached[1]
+        else:
+            report = find_latest_report(name)
+            _REPORT_CACHE[name] = (now, report)
         agents.append({
             "name": name,
             "status": job["status"],
@@ -183,6 +192,7 @@ def run_agent_job(agent: str, custom_prompt: str = ""):
         last_line = tail[-1][:180] if tail else ("Готово" if ok else "Ошибка без вывода")
         with LOCK:
             JOBS[agent] = {"status": "ok" if ok else "fail", "code": res.returncode, "note": last_line}
+            _REPORT_CACHE.pop(agent, None)
         append_log(f"[{'ok' if ok else 'fail'}] {agent} (code={res.returncode}): {last_line}")
         send_telegram(f"{'OK' if ok else 'FAIL'} {agent}: {last_line}")
         # Log errors to web_panel_err.log
@@ -196,6 +206,7 @@ def run_agent_job(agent: str, custom_prompt: str = ""):
     except Exception as e:
         with LOCK:
             JOBS[agent] = {"status": "fail", "code": -1, "note": str(e)[:180]}
+            _REPORT_CACHE.pop(agent, None)
         append_log(f"[fail] {agent}: {e}")
         send_telegram(f"FAIL {agent}: {e}")
         # Log to error log
@@ -565,6 +576,20 @@ async function runAutopilot() {
   }
 }
 
+async function runFullAutopilot() {
+  const res = await fetch('/api/autopilot_full', {
+    method: 'POST',
+    cache: 'no-store',
+  });
+  const data = await res.json();
+  if (data.status === 'started') {
+    document.getElementById('autoResult').textContent = 'Полный автопилот запущен в фоне.';
+    alert('Полный автопилот запущен в фоне.');
+  } else {
+    alert('Ошибка автопилота: ' + JSON.stringify(data));
+  }
+}
+
 async function copyResult() {
   const text = window.__lastResult || document.getElementById('autoResult').textContent;
   if (!text) return alert('Нет текста для копирования.');
@@ -629,6 +654,20 @@ class Handler(BaseHTTPRequestHandler):
             lang = (query.get("lang", ["RU"])[0])
             result = run_autopilot(mode, niche, lang)
             self._send_json({"ok": True, "mode": mode, "niche": niche, "lang": lang, "text": result})
+            return
+
+        if path == "/api/status":
+            agents = agent_status_list()
+            self._send_json({
+                "ok": True,
+                "status": "running",
+                "agents": agents,
+                "count": len(agents),
+            })
+            return
+
+        if path == "/api/prompts":
+            self._send_json({"ok": True, "prompts": load_prompts()})
             return
 
         raw = HTML_PAGE.encode("utf-8")
@@ -703,7 +742,7 @@ class Handler(BaseHTTPRequestHandler):
                 except Exception as e:
                     append_log(f"[autopilot_full] ошибка: {e}")
             threading.Thread(target=_autopilot, daemon=True).start()
-            self._send_json({"ok": True, "message": "Автопилот запущен в фоне"})
+            self._send_json({"status": "started"})
             return
 
         self._send_json({"ok": False, "error": "unknown endpoint"}, 404)
