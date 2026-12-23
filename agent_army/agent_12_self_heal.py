@@ -116,7 +116,8 @@ def run(ctx: C.Ctx) -> C.Result:
 
     # Offer Claude Code assistance for unresolved issues (~5% cases)
     # Check if --no-claude-assist flag was passed via ctx.args
-    no_claude = getattr(ctx, 'args', None) and any(str(a).startswith('--no-claude-assist') for a in ctx.args) if ctx.args else False
+    ctx_args = getattr(ctx, 'args', None) or []
+    no_claude = any(str(a).startswith('--no-claude-assist') for a in ctx_args)
     if dead and not no_claude:
         # Summarize dead services
         dead_summary = "; ".join(dead[:3])

@@ -124,7 +124,7 @@ header.wrap,.bar{gap:6px!important}.langs{gap:4px!important}.langs button{font-s
 <ul class="summary"></ul><div class="total"><span data-i="total"></span><output id="amount" aria-live="polite">0 ₼</output></div>
 <a class="btn wa" id="whatsapp" target="_blank" rel="noopener noreferrer" data-i="wa"></a>
 <p class="note" data-i="note"></p></aside></section>
-<section id="gallery"><div><h2 data-i="5">Sayt nümunələri</h2><div class="links"><a data-site="ember-bloom" data-title="Qəhvə evi|Кофейня|Coffee shop" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/ember-bloom-baku/">Qəhvə evi</a><a data-site="dental" data-title="Stomatologiya|Стоматология|Dentistry" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/dental-baku/">Stomatologiya</a><a data-site="detailing" data-title="Avtomobilə qulluq|Уход за автомобилем|Car care" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/detailing-baku/">Avtomobilə qulluq</a><a data-site="barbershop" data-title="Kişi bərbərxanası|Мужская парикмахерская|Barbershop" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/barbershop-baku/">Kişi bərbərxanası</a><a data-site="pilates" data-title="Pilates studiyası|Студия пилатеса|Pilates studio" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/pilates-baku/">Pilates studiyası</a></div></div><div class="photos"><figure><img src="./assets/work.jpg"  data-alt="1" alt="Telefonda və planşetdə saytlar" loading="lazy" decoding="async"><figcaption data-alt-label="1">Telefonda və planşetdə saytlar</figcaption></figure></div></section>
+<section id="gallery"><div><h2 data-i="5">Sayt nümunələri</h2><div class="links"><a data-site="ember-bloom" data-title="Qəhvə evi|Кофейня|Coffee shop" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/ember-bloom-baku/">Qəhvə evi</a><a data-site="dental" data-title="Stomatologiya|Стоматология|Dentistry" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/dental-baku/">Stomatologiya</a><a data-site="detailing" data-title="Avtomobilə qulluq|Уход за автомобилем|Car care" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/detailing-baku/">Avtomobilə qulluq</a><a data-site="barbershop" data-title="Kişi bərbərxanası|Мужская парикмахерская|Barbershop" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/barbershop-baku/">Kişi bərbərxanası</a><a data-site="pilates" data-title="Pilates studiyası|Студия пилатеса|Pilates studio" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/pilates-baku/">Pilates studiyası</a><a data-site="catering" data-title="Katerinq|Кейтеринг|Catering" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/catering-baku/">Katerinq</a><a data-site="cosmetology" data-title="Kosmetologiya|Косметология|Cosmetology" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/cosmetology-baku/">Kosmetologiya</a><a data-site="niche-perfume" data-title="Parfümü|Парфюмерия|Perfume" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/niche-perfume-baku/">Parfümü</a><a data-site="tuning" data-title="Tüninq|Автотюнинг|Car tuning" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/tuning-baku/">Tüninq</a><a data-site="agency" data-title="RENANDO|RENANDO|Studio" target="_blank" rel="noopener" href="https://ferid-agazade.github.io/agency-baku/">RENANDO</a></div></div><div class="photos"><figure><img src="./assets/work.jpg"  data-alt="1" alt="Telefonda və planşetdə saytlar" loading="lazy" decoding="async"><figcaption data-alt-label="1">Telefonda və planşetdə saytlar</figcaption></figure></div></section>
 </div></main>
 <footer class="wrap" id="contact"><div><strong data-i="contact"></strong><p>WhatsApp · <span data-i="number">Nömrə 5 dəqiqəyə qoşulur</span></p></div>
 <a href="#top"><span data-i="top"></span> ↑</a></footer>
@@ -190,7 +190,7 @@ if(!langs.includes(lang))lang='az';
 const t=s=>s.split('|')[langs.indexOf(lang)];
 
 const selector=document.getElementById('currency');
-const rates={AZN:[30,40,60],USD:[29,49,79],EUR:[27,45,75]};
+const rates={AZN:[30,90,150],USD:[29,89,139],EUR:[27,79,129]};
 try{selector.value=new URLSearchParams(location.search).get('currency')||localStorage.getItem('web.currency')||'AZN'}catch{}
 if(!selector.value)selector.value='AZN';
 const tier=i=>rates[selector.value][i];
@@ -231,7 +231,7 @@ function render(){
  marketUI();
  const low=money(tier(0)),mid=money(tier(1)),high=money(tier(2));
  copy[0]=low+'-dən • 24 saata hazır|от '+low+' • запуск за 24 часа|From '+low+' • live in 24 hours';
- copy[6]=`Bir səhifə ${low}, üçdilli sayt ${mid}, menyu və ya kataloq ${high}.|Одна страница за ${low}, сайт на трёх языках за ${mid}, меню или каталог за ${high}.|One page for ${low}, a multilingual site for ${mid}, or a menu or catalogue for ${high}.`;
+ copy[6]=`Bir səhifə ${low}, üçdilli sayt 90, menyu/katalog 150; xidmət 30 AZN/ay. | Одна страница за ${low}, трёхязычный сайт 90, меню/каталог 150; сопровождение 30 AZN/мес. | One page from ${low}, multilingual 90, menu/catalogue 150; upkeep 30 AZN/month.`;
 
  document.documentElement.lang=lang;
  document.title=config.brand+' · '+t(copy[0]);

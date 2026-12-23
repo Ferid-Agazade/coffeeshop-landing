@@ -646,6 +646,16 @@ class Handler(BaseHTTPRequestHandler):
             self.wfile.write(raw)
             return
 
+        if path == "/sales":
+            sales_page = ROOT / "ready_to_post/sales_console/renando_sales_console.html"
+            raw = sales_page.read_bytes() if sales_page.is_file() else b"<html><body><h2>sales console not found</h2></body></html>"
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(raw)))
+            self.end_headers()
+            self.wfile.write(raw)
+            return
+
         if path == "/api/autopilot":
             query = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
             mode = (query.get("mode", ["whatsapp_pack"])[0])

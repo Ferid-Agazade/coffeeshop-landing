@@ -16,6 +16,7 @@ ctx = {
     "dry_run": True,
     "act": False,
     "notify": False,
+    "data": {},
 }
 # Compatibility for agents expecting C.Ctx dataclass with .act() / .notify()
 class RunnerCtx:

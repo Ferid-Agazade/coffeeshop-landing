@@ -64,6 +64,22 @@ def run_role(ctx, number, title, local):
         report['reason'] = str(e) if re.fullmatch(r'HTTP \d{3}', str(e)) else type(e).__name__
     return report
 
+def _result_dict(out):
+    """Normalise a C.Result (or any object with __dict__) to a JSON-safe dict."""
+    if isinstance(out, dict):
+        return out
+    if hasattr(out, '__dict__') and not isinstance(out, (str, bytes, list, tuple)):
+        d = dict(getattr(out, '__dict__', {}))
+        # Flatten Result-style fields into a stable payload
+        d.setdefault('status', 'ok')
+        d.setdefault('agent', getattr(out, 'agent', 0))
+        d.setdefault('summary', getattr(out, 'summary', ''))
+        details = getattr(out, 'details', None)
+        if details is not None:
+            d['details'] = [str(x) for x in details]
+        return d
+    return out
+
 def cli(fn):
     p=argparse.ArgumentParser()
     p.add_argument('--input',type=Path)
@@ -74,5 +90,11 @@ def cli(fn):
     data=json.loads(a.input.read_text(encoding='utf-8-sig')) if a.input else {}
     out=fn(dict(data=data,offline=a.offline,task=a.task,model=a.model))
     sys.stdout.reconfigure(encoding='utf-8')
-    print(json.dumps(out,ensure_ascii=False,indent=2))
-    return int(out['status']!='ok')
+    payload=_result_dict(out)
+    print(json.dumps(payload,ensure_ascii=False,indent=2,default=str))
+    status = payload.get('status') if isinstance(payload, dict) else None
+    if status is None:
+        # dict-shaped report from run_role
+        status = out.get('status') if isinstance(out, dict) else 'ok'
+    # Treat OK/SKIP/WARN as success; only FAIL/ERROR/non-status exit non-zero.
+    return int(status not in ('ok', 'OK', 'SKIP', 'WARN'))
