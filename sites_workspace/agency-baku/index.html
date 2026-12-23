@@ -284,7 +284,7 @@ function calculate(){
  lines.push(...entries,t(labels.total)+' '+money(total));
  const wa=$('#whatsapp'),can=basket.size>0 && $('#form').checkValidity();
  wa.setAttribute('aria-disabled',String(!can));
- if(can)wa.href='https://wa.me/?text='+encodeURIComponent(lines.join('\n'));else wa.removeAttribute('href')
+ if(can)wa.href='https://wa.me/994775958501?text='+encodeURIComponent(lines.join('\n'));else wa.removeAttribute('href')
 }
 if(barber){
  $('#date').min=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Baku'}).format(new Date())
