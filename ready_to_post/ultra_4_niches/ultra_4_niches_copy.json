@@ -1,0 +1,759 @@
+{
+  "currency": "AZN",
+  "whatsapp_number": "WHATSAPP_NUMBER",
+  "animation": {
+    "duration_seconds": 5,
+    "aspect_ratio": "16:9",
+    "frame_count": 60,
+    "path": "frames/frame_{0001..0060}.webp"
+  },
+  "sites": {
+    "catering-baku": {
+      "demo_prices": true,
+      "price_unit": "guest",
+      "locales": {
+        "az": {
+          "phases": [
+            {
+              "percent": 0,
+              "frame": 1,
+              "title": "Bakıda tədbir üçün menyu",
+              "body": "20 nəfərlik görüş üçün menyunu qonaq sayına görə hesablayaq."
+            },
+            {
+              "percent": 35,
+              "frame": 22,
+              "title": "Bir qonağa neçə qəlyanaltı düşür?",
+              "body": "Qısa fasilə üçün adambaşına 4 kanape nəzərdə tutmuşuq."
+            },
+            {
+              "percent": 70,
+              "frame": 42,
+              "title": "20 nəfər üçün 80 kanape",
+              "body": "Adambaşına 15 AZN. Menyu cəmi 300 AZN tutur."
+            },
+            {
+              "percent": 100,
+              "frame": 60,
+              "title": "Tarixi dəqiqləşdirək",
+              "body": "Ünvanı və başlama saatını yazın. Çatdırılma haqqını ayrıca hesablayaq."
+            }
+          ],
+          "cta": "Menyunu soruş",
+          "packages": [
+            {
+              "id": "break",
+              "name": "Qısa fasilə",
+              "description": "4 kanape və çay",
+              "price_azn": 15,
+              "price_label": "15 AZN / nəfər",
+              "whatsapp_message": "Salam! Qısa fasilə menyusu ilə maraqlanıram. 15 AZN / nəfər hesabı ilə 20 nəfər üçün hansı içlikləri seçə bilərəm?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Q%C4%B1sa%20fasil%C9%99%20menyusu%20il%C9%99%20maraqlan%C4%B1ram.%2015%20AZN%20%2F%20n%C9%99f%C9%99r%20hesab%C4%B1%20il%C9%99%2020%20n%C9%99f%C9%99r%20%C3%BC%C3%A7%C3%BCn%20hans%C4%B1%20i%C3%A7likl%C9%99ri%20se%C3%A7%C9%99%20bil%C9%99r%C9%99m%3F"
+            },
+            {
+              "id": "buffet",
+              "name": "Furşet",
+              "description": "6 kanape və bir mini desert",
+              "price_azn": 25,
+              "price_label": "25 AZN / nəfər",
+              "whatsapp_message": "Salam! Furşet menyusu ilə maraqlanıram. 25 AZN / nəfər hesabı ilə 20 nəfər üçün hansı içlikləri seçə bilərəm?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Fur%C5%9Fet%20menyusu%20il%C9%99%20maraqlan%C4%B1ram.%2025%20AZN%20%2F%20n%C9%99f%C9%99r%20hesab%C4%B1%20il%C9%99%2020%20n%C9%99f%C9%99r%20%C3%BC%C3%A7%C3%BCn%20hans%C4%B1%20i%C3%A7likl%C9%99ri%20se%C3%A7%C9%99%20bil%C9%99r%C9%99m%3F"
+            },
+            {
+              "id": "lunch",
+              "name": "Nahar",
+              "description": "Furşet menyusu və bir isti yemək",
+              "price_azn": 38,
+              "price_label": "38 AZN / nəfər",
+              "whatsapp_message": "Salam! Nahar menyusu ilə maraqlanıram. 38 AZN / nəfər hesabı ilə 20 nəfər üçün hansı içlikləri seçə bilərəm?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Nahar%20menyusu%20il%C9%99%20maraqlan%C4%B1ram.%2038%20AZN%20%2F%20n%C9%99f%C9%99r%20hesab%C4%B1%20il%C9%99%2020%20n%C9%99f%C9%99r%20%C3%BC%C3%A7%C3%BCn%20hans%C4%B1%20i%C3%A7likl%C9%99ri%20se%C3%A7%C9%99%20bil%C9%99r%C9%99m%3F"
+            }
+          ]
+        },
+        "ru": {
+          "phases": [
+            {
+              "percent": 0,
+              "frame": 1,
+              "title": "Кейтеринг в Баку",
+              "body": "Рассчитаем меню для встречи на 20 гостей."
+            },
+            {
+              "percent": 35,
+              "frame": 22,
+              "title": "Сколько закусок на гостя?",
+              "body": "Для короткого перерыва мы заложили по 4 канапе на человека."
+            },
+            {
+              "percent": 70,
+              "frame": 42,
+              "title": "80 канапе на 20 гостей",
+              "body": "По 15 AZN с человека. За меню выйдет 300 AZN."
+            },
+            {
+              "percent": 100,
+              "frame": 60,
+              "title": "Уточним дату",
+              "body": "Напишите адрес и время начала. Доставку рассчитаем отдельно."
+            }
+          ],
+          "cta": "Уточнить меню",
+          "packages": [
+            {
+              "id": "break",
+              "name": "Короткий перерыв",
+              "description": "4 канапе и чай",
+              "price_azn": 15,
+              "price_label": "15 AZN с человека",
+              "whatsapp_message": "Здравствуйте! Интересует меню «Короткий перерыв» по цене 15 AZN с человека. Какие начинки можно выбрать на 20 гостей?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BC%D0%B5%D0%BD%D1%8E%20%C2%AB%D0%9A%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%80%D1%8B%D0%B2%C2%BB%20%D0%BF%D0%BE%20%D1%86%D0%B5%D0%BD%D0%B5%2015%20AZN%20%D1%81%20%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0.%20%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%BA%D0%B8%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%20%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B0%2020%20%D0%B3%D0%BE%D1%81%D1%82%D0%B5%D0%B9%3F"
+            },
+            {
+              "id": "buffet",
+              "name": "Фуршет",
+              "description": "6 канапе и мини-десерт",
+              "price_azn": 25,
+              "price_label": "25 AZN с человека",
+              "whatsapp_message": "Здравствуйте! Интересует меню «Фуршет» по цене 25 AZN с человека. Какие начинки можно выбрать на 20 гостей?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BC%D0%B5%D0%BD%D1%8E%20%C2%AB%D0%A4%D1%83%D1%80%D1%88%D0%B5%D1%82%C2%BB%20%D0%BF%D0%BE%20%D1%86%D0%B5%D0%BD%D0%B5%2025%20AZN%20%D1%81%20%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0.%20%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%BA%D0%B8%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%20%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B0%2020%20%D0%B3%D0%BE%D1%81%D1%82%D0%B5%D0%B9%3F"
+            },
+            {
+              "id": "lunch",
+              "name": "Обед",
+              "description": "Меню фуршета и одно горячее блюдо",
+              "price_azn": 38,
+              "price_label": "38 AZN с человека",
+              "whatsapp_message": "Здравствуйте! Интересует меню «Обед» по цене 38 AZN с человека. Какие начинки можно выбрать на 20 гостей?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BC%D0%B5%D0%BD%D1%8E%20%C2%AB%D0%9E%D0%B1%D0%B5%D0%B4%C2%BB%20%D0%BF%D0%BE%20%D1%86%D0%B5%D0%BD%D0%B5%2038%20AZN%20%D1%81%20%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0.%20%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%BA%D0%B8%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%20%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B0%2020%20%D0%B3%D0%BE%D1%81%D1%82%D0%B5%D0%B9%3F"
+            }
+          ]
+        },
+        "en": {
+          "phases": [
+            {
+              "percent": 0,
+              "frame": 1,
+              "title": "Catering in Baku",
+              "body": "Start with a menu for 20 guests and adjust the headcount."
+            },
+            {
+              "percent": 35,
+              "frame": 22,
+              "title": "How many bites per guest?",
+              "body": "We allow four canapés per person for a short break."
+            },
+            {
+              "percent": 70,
+              "frame": 42,
+              "title": "80 canapés for 20 guests",
+              "body": "At 15 AZN per person, the menu comes to 300 AZN."
+            },
+            {
+              "percent": 100,
+              "frame": 60,
+              "title": "Check your date",
+              "body": "Send the address and start time for a separate delivery quote."
+            }
+          ],
+          "cta": "Ask about the menu",
+          "packages": [
+            {
+              "id": "break",
+              "name": "Short break",
+              "description": "4 canapés and tea",
+              "price_azn": 15,
+              "price_label": "15 AZN per guest",
+              "whatsapp_message": "Hello! I’m interested in the Short break menu at 15 AZN per guest. Which fillings can I choose for 20 guests?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99m%20interested%20in%20the%20Short%20break%20menu%20at%2015%20AZN%20per%20guest.%20Which%20fillings%20can%20I%20choose%20for%2020%20guests%3F"
+            },
+            {
+              "id": "buffet",
+              "name": "Buffet",
+              "description": "6 canapés and a mini dessert",
+              "price_azn": 25,
+              "price_label": "25 AZN per guest",
+              "whatsapp_message": "Hello! I’m interested in the Buffet menu at 25 AZN per guest. Which fillings can I choose for 20 guests?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99m%20interested%20in%20the%20Buffet%20menu%20at%2025%20AZN%20per%20guest.%20Which%20fillings%20can%20I%20choose%20for%2020%20guests%3F"
+            },
+            {
+              "id": "lunch",
+              "name": "Lunch",
+              "description": "Buffet menu plus one hot dish",
+              "price_azn": 38,
+              "price_label": "38 AZN per guest",
+              "whatsapp_message": "Hello! I’m interested in the Lunch menu at 38 AZN per guest. Which fillings can I choose for 20 guests?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99m%20interested%20in%20the%20Lunch%20menu%20at%2038%20AZN%20per%20guest.%20Which%20fillings%20can%20I%20choose%20for%2020%20guests%3F"
+            }
+          ]
+        }
+      }
+    },
+    "pilates-baku": {
+      "demo_prices": true,
+      "price_unit": "pass",
+      "locales": {
+        "az": {
+          "phases": [
+            {
+              "percent": 0,
+              "frame": 1,
+              "title": "Bakıda reformer pilates",
+              "body": "İlk dərsdə məşqçi reformerin necə işlədiyini göstərir."
+            },
+            {
+              "percent": 35,
+              "frame": 22,
+              "title": "Hərəkətli platforma",
+              "body": "Əvvəlcə platformanı yavaş hərəkət etdirməyi öyrənirsiniz."
+            },
+            {
+              "percent": 70,
+              "frame": 42,
+              "title": "Müqaviməti yaylar tənzimləyir",
+              "body": "Məşqçi hər hərəkət üçün uyğun yayları seçir."
+            },
+            {
+              "percent": 100,
+              "frame": 60,
+              "title": "Sizə hansı saat uyğundur?",
+              "body": "Səhər və ya axşam dərsi üçün boş yerləri soruşun."
+            }
+          ],
+          "cta": "Cədvəli soruş",
+          "packages": [
+            {
+              "id": "trial",
+              "name": "Sınaq dərsi",
+              "description": "Qrupda 1 dərs, 50 dəqiqə",
+              "price_azn": 20,
+              "price_label": "20 AZN",
+              "whatsapp_message": "Salam! «Sınaq dərsi» paketini seçmişəm (20 AZN). Bu həftə hansı saatlarda boş yer var?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20%C2%ABS%C4%B1naq%20d%C9%99rsi%C2%BB%20paketini%20se%C3%A7mi%C5%9F%C9%99m%20(20%20AZN).%20Bu%20h%C9%99ft%C9%99%20hans%C4%B1%20saatlarda%20bo%C5%9F%20yer%20var%3F"
+            },
+            {
+              "id": "four",
+              "name": "4 dərs",
+              "description": "30 gün ərzində 4 qrup dərsi",
+              "price_azn": 72,
+              "price_label": "72 AZN",
+              "whatsapp_message": "Salam! «4 dərs» paketini seçmişəm (72 AZN). Bu həftə hansı saatlarda boş yer var?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20%C2%AB4%20d%C9%99rs%C2%BB%20paketini%20se%C3%A7mi%C5%9F%C9%99m%20(72%20AZN).%20Bu%20h%C9%99ft%C9%99%20hans%C4%B1%20saatlarda%20bo%C5%9F%20yer%20var%3F"
+            },
+            {
+              "id": "eight",
+              "name": "8 dərs",
+              "description": "30 gün ərzində 8 qrup dərsi",
+              "price_azn": 128,
+              "price_label": "128 AZN",
+              "whatsapp_message": "Salam! «8 dərs» paketini seçmişəm (128 AZN). Bu həftə hansı saatlarda boş yer var?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20%C2%AB8%20d%C9%99rs%C2%BB%20paketini%20se%C3%A7mi%C5%9F%C9%99m%20(128%20AZN).%20Bu%20h%C9%99ft%C9%99%20hans%C4%B1%20saatlarda%20bo%C5%9F%20yer%20var%3F"
+            }
+          ]
+        },
+        "ru": {
+          "phases": [
+            {
+              "percent": 0,
+              "frame": 1,
+              "title": "Пилатес на реформере в Баку",
+              "body": "На первом занятии тренер покажет, как работает реформер."
+            },
+            {
+              "percent": 35,
+              "frame": 22,
+              "title": "Подвижная платформа",
+              "body": "Сначала учимся плавно двигать каретку."
+            },
+            {
+              "percent": 70,
+              "frame": 42,
+              "title": "Как меняется нагрузка",
+              "body": "Тренер подбирает пружины под каждое упражнение."
+            },
+            {
+              "percent": 100,
+              "frame": 60,
+              "title": "Когда вам удобно?",
+              "body": "Уточните, где есть места в утренних или вечерних группах."
+            }
+          ],
+          "cta": "Узнать расписание",
+          "packages": [
+            {
+              "id": "trial",
+              "name": "Пробное занятие",
+              "description": "1 занятие в группе, 50 минут",
+              "price_azn": 20,
+              "price_label": "20 AZN",
+              "whatsapp_message": "Здравствуйте! Выбираю пакет «Пробное занятие» за 20 AZN. На какое время есть места на этой неделе?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%92%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D1%8E%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%20%C2%AB%D0%9F%D1%80%D0%BE%D0%B1%D0%BD%D0%BE%D0%B5%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5%C2%BB%20%D0%B7%D0%B0%2020%20AZN.%20%D0%9D%D0%B0%20%D0%BA%D0%B0%D0%BA%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F%20%D0%B5%D1%81%D1%82%D1%8C%20%D0%BC%D0%B5%D1%81%D1%82%D0%B0%20%D0%BD%D0%B0%20%D1%8D%D1%82%D0%BE%D0%B9%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%3F"
+            },
+            {
+              "id": "four",
+              "name": "4 занятия",
+              "description": "4 групповых занятия за 30 дней",
+              "price_azn": 72,
+              "price_label": "72 AZN",
+              "whatsapp_message": "Здравствуйте! Выбираю пакет «4 занятия» за 72 AZN. На какое время есть места на этой неделе?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%92%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D1%8E%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%20%C2%AB4%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D1%8F%C2%BB%20%D0%B7%D0%B0%2072%20AZN.%20%D0%9D%D0%B0%20%D0%BA%D0%B0%D0%BA%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F%20%D0%B5%D1%81%D1%82%D1%8C%20%D0%BC%D0%B5%D1%81%D1%82%D0%B0%20%D0%BD%D0%B0%20%D1%8D%D1%82%D0%BE%D0%B9%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%3F"
+            },
+            {
+              "id": "eight",
+              "name": "8 занятий",
+              "description": "8 групповых занятий за 30 дней",
+              "price_azn": 128,
+              "price_label": "128 AZN",
+              "whatsapp_message": "Здравствуйте! Выбираю пакет «8 занятий» за 128 AZN. На какое время есть места на этой неделе?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%92%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D1%8E%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%20%C2%AB8%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9%C2%BB%20%D0%B7%D0%B0%20128%20AZN.%20%D0%9D%D0%B0%20%D0%BA%D0%B0%D0%BA%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F%20%D0%B5%D1%81%D1%82%D1%8C%20%D0%BC%D0%B5%D1%81%D1%82%D0%B0%20%D0%BD%D0%B0%20%D1%8D%D1%82%D0%BE%D0%B9%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%3F"
+            }
+          ]
+        },
+        "en": {
+          "phases": [
+            {
+              "percent": 0,
+              "frame": 1,
+              "title": "Reformer Pilates in Baku",
+              "body": "Your instructor will show you how the reformer works in your first class."
+            },
+            {
+              "percent": 35,
+              "frame": 22,
+              "title": "The sliding carriage",
+              "body": "Start by learning to move the carriage smoothly."
+            },
+            {
+              "percent": 70,
+              "frame": 42,
+              "title": "How resistance changes",
+              "body": "Your instructor adjusts the springs for each exercise."
+            },
+            {
+              "percent": 100,
+              "frame": 60,
+              "title": "Morning or evening?",
+              "body": "Ask which groups have an opening this week."
+            }
+          ],
+          "cta": "Check availability",
+          "packages": [
+            {
+              "id": "trial",
+              "name": "Trial class",
+              "description": "One 50-minute group class",
+              "price_azn": 20,
+              "price_label": "20 AZN",
+              "whatsapp_message": "Hi! I’m interested in Trial class (20 AZN). What times are available this week?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hi!%20I%E2%80%99m%20interested%20in%20Trial%20class%20(20%20AZN).%20What%20times%20are%20available%20this%20week%3F"
+            },
+            {
+              "id": "four",
+              "name": "4 classes",
+              "description": "Four group classes within 30 days",
+              "price_azn": 72,
+              "price_label": "72 AZN",
+              "whatsapp_message": "Hi! I’m interested in 4 classes (72 AZN). What times are available this week?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hi!%20I%E2%80%99m%20interested%20in%204%20classes%20(72%20AZN).%20What%20times%20are%20available%20this%20week%3F"
+            },
+            {
+              "id": "eight",
+              "name": "8 classes",
+              "description": "Eight group classes within 30 days",
+              "price_azn": 128,
+              "price_label": "128 AZN",
+              "whatsapp_message": "Hi! I’m interested in 8 classes (128 AZN). What times are available this week?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hi!%20I%E2%80%99m%20interested%20in%208%20classes%20(128%20AZN).%20What%20times%20are%20available%20this%20week%3F"
+            }
+          ]
+        }
+      }
+    },
+    "tuning-baku": {
+      "demo_prices": true,
+      "price_unit": "set",
+      "locales": {
+        "az": {
+          "phases": [
+            {
+              "percent": 0,
+              "frame": 1,
+              "title": "Bakıda disklərin rənglənməsi",
+              "body": "Qiymətləri 4 disk üçün göstəririk."
+            },
+            {
+              "percent": 35,
+              "frame": 22,
+              "title": "Diskin səthi",
+              "body": "Rəngləmədən əvvəl köhnə örtüyü təmizləyirik."
+            },
+            {
+              "percent": 70,
+              "frame": 42,
+              "title": "Qrafit, yoxsa gümüşü?",
+              "body": "Rəngi gün işığında çəkilmiş nümunələrdən seçin."
+            },
+            {
+              "percent": 100,
+              "frame": 60,
+              "title": "Diskin şəklini göndərin",
+              "body": "Diametri düymlə qeyd edin. Təmir lazımdırsa, qiyməti ayrıca bildirək."
+            }
+          ],
+          "cta": "Qiyməti dəqiqləşdir",
+          "packages": [
+            {
+              "id": "r16",
+              "name": "16 düym",
+              "description": "4 disk, bir rəng",
+              "price_azn": 180,
+              "price_label": "180 AZN / 4 disk",
+              "whatsapp_message": "Salam! Disklərin rənglənməsi ilə maraqlanıram (16 düym, 180 AZN / 4 disk). Qiymətə şinlərin sökülüb taxılması daxildir?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Diskl%C9%99rin%20r%C9%99ngl%C9%99nm%C9%99si%20il%C9%99%20maraqlan%C4%B1ram%20(16%20d%C3%BCym%2C%20180%20AZN%20%2F%204%20disk).%20Qiym%C9%99t%C9%99%20%C5%9Finl%C9%99rin%20s%C3%B6k%C3%BCl%C3%BCb%20tax%C4%B1lmas%C4%B1%20daxildir%3F"
+            },
+            {
+              "id": "r18",
+              "name": "17 və ya 18 düym",
+              "description": "4 disk, bir rəng",
+              "price_azn": 240,
+              "price_label": "240 AZN / 4 disk",
+              "whatsapp_message": "Salam! Disklərin rənglənməsi ilə maraqlanıram (17 və ya 18 düym, 240 AZN / 4 disk). Qiymətə şinlərin sökülüb taxılması daxildir?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Diskl%C9%99rin%20r%C9%99ngl%C9%99nm%C9%99si%20il%C9%99%20maraqlan%C4%B1ram%20(17%20v%C9%99%20ya%2018%20d%C3%BCym%2C%20240%20AZN%20%2F%204%20disk).%20Qiym%C9%99t%C9%99%20%C5%9Finl%C9%99rin%20s%C3%B6k%C3%BCl%C3%BCb%20tax%C4%B1lmas%C4%B1%20daxildir%3F"
+            },
+            {
+              "id": "r20",
+              "name": "19 və ya 20 düym",
+              "description": "4 disk, bir rəng",
+              "price_azn": 320,
+              "price_label": "320 AZN / 4 disk",
+              "whatsapp_message": "Salam! Disklərin rənglənməsi ilə maraqlanıram (19 və ya 20 düym, 320 AZN / 4 disk). Qiymətə şinlərin sökülüb taxılması daxildir?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Diskl%C9%99rin%20r%C9%99ngl%C9%99nm%C9%99si%20il%C9%99%20maraqlan%C4%B1ram%20(19%20v%C9%99%20ya%2020%20d%C3%BCym%2C%20320%20AZN%20%2F%204%20disk).%20Qiym%C9%99t%C9%99%20%C5%9Finl%C9%99rin%20s%C3%B6k%C3%BCl%C3%BCb%20tax%C4%B1lmas%C4%B1%20daxildir%3F"
+            }
+          ]
+        },
+        "ru": {
+          "phases": [
+            {
+              "percent": 0,
+              "frame": 1,
+              "title": "Покраска дисков в Баку",
+              "body": "Все цены указаны за комплект из 4 дисков."
+            },
+            {
+              "percent": 35,
+              "frame": 22,
+              "title": "Подготовка поверхности",
+              "body": "Перед покраской снимаем старое покрытие."
+            },
+            {
+              "percent": 70,
+              "frame": 42,
+              "title": "Графит или серебро?",
+              "body": "Сравните оттенки на фото при дневном свете."
+            },
+            {
+              "percent": 100,
+              "frame": 60,
+              "title": "Пришлите фото диска",
+              "body": "Укажите диаметр в дюймах. Если нужен ремонт, оценим его отдельно."
+            }
+          ],
+          "cta": "Уточнить стоимость",
+          "packages": [
+            {
+              "id": "r16",
+              "name": "16 дюймов",
+              "description": "4 диска в один цвет",
+              "price_azn": 180,
+              "price_label": "180 AZN за 4 диска",
+              "whatsapp_message": "Здравствуйте! Интересует покраска дисков (16 дюймов, 180 AZN за 4 диска). Шиномонтаж входит в цену?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D0%BE%D0%BA%D1%80%D0%B0%D1%81%D0%BA%D0%B0%20%D0%B4%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%20(16%20%D0%B4%D1%8E%D0%B9%D0%BC%D0%BE%D0%B2%2C%20180%20AZN%20%D0%B7%D0%B0%204%20%D0%B4%D0%B8%D1%81%D0%BA%D0%B0).%20%D0%A8%D0%B8%D0%BD%D0%BE%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%20%D0%B2%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%B2%20%D1%86%D0%B5%D0%BD%D1%83%3F"
+            },
+            {
+              "id": "r18",
+              "name": "17 или 18 дюймов",
+              "description": "4 диска в один цвет",
+              "price_azn": 240,
+              "price_label": "240 AZN за 4 диска",
+              "whatsapp_message": "Здравствуйте! Интересует покраска дисков (17 или 18 дюймов, 240 AZN за 4 диска). Шиномонтаж входит в цену?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D0%BE%D0%BA%D1%80%D0%B0%D1%81%D0%BA%D0%B0%20%D0%B4%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%20(17%20%D0%B8%D0%BB%D0%B8%2018%20%D0%B4%D1%8E%D0%B9%D0%BC%D0%BE%D0%B2%2C%20240%20AZN%20%D0%B7%D0%B0%204%20%D0%B4%D0%B8%D1%81%D0%BA%D0%B0).%20%D0%A8%D0%B8%D0%BD%D0%BE%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%20%D0%B2%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%B2%20%D1%86%D0%B5%D0%BD%D1%83%3F"
+            },
+            {
+              "id": "r20",
+              "name": "19 или 20 дюймов",
+              "description": "4 диска в один цвет",
+              "price_azn": 320,
+              "price_label": "320 AZN за 4 диска",
+              "whatsapp_message": "Здравствуйте! Интересует покраска дисков (19 или 20 дюймов, 320 AZN за 4 диска). Шиномонтаж входит в цену?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D0%BE%D0%BA%D1%80%D0%B0%D1%81%D0%BA%D0%B0%20%D0%B4%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%20(19%20%D0%B8%D0%BB%D0%B8%2020%20%D0%B4%D1%8E%D0%B9%D0%BC%D0%BE%D0%B2%2C%20320%20AZN%20%D0%B7%D0%B0%204%20%D0%B4%D0%B8%D1%81%D0%BA%D0%B0).%20%D0%A8%D0%B8%D0%BD%D0%BE%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%20%D0%B2%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%B2%20%D1%86%D0%B5%D0%BD%D1%83%3F"
+            }
+          ]
+        },
+        "en": {
+          "phases": [
+            {
+              "percent": 0,
+              "frame": 1,
+              "title": "Wheel refinishing in Baku",
+              "body": "Each price covers a set of four wheels."
+            },
+            {
+              "percent": 35,
+              "frame": 22,
+              "title": "Surface preparation",
+              "body": "We strip the old finish before applying paint."
+            },
+            {
+              "percent": 70,
+              "frame": 42,
+              "title": "Graphite or silver?",
+              "body": "Compare finish samples photographed in daylight."
+            },
+            {
+              "percent": 100,
+              "frame": 60,
+              "title": "Send a wheel photo",
+              "body": "Include the diameter in inches. We’ll quote any repairs separately."
+            }
+          ],
+          "cta": "Confirm the price",
+          "packages": [
+            {
+              "id": "r16",
+              "name": "16 inches",
+              "description": "Four wheels in one colour",
+              "price_azn": 180,
+              "price_label": "180 AZN for four wheels",
+              "whatsapp_message": "Hi! I’d like my wheels refinished (16 inches, 180 AZN for four wheels). Does that include removing and refitting the tyres?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hi!%20I%E2%80%99d%20like%20my%20wheels%20refinished%20(16%20inches%2C%20180%20AZN%20for%20four%20wheels).%20Does%20that%20include%20removing%20and%20refitting%20the%20tyres%3F"
+            },
+            {
+              "id": "r18",
+              "name": "17 or 18 inches",
+              "description": "Four wheels in one colour",
+              "price_azn": 240,
+              "price_label": "240 AZN for four wheels",
+              "whatsapp_message": "Hi! I’d like my wheels refinished (17 or 18 inches, 240 AZN for four wheels). Does that include removing and refitting the tyres?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hi!%20I%E2%80%99d%20like%20my%20wheels%20refinished%20(17%20or%2018%20inches%2C%20240%20AZN%20for%20four%20wheels).%20Does%20that%20include%20removing%20and%20refitting%20the%20tyres%3F"
+            },
+            {
+              "id": "r20",
+              "name": "19 or 20 inches",
+              "description": "Four wheels in one colour",
+              "price_azn": 320,
+              "price_label": "320 AZN for four wheels",
+              "whatsapp_message": "Hi! I’d like my wheels refinished (19 or 20 inches, 320 AZN for four wheels). Does that include removing and refitting the tyres?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hi!%20I%E2%80%99d%20like%20my%20wheels%20refinished%20(19%20or%2020%20inches%2C%20320%20AZN%20for%20four%20wheels).%20Does%20that%20include%20removing%20and%20refitting%20the%20tyres%3F"
+            }
+          ]
+        }
+      }
+    },
+    "agency-baku": {
+      "demo_prices": false,
+      "price_unit": "site",
+      "locales": {
+        "az": {
+          "phases": [
+            {
+              "percent": 0,
+              "frame": 1,
+              "title": "Bakıda biznesiniz üçün sayt",
+              "body": "RENANDO ilk prototipi 24 saata hazırlayır. Ödənişi baxdıqdan sonra edirsiniz."
+            },
+            {
+              "percent": 35,
+              "frame": 22,
+              "title": "Qiymətlər bir ekranda",
+              "body": "Müştəri telefonda xidmətləri və qiymətləri müqayisə edir."
+            },
+            {
+              "percent": 70,
+              "frame": 42,
+              "title": "Seçim WhatsApp mesajında",
+              "body": "Müştəri paketi seçir. Adı və qiyməti mesaja avtomatik əlavə olunur."
+            },
+            {
+              "percent": 100,
+              "frame": 60,
+              "title": "Prototip üçün nə lazımdır?",
+              "body": "Instagram səhifənizin linkini və qiymət siyahısını göndərin."
+            }
+          ],
+          "cta": "Prototip sifariş et",
+          "packages": [
+            {
+              "id": "card",
+              "name": "Vizit kartı",
+              "description": "Instagram üçün səhifə və WhatsApp düyməsi",
+              "price_azn": 30,
+              "price_label": "30 AZN",
+              "whatsapp_message": "Salam, RENANDO! «Vizit kartı» tarifini seçmişəm (30 AZN). Prototip üçün sizə Instagram səhifəmi və qiymət siyahısını göndərə bilərəm?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam%2C%20RENANDO!%20%C2%ABVizit%20kart%C4%B1%C2%BB%20tarifini%20se%C3%A7mi%C5%9F%C9%99m%20(30%20AZN).%20Prototip%20%C3%BC%C3%A7%C3%BCn%20siz%C9%99%20Instagram%20s%C9%99hif%C9%99mi%20v%C9%99%20qiym%C9%99t%20siyah%C4%B1s%C4%B1n%C4%B1%20g%C3%B6nd%C9%99r%C9%99%20bil%C9%99r%C9%99m%3F"
+            },
+            {
+              "id": "landing",
+              "name": "Lendinq",
+              "description": "Xidmətlər bölməsi və fotoşəkilli qiymət siyahısı",
+              "price_azn": 60,
+              "price_label": "60 AZN",
+              "whatsapp_message": "Salam, RENANDO! «Lendinq» tarifini seçmişəm (60 AZN). Prototip üçün sizə Instagram səhifəmi və qiymət siyahısını göndərə bilərəm?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam%2C%20RENANDO!%20%C2%ABLendinq%C2%BB%20tarifini%20se%C3%A7mi%C5%9F%C9%99m%20(60%20AZN).%20Prototip%20%C3%BC%C3%A7%C3%BCn%20siz%C9%99%20Instagram%20s%C9%99hif%C9%99mi%20v%C9%99%20qiym%C9%99t%20siyah%C4%B1s%C4%B1n%C4%B1%20g%C3%B6nd%C9%99r%C9%99%20bil%C9%99r%C9%99m%3F"
+            },
+            {
+              "id": "business",
+              "name": "Biznes",
+              "description": "AZ və RU dillərində sayt, qiymət kalkulyatoru",
+              "price_azn": 90,
+              "price_label": "90 AZN",
+              "whatsapp_message": "Salam, RENANDO! «Biznes» tarifini seçmişəm (90 AZN). Prototip üçün sizə Instagram səhifəmi və qiymət siyahısını göndərə bilərəm?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam%2C%20RENANDO!%20%C2%ABBiznes%C2%BB%20tarifini%20se%C3%A7mi%C5%9F%C9%99m%20(90%20AZN).%20Prototip%20%C3%BC%C3%A7%C3%BCn%20siz%C9%99%20Instagram%20s%C9%99hif%C9%99mi%20v%C9%99%20qiym%C9%99t%20siyah%C4%B1s%C4%B1n%C4%B1%20g%C3%B6nd%C9%99r%C9%99%20bil%C9%99r%C9%99m%3F"
+            },
+            {
+              "id": "ultra",
+              "name": "Ultra",
+              "description": "AZ/RU/EN, sürüşdürmə animasiyası, kalkulyator və əsas SEO ayarları",
+              "price_azn": 150,
+              "price_label": "150 AZN",
+              "whatsapp_message": "Salam, RENANDO! «Ultra» tarifini seçmişəm (150 AZN). Prototip üçün sizə Instagram səhifəmi və qiymət siyahısını göndərə bilərəm?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam%2C%20RENANDO!%20%C2%ABUltra%C2%BB%20tarifini%20se%C3%A7mi%C5%9F%C9%99m%20(150%20AZN).%20Prototip%20%C3%BC%C3%A7%C3%BCn%20siz%C9%99%20Instagram%20s%C9%99hif%C9%99mi%20v%C9%99%20qiym%C9%99t%20siyah%C4%B1s%C4%B1n%C4%B1%20g%C3%B6nd%C9%99r%C9%99%20bil%C9%99r%C9%99m%3F"
+            }
+          ]
+        },
+        "ru": {
+          "phases": [
+            {
+              "percent": 0,
+              "frame": 1,
+              "title": "Сайт для бизнеса в Баку",
+              "body": "RENANDO покажет рабочий прототип за 24 часа. Оплата после просмотра."
+            },
+            {
+              "percent": 35,
+              "frame": 22,
+              "title": "Прайс на одном экране",
+              "body": "Клиент сравнивает услуги и цены с телефона."
+            },
+            {
+              "percent": 70,
+              "frame": 42,
+              "title": "Заявка в WhatsApp",
+              "body": "Клиент выбирает пакет. Название и цена уже в сообщении."
+            },
+            {
+              "percent": 100,
+              "frame": 60,
+              "title": "С чего начать?",
+              "body": "Пришлите ссылку на ваш Instagram и прайс."
+            }
+          ],
+          "cta": "Запросить прототип",
+          "packages": [
+            {
+              "id": "card",
+              "name": "Визитка",
+              "description": "Страница для Instagram с кнопкой WhatsApp",
+              "price_azn": 30,
+              "price_label": "30 AZN",
+              "whatsapp_message": "Здравствуйте, RENANDO! Выбираю тариф «Визитка» за 30 AZN. Могу прислать ссылку на Instagram и прайс для прототипа?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20RENANDO!%20%D0%92%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D1%8E%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%92%D0%B8%D0%B7%D0%B8%D1%82%D0%BA%D0%B0%C2%BB%20%D0%B7%D0%B0%2030%20AZN.%20%D0%9C%D0%BE%D0%B3%D1%83%20%D0%BF%D1%80%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D1%8C%20%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D1%83%20%D0%BD%D0%B0%20Instagram%20%D0%B8%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF%D0%B0%3F"
+            },
+            {
+              "id": "landing",
+              "name": "Лендинг",
+              "description": "Услуги и прайс с фотографиями",
+              "price_azn": 60,
+              "price_label": "60 AZN",
+              "whatsapp_message": "Здравствуйте, RENANDO! Выбираю тариф «Лендинг» за 60 AZN. Могу прислать ссылку на Instagram и прайс для прототипа?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20RENANDO!%20%D0%92%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D1%8E%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%9B%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3%C2%BB%20%D0%B7%D0%B0%2060%20AZN.%20%D0%9C%D0%BE%D0%B3%D1%83%20%D0%BF%D1%80%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D1%8C%20%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D1%83%20%D0%BD%D0%B0%20Instagram%20%D0%B8%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF%D0%B0%3F"
+            },
+            {
+              "id": "business",
+              "name": "Бизнес",
+              "description": "Сайт на AZ и RU с калькулятором стоимости",
+              "price_azn": 90,
+              "price_label": "90 AZN",
+              "whatsapp_message": "Здравствуйте, RENANDO! Выбираю тариф «Бизнес» за 90 AZN. Могу прислать ссылку на Instagram и прайс для прототипа?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20RENANDO!%20%D0%92%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D1%8E%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%91%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%C2%BB%20%D0%B7%D0%B0%2090%20AZN.%20%D0%9C%D0%BE%D0%B3%D1%83%20%D0%BF%D1%80%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D1%8C%20%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D1%83%20%D0%BD%D0%B0%20Instagram%20%D0%B8%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF%D0%B0%3F"
+            },
+            {
+              "id": "ultra",
+              "name": "Ультра",
+              "description": "AZ/RU/EN, покадровая анимация при прокрутке, калькулятор и базовое SEO",
+              "price_azn": 150,
+              "price_label": "150 AZN",
+              "whatsapp_message": "Здравствуйте, RENANDO! Выбираю тариф «Ультра» за 150 AZN. Могу прислать ссылку на Instagram и прайс для прототипа?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20RENANDO!%20%D0%92%D1%8B%D0%B1%D0%B8%D1%80%D0%B0%D1%8E%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%A3%D0%BB%D1%8C%D1%82%D1%80%D0%B0%C2%BB%20%D0%B7%D0%B0%20150%20AZN.%20%D0%9C%D0%BE%D0%B3%D1%83%20%D0%BF%D1%80%D0%B8%D1%81%D0%BB%D0%B0%D1%82%D1%8C%20%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D1%83%20%D0%BD%D0%B0%20Instagram%20%D0%B8%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF%D0%B0%3F"
+            }
+          ]
+        },
+        "en": {
+          "phases": [
+            {
+              "percent": 0,
+              "frame": 1,
+              "title": "A website for your Baku business",
+              "body": "RENANDO will show you a working prototype within 24 hours. You pay after reviewing it."
+            },
+            {
+              "percent": 35,
+              "frame": 22,
+              "title": "Prices on one screen",
+              "body": "Customers compare services and prices on their phones."
+            },
+            {
+              "percent": 70,
+              "frame": 42,
+              "title": "From selection to WhatsApp",
+              "body": "The selected package and price appear in the message, ready to send."
+            },
+            {
+              "percent": 100,
+              "frame": 60,
+              "title": "What do we need to start?",
+              "body": "Send your Instagram link and price list."
+            }
+          ],
+          "cta": "Request a prototype",
+          "packages": [
+            {
+              "id": "card",
+              "name": "Business card",
+              "description": "A page for your Instagram bio with a WhatsApp button",
+              "price_azn": 30,
+              "price_label": "30 AZN",
+              "whatsapp_message": "Hi RENANDO! I’m interested in the Business card plan at 30 AZN. Can I send my Instagram link and price list for the prototype?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hi%20RENANDO!%20I%E2%80%99m%20interested%20in%20the%20Business%20card%20plan%20at%2030%20AZN.%20Can%20I%20send%20my%20Instagram%20link%20and%20price%20list%20for%20the%20prototype%3F"
+            },
+            {
+              "id": "landing",
+              "name": "Landing page",
+              "description": "Service descriptions and a price list with photos",
+              "price_azn": 60,
+              "price_label": "60 AZN",
+              "whatsapp_message": "Hi RENANDO! I’m interested in the Landing page plan at 60 AZN. Can I send my Instagram link and price list for the prototype?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hi%20RENANDO!%20I%E2%80%99m%20interested%20in%20the%20Landing%20page%20plan%20at%2060%20AZN.%20Can%20I%20send%20my%20Instagram%20link%20and%20price%20list%20for%20the%20prototype%3F"
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "description": "Azerbaijani and Russian site with a cost calculator",
+              "price_azn": 90,
+              "price_label": "90 AZN",
+              "whatsapp_message": "Hi RENANDO! I’m interested in the Business plan at 90 AZN. Can I send my Instagram link and price list for the prototype?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hi%20RENANDO!%20I%E2%80%99m%20interested%20in%20the%20Business%20plan%20at%2090%20AZN.%20Can%20I%20send%20my%20Instagram%20link%20and%20price%20list%20for%20the%20prototype%3F"
+            },
+            {
+              "id": "ultra",
+              "name": "Ultra",
+              "description": "AZ/RU/EN, scroll animation, a calculator and basic SEO",
+              "price_azn": 150,
+              "price_label": "150 AZN",
+              "whatsapp_message": "Hi RENANDO! I’m interested in the Ultra plan at 150 AZN. Can I send my Instagram link and price list for the prototype?",
+              "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hi%20RENANDO!%20I%E2%80%99m%20interested%20in%20the%20Ultra%20plan%20at%20150%20AZN.%20Can%20I%20send%20my%20Instagram%20link%20and%20price%20list%20for%20the%20prototype%3F"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,907 @@
+{
+  "studio": "RENANDO",
+  "city": "Bakı",
+  "timezone": "Asia/Baku",
+  "platforms": [
+    "Instagram Reels",
+    "TikTok",
+    "YouTube Shorts"
+  ],
+  "format": "9:16 • 1080×1920",
+  "prices_azn": {
+    "business_card": 30,
+    "landing": 60,
+    "calculator": 90,
+    "ultra_3d": 150,
+    "optional_support_monthly": 30
+  },
+  "production_notes": [
+    "Начать движение в первом кадре. Произнести хук до второй секунды. Текст обложки использовать как первый титр.",
+    "Снять жесты второй камерой. Для крупных планов вставлять запись экрана. Подставить доступные детали конкретной 3D-модели. Если функции нет в демо, снять подготовленный макет с пометкой «Макет» или «Maket».",
+    "Заменить WHATSAPP_NUMBER на номер студии и проверить ссылку в профиле. Сообщения в демо оставить черновиками."
+  ],
+  "reels": [
+    {
+      "day": 1,
+      "date": "2026-12-24",
+      "language": "az",
+      "niche": "perfume",
+      "cover": "Qapağı kim açdı?",
+      "hook_0_2s": "Qapağı kim açdı?",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "Крупно флакон, с первого движения пальца поднимается крышка.",
+          "voice": "Qapağı kim açdı? Flakona baxın."
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Остановить палец, оставить зазор над горлышком.",
+          "voice": "Barmağımı saxlayıram, qapaq da dayanır."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Снять сбоку, довести распылитель до центра экрана.",
+          "voice": "Aşağı sürüşdürürəm, püskürdücü də görünür."
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "Склейка на карточку аромата, нажать 5 ml.",
+          "voice": "İndi beş millilitr seçirəm."
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Убрать руку, приблизить цену рядом с объёмом.",
+          "voice": "Qiymət elə buradaca görünür."
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "Вернуть флакон обратной прокруткой, титр «Sayt • 150 AZN».",
+          "voice": "Belə sayt yüz əlli manatdır."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 saat», ниже «Profilin yuxarısındakı keçid • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "Profilin yuxarısındakı keçiddən WhatsApp-a yazın."
+        }
+      ],
+      "voiceover": "Qapağı kim açdı? Flakona baxın. Barmağımı saxlayıram, qapaq da dayanır. Aşağı sürüşdürürəm, püskürdücü də görünür. İndi beş millilitr seçirəm. Qiymət elə buradaca görünür. Belə sayt yüz əlli manatdır. Profilin yuxarısındakı keçiddən WhatsApp-a yazın.",
+      "caption": "Ətir mağazanızda 5 ml-lik seçim var? Saytda flakondan birbaşa həcm seçiminə keçidi göstərin. Saytı 24 saata hazırlayırıq. 3D animasiyalı sayt 150 AZN-dir.\nProfilin yuxarısındakı keçiddən WhatsApp-a yazın.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#BakıƏtir",
+        "#ƏtirMağazası",
+        "#BakıButik",
+        "#BakıBiznes",
+        "#SaytHazırlanması",
+        "#RENANDO"
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-12-25",
+      "language": "ru",
+      "niche": "detailing",
+      "cover": "Сколько за весь кузов?",
+      "hook_0_2s": "«А весь кузов сколько?»",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "Сверху снять телефон рядом с образцом плёнки, капот уже отделяется.",
+          "voice": "«А весь кузов сколько?»"
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Свайп, задержать капот над кузовом.",
+          "voice": "Смотрите, капот уходит вверх."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Склейка на выбор зоны, обе строки в кадре.",
+          "voice": "А вот два варианта оклейки."
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "Два касания с паузой, палец сбоку.",
+          "voice": "Нажимаю «Капот». Теперь «Весь кузов»."
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Приблизить итог, повторить смену зоны.",
+          "voice": "Видите, как поменялась сумма?"
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "Свести детали кузова, подписать «Сайт • 150 AZN».",
+          "voice": "Такой сайт стоит сто пятьдесят манатов."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 часа», ниже «Ссылка в шапке профиля • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "WhatsApp по ссылке в шапке профиля."
+        }
+      ],
+      "voiceover": "«А весь кузов сколько?» Смотрите, капот уходит вверх. А вот два варианта оклейки. Нажимаю «Капот». Теперь «Весь кузов». Видите, как поменялась сумма? Такой сайт стоит сто пятьдесят манатов. WhatsApp по ссылке в шапке профиля.",
+      "caption": "Владельцам детейлинг-студий Баку. Покажите, чем отличается оклейка капота от защиты всей машины. В заявку попадёт выбранный вариант. Соберём сайт за 24 часа. Сайт с 3D стоит 150 AZN.\nПишите в WhatsApp по ссылке в шапке профиля.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#ДетейлингБаку",
+        "#ОклейкаБаку",
+        "#АвтоБаку",
+        "#БизнесВБаку",
+        "#СайтыБаку",
+        "#RENANDO"
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-12-26",
+      "language": "az",
+      "niche": "dental",
+      "cover": "Ünvanı yenə soruşdular?",
+      "hook_0_2s": "«Klinika hardadır?»",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "На фоне стойки ресепшена прокрутить модель зуба до разделения слоёв.",
+          "voice": "«Klinika hardadır?» Yenə eyni sual."
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Подержать модель в разобранном виде, титр «3D • 150 AZN».",
+          "voice": "Bu, yüz əlli manatlıq animasiyalı versiyadır."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Перекрыть камеру ладонью, открыть статичную страницу контактов.",
+          "voice": "Sizə ünvanı göstərmək lazımdırsa, baxın."
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "Провести пальцем от фото двери к карте.",
+          "voice": "Girişin şəkli, altında da xəritə."
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Нажать на маршрут, обрезать кадр до появления геопозиции.",
+          "voice": "Bir toxunuşla marşrut açılır."
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "Вернуться к фото входа, титр «Animasiya olmadan • 60 AZN».",
+          "voice": "Bu sadə səhifə altmış manatdır."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 saat», ниже «Profilin yuxarısındakı keçid • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "Profilin yuxarısındakı keçiddən WhatsApp-a yazın."
+        }
+      ],
+      "voiceover": "«Klinika hardadır?» Yenə eyni sual. Bu, yüz əlli manatlıq animasiyalı versiyadır. Sizə ünvanı göstərmək lazımdırsa, baxın. Girişin şəkli, altında da xəritə. Bir toxunuşla marşrut açılır. Bu sadə səhifə altmış manatdır. Profilin yuxarısındakı keçiddən WhatsApp-a yazın.",
+      "caption": "Klinikanızın girişini tapmaq çətindir? Xəritənin yanına girişin şəklini də qoyaq. Bir səhifəlik sayt 60 AZN-dir. Saytı 24 saata hazırlayırıq.\nProfilin yuxarısındakı keçiddən WhatsApp-a yazın.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#BakıStomatologiya",
+        "#DişKlinikası",
+        "#BakıKlinikaları",
+        "#BakıBiznes",
+        "#SaytHazırlanması",
+        "#RENANDO"
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-12-27",
+      "language": "ru",
+      "niche": "coffee",
+      "cover": "Меню за 30 манатов?",
+      "hook_0_2s": "Меню за тридцать манатов?",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "Рядом с чашкой снять статичную визитку с кнопкой меню.",
+          "voice": "Меню за тридцать манатов? Уточню."
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Показать страницу целиком, титр «Визитка • 30 AZN».",
+          "voice": "За тридцать делаем сайт-визитку."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Коснуться кнопки и показать открывшийся прайс.",
+          "voice": "Сюда ставим ссылку на ваше меню."
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "На движении чашки перейти к 3D-демо, сразу вывести «150 AZN».",
+          "voice": "А если хотите вот так…"
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Снимать вплотную, палец тянет вверх, лёд расходится.",
+          "voice": "Прокручиваю, и лёд поднимается над стаканом."
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "Прокрутить обратно, совместить стакан на экране с настоящим.",
+          "voice": "Эта версия стоит сто пятьдесят манатов."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 часа», ниже «Ссылка в шапке профиля • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "WhatsApp по ссылке в шапке профиля."
+        }
+      ],
+      "voiceover": "Меню за тридцать манатов? Уточню. За тридцать делаем сайт-визитку. Сюда ставим ссылку на ваше меню. А если хотите вот так… Прокручиваю, и лёд поднимается над стаканом. Эта версия стоит сто пятьдесят манатов. WhatsApp по ссылке в шапке профиля.",
+      "caption": "Для кофеен Баку. Если меню уже готово, добавим ссылку на него в визитку за 30 AZN. Версия с анимацией стоит 150 AZN. Соберём сайт за 24 часа.\nПишите в WhatsApp по ссылке в шапке профиля.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#КофейниБаку",
+        "#КофеБаку",
+        "#РестораныБаку",
+        "#БизнесВБаку",
+        "#СайтыБаку",
+        "#RENANDO"
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-12-28",
+      "language": "az",
+      "niche": "barber",
+      "cover": "Saç, yoxsa saç və saqqal?",
+      "hook_0_2s": "Saqqal da qiymətə daxildir?",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "Снять телефон у зеркала, насадка машинки отделяется при свайпе.",
+          "voice": "Saqqal da qiymətə daxildir?"
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Короткая пауза на деталях, титр «3D • 150 AZN».",
+          "voice": "Gəlin, ekranda ayrı göstərək."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Склейка на калькулятор без анимации, отметить стрижку.",
+          "voice": "Əvvəl təkcə saç kəsimini seçirəm."
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "Добавить бороду, удержать обе галочки в кадре.",
+          "voice": "İndi saqqalı da əlavə edirəm."
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Приблизить сумму, снять и вернуть галочку.",
+          "voice": "Yekun məbləğ aşağıda dəyişir."
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "Отвести камеру, титр «Kalkulyator • 90 AZN».",
+          "voice": "Animasiyasız, kalkulyatorlu sayt doxsan manatdır."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 saat», ниже «Profilin yuxarısındakı keçid • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "Profilin yuxarısındakı keçiddən WhatsApp-a yazın."
+        }
+      ],
+      "voiceover": "Saqqal da qiymətə daxildir? Gəlin, ekranda ayrı göstərək. Əvvəl təkcə saç kəsimini seçirəm. İndi saqqalı da əlavə edirəm. Yekun məbləğ aşağıda dəyişir. Animasiyasız, kalkulyatorlu sayt doxsan manatdır. Profilin yuxarısındakı keçiddən WhatsApp-a yazın.",
+      "caption": "Bakıda bərbərxana işlədirsiniz? Müştəri xidmətləri özü seçsin, sizə WhatsApp-da seçdiyi xidmətlərin adı gəlsin. Saytı 24 saata hazırlayırıq. Kalkulyatorlu sayt 90 AZN, 3D versiya 150 AZN.\nProfilin yuxarısındakı keçiddən WhatsApp-a yazın.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#BakıBərbər",
+        "#Bərbərxana",
+        "#BakıBarber",
+        "#BakıBiznes",
+        "#SaytHazırlanması",
+        "#RENANDO"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-12-29",
+      "language": "ru",
+      "niche": "cosmetology",
+      "cover": "Прайс опять в сторис?",
+      "hook_0_2s": "Где вчерашний прайс?",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "Показать часы на экране, резкой склейкой перейти к флакону.",
+          "voice": "Где вчерашний прайс? Сторис исчезла."
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Прокрутить флакон до отделения дозатора, титр «3D • 150 AZN».",
+          "voice": "А ссылка в профиле осталась."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Сменить ракурс на вид сверху, открыть статичный прайс.",
+          "voice": "Вот вариант попроще, без анимации."
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "Медленно прокрутить две строки, цены справа.",
+          "voice": "У каждой процедуры своя цена."
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Коснуться WhatsApp под услугой, показать черновик без отправки.",
+          "voice": "Нажимаю, и можно уточнить время."
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "Вернуться к списку, титр «Страница с прайсом • 60 AZN».",
+          "voice": "Такая страница стоит шестьдесят манатов."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 часа», ниже «Ссылка в шапке профиля • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "WhatsApp по ссылке в шапке профиля."
+        }
+      ],
+      "voiceover": "Где вчерашний прайс? Сторис исчезла. А ссылка в профиле осталась. Вот вариант попроще, без анимации. У каждой процедуры своя цена. Нажимаю, и можно уточнить время. Такая страница стоит шестьдесят манатов. WhatsApp по ссылке в шапке профиля.",
+      "caption": "Для студий косметологии в Баку. Оставьте в профиле одну ссылку на актуальный прайс. Страница с ценами и фото стоит 60 AZN. Соберём сайт за 24 часа.\nПишите в WhatsApp по ссылке в шапке профиля.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#КосметологияБаку",
+        "#СалоныБаку",
+        "#БьютиБаку",
+        "#БизнесВБаку",
+        "#СайтыБаку",
+        "#RENANDO"
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-12-30",
+      "language": "az",
+      "niche": "coffee",
+      "cover": "Buzu geri qaytaraq?",
+      "hook_0_2s": "Buzu geri qaytaraq?",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "Начать с кубиков над стаканом, сразу прокрутить назад.",
+          "voice": "Buzu geri qaytaraq? Baxın."
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Снять через плечо, закончить сборку напитка.",
+          "voice": "Barmağımı çəkirəm, buz stəkana düşür."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Обратный жест, стоп на середине движения.",
+          "voice": "Bu dəfə ortada saxlayıram."
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "Склейка на фото того же латте в меню.",
+          "voice": "İndi menyudan həmin latteni açıram."
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Сдвинуть экран до цены, рядом поставить настоящий стакан.",
+          "voice": "Müştəri qiyməti şəklin altında görür."
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "Плавно совместить два стакана в кадре, титр «Sayt • 150 AZN».",
+          "voice": "Bu sayt yüz əlli manatdır."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 saat», ниже «Profilin yuxarısındakı keçid • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "Profilin yuxarısındakı keçiddən WhatsApp-a yazın."
+        }
+      ],
+      "voiceover": "Buzu geri qaytaraq? Baxın. Barmağımı çəkirəm, buz stəkana düşür. Bu dəfə ortada saxlayıram. İndi menyudan həmin latteni açıram. Müştəri qiyməti şəklin altında görür. Bu sayt yüz əlli manatdır. Profilin yuxarısındakı keçiddən WhatsApp-a yazın.",
+      "caption": "Bakıda kafeniz var? Menyudan bir içki seçin. Onun saytda necə görünəcəyini WhatsApp-da müzakirə edək. Saytı 24 saata hazırlayırıq. 3D animasiyalı sayt 150 AZN-dir.\nProfilin yuxarısındakı keçiddən WhatsApp-a yazın.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#BakıKafeləri",
+        "#BakıQəhvə",
+        "#CoffeeBaku",
+        "#BakıBiznes",
+        "#SaytHazırlanması",
+        "#RENANDO"
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2026-12-31",
+      "language": "ru",
+      "niche": "perfume",
+      "cover": "Это видео? Проверьте пальцем",
+      "hook_0_2s": "Это видео?",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "Макро, палец делает короткий рывок, крышка отходит.",
+          "voice": "Это видео? Смотрите на палец."
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Снять весь телефон, раздвинуть детали до края экрана.",
+          "voice": "Веду вверх, флакон разбирается."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Поменять направление без склейки.",
+          "voice": "Чуть назад, и крышка возвращается."
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "Замереть на зазоре, сохранить палец в кадре.",
+          "voice": "Остановлю ровно над распылителем."
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Передать телефон второй руке, повторить короткий жест.",
+          "voice": "Так покупатель сам крутит анимацию."
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "Собрать флакон у настоящей коробки, титр «Сайт с 3D • 150 AZN».",
+          "voice": "Сайт для бутика стоит сто пятьдесят манатов."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 часа», ниже «Ссылка в шапке профиля • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "WhatsApp по ссылке в шапке профиля."
+        }
+      ],
+      "voiceover": "Это видео? Смотрите на палец. Веду вверх, флакон разбирается. Чуть назад, и крышка возвращается. Остановлю ровно над распылителем. Так покупатель сам крутит анимацию. Сайт для бутика стоит сто пятьдесят манатов. WhatsApp по ссылке в шапке профиля.",
+      "caption": "Для парфюмерных бутиков Баку. Пришлите фото флакона, который хотите показать на первом экране. Обсудим, какие детали будут двигаться. Соберём сайт за 24 часа. Сайт с 3D стоит 150 AZN.\nПишите в WhatsApp по ссылке в шапке профиля.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#ПарфюмерияБаку",
+        "#ДухиБаку",
+        "#БутикиБаку",
+        "#БизнесВБаку",
+        "#СайтыБаку",
+        "#RENANDO"
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2027-01-01",
+      "language": "az",
+      "niche": "detailing",
+      "cover": "Diski bir də yığaq?",
+      "hook_0_2s": "Diski bir də yığaq?",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "Крупно разобранное колесо, сразу начать обратный свайп.",
+          "voice": "Diski bir də yığaq?"
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Совместить диск со ступицей, снимать строго сверху.",
+          "voice": "Əvvəl diski yerinə qaytarıram."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Довести скролл до сборки, приблизить болты.",
+          "voice": "İndi də boltlar oturur."
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "Перейти к галерее работ, рука за краем экрана.",
+          "voice": "Aşağıda studiyanın işlərini görürsünüz."
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Коснуться фото готового колеса, показать крупный план обода.",
+          "voice": "Şəkli açıb yaxından baxmaq olur."
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "Склейка по круглой форме на 3D-диск, титр «Sayt • 150 AZN».",
+          "voice": "Belə sayt yüz əlli manatdır."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 saat», ниже «Profilin yuxarısındakı keçid • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "Profilin yuxarısındakı keçiddən WhatsApp-a yazın."
+        }
+      ],
+      "voiceover": "Diski bir də yığaq? Əvvəl diski yerinə qaytarıram. İndi də boltlar oturur. Aşağıda studiyanın işlərini görürsünüz. Şəkli açıb yaxından baxmaq olur. Belə sayt yüz əlli manatdır. Profilin yuxarısındakı keçiddən WhatsApp-a yazın.",
+      "caption": "Deteylinq studiyanız üçün ilk ekranda nə göstərək? Diskin şəklini göndərin, hərəkəti birlikdə seçək. Saytı 24 saata hazırlayırıq. 3D animasiyalı sayt 150 AZN-dir.\nProfilin yuxarısındakı keçiddən WhatsApp-a yazın.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#BakıDeteylinq",
+        "#AvtoBakı",
+        "#DetailingBaku",
+        "#BakıBiznes",
+        "#SaytHazırlanması",
+        "#RENANDO"
+      ]
+    },
+    {
+      "day": 10,
+      "date": "2027-01-02",
+      "language": "ru",
+      "niche": "barber",
+      "cover": "К какому мастеру записать?",
+      "hook_0_2s": "«К кому вас записать?»",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "Снять телефон в отражении зеркала без текста, лезвие отходит от машинки.",
+          "voice": "«К кому вас записать?»"
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Перейти на прямой ракурс и открыть раздел мастеров.",
+          "voice": "Я бы сначала посмотрел работы."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Задержать палец под первой карточкой, показать две работы.",
+          "voice": "Вот стрижки первого мастера."
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "Перелистнуть карточку, нажать кнопку под второй.",
+          "voice": "А вот второго. Выбираю его."
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Приблизить черновик WhatsApp, скрыть номер и аватар.",
+          "voice": "В сообщении уже стоит имя."
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "Склейка на сборку машинки, титр «Сайт • 150 AZN».",
+          "voice": "Сайт с анимацией стоит сто пятьдесят манатов."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 часа», ниже «Ссылка в шапке профиля • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "WhatsApp по ссылке в шапке профиля."
+        }
+      ],
+      "voiceover": "«К кому вас записать?» Я бы сначала посмотрел работы. Вот стрижки первого мастера. А вот второго. Выбираю его. В сообщении уже стоит имя. Сайт с анимацией стоит сто пятьдесят манатов. WhatsApp по ссылке в шапке профиля.",
+      "caption": "Барбершопам Баку. Покажите работы каждого мастера рядом с его именем. Клиент сможет указать мастера в сообщении. Соберём сайт за 24 часа. Сайт с 3D стоит 150 AZN.\nПишите в WhatsApp по ссылке в шапке профиля.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#БарбершопБаку",
+        "#БарберыБаку",
+        "#МужскаяСтрижкаБаку",
+        "#БизнесВБаку",
+        "#СайтыБаку",
+        "#RENANDO"
+      ]
+    },
+    {
+      "day": 11,
+      "date": "2027-01-03",
+      "language": "az",
+      "niche": "cosmetology",
+      "cover": "Qiymət dəyişdi. Bəs sayt?",
+      "hook_0_2s": "Qiymət dəyişdi. Bəs sayt?",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "Снять флакон с отделяющейся пипеткой рядом с бумажным прайсом.",
+          "voice": "Qiymət dəyişdi. Bəs sayt?"
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Сдвинуть пипетку обратно, титр «Hazırlanma • 150 AZN».",
+          "voice": "Bu animasiyalı sayt yüz əlli manatdır."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Склейка на строку прайса, титр «Əvvəl».",
+          "voice": "Bəs gələn ay qiymət dəyişsə?"
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "Положить рядом обновлённый лист, указать нужную строку.",
+          "voice": "Yeni siyahını bizə göndərirsiniz."
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Склейка на ту же строку после правки, титр «Sonra».",
+          "voice": "Saytdakı qiyməti biz yeniləyirik."
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "Показать обновлённую страницу целиком, титр «İstəyə görə • 30 AZN/ay».",
+          "voice": "İstəsəniz, aylıq dəstək otuz manatdır."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 saat», ниже «Profilin yuxarısındakı keçid • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "Profilin yuxarısındakı keçiddən WhatsApp-a yazın."
+        }
+      ],
+      "voiceover": "Qiymət dəyişdi. Bəs sayt? Bu animasiyalı sayt yüz əlli manatdır. Bəs gələn ay qiymət dəyişsə? Yeni siyahını bizə göndərirsiniz. Saytdakı qiyməti biz yeniləyirik. İstəsəniz, aylıq dəstək otuz manatdır. Profilin yuxarısındakı keçiddən WhatsApp-a yazın.",
+      "caption": "Studiyanızın qiymətləri tez-tez dəyişir? Saytın hazırlanması 150 AZN-dir. İstəsəniz, ayda 30 AZN-ə qiymətləri biz yeniləyərik. Saytı 24 saata hazırlayırıq.\nProfilin yuxarısındakı keçiddən WhatsApp-a yazın.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#BakıKosmetoloq",
+        "#BakıGözəllikSalonu",
+        "#KosmetologiyaBakı",
+        "#BakıBiznes",
+        "#SaytHazırlanması",
+        "#RENANDO"
+      ]
+    },
+    {
+      "day": 12,
+      "date": "2027-01-04",
+      "language": "ru",
+      "niche": "dental",
+      "cover": "Пациент пишет на азербайджанском?",
+      "hook_0_2s": "Пациент пишет на азербайджанском?",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "Крупно разобранная модель зуба, палец возвращает верхнюю часть.",
+          "voice": "Пациент пишет на азербайджанском?"
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Остановиться на русском заголовке и кнопке RU.",
+          "voice": "Открываю сайт клиники. Сейчас он на русском."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Выбрать AZ, оставить тот же раздел в кадре.",
+          "voice": "Одно касание, и вот азербайджанский."
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "Крупно снять текст кнопки на азербайджанском.",
+          "voice": "Смотрите, кнопка записи тоже изменилась."
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Нажать EN, показать ту же кнопку по-английски.",
+          "voice": "А здесь можно выбрать английский."
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "Вернуться к модели, титр «AZ / RU / EN • Сайт 150 AZN».",
+          "voice": "Все три языка за сто пятьдесят манатов."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 часа», ниже «Ссылка в шапке профиля • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "WhatsApp по ссылке в шапке профиля."
+        }
+      ],
+      "voiceover": "Пациент пишет на азербайджанском? Открываю сайт клиники. Сейчас он на русском. Одно касание, и вот азербайджанский. Смотрите, кнопка записи тоже изменилась. А здесь можно выбрать английский. Все три языка за сто пятьдесят манатов. WhatsApp по ссылке в шапке профиля.",
+      "caption": "Клиникам Баку. Откройте одну и ту же услугу на азербайджанском, русском и английском. Сайт на трёх языках с 3D стоит 150 AZN. Соберём сайт за 24 часа.\nПишите в WhatsApp по ссылке в шапке профиля.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#СтоматологияБаку",
+        "#КлиникиБаку",
+        "#StomatoloqBakı",
+        "#БизнесВБаку",
+        "#СайтыБаку",
+        "#RENANDO"
+      ]
+    },
+    {
+      "day": 13,
+      "date": "2027-01-05",
+      "language": "az",
+      "niche": "perfume",
+      "cover": "Dörd qiymət, fərq nədir?",
+      "hook_0_2s": "Otuz, yoxsa yüz əlli manat?",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "Разделить кадр между статичной визиткой и распадающимся флаконом, цены над половинами.",
+          "voice": "Otuz, yoxsa yüz əlli manat?"
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Оставить визитку на весь экран, титр «30 AZN • Vizitka».",
+          "voice": "Otuz manata vizitka hazırlayırıq."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Свайп по каталогу, титр «60 AZN • Qiymət siyahısı».",
+          "voice": "Altmışa şəkillərlə qiymət siyahısı əlavə edirik."
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "Сменить 5 ml на 10 ml, титр «90 AZN • Kalkulyator».",
+          "voice": "Doxsana həcmi seçirsiniz, qiymət hesablanır."
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Поднять крышку прокруткой, титр «150 AZN • 3D».",
+          "voice": "Yüz əlliyə flakon belə açılır."
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "На том же экране раскрыть выбор AZ / RU / EN.",
+          "voice": "Bu qiymətə üç dil də daxildir."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 saat», ниже «Profilin yuxarısındakı keçid • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "Profilin yuxarısındakı keçiddən WhatsApp-a yazın."
+        }
+      ],
+      "voiceover": "Otuz, yoxsa yüz əlli manat? Otuz manata vizitka hazırlayırıq. Altmışa şəkillərlə qiymət siyahısı əlavə edirik. Doxsana həcmi seçirsiniz, qiymət hesablanır. Yüz əlliyə flakon belə açılır. Bu qiymətə üç dil də daxildir. Profilin yuxarısındakı keçiddən WhatsApp-a yazın.",
+      "caption": "Ətir mağazası üçün hansı sayt lazımdır? Hazır kataloqa keçid üçün 30 AZN-lik vizitka kifayətdir. Flakonun hərəkətini istəyirsinizsə, 150 AZN-lik versiyanı seçin. Saytı 24 saata hazırlayırıq.\nProfilin yuxarısındakı keçiddən WhatsApp-a yazın.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#ƏtirBakı",
+        "#BakıSahibkarları",
+        "#BakıMağazaları",
+        "#BakıBiznes",
+        "#SaytHazırlanması",
+        "#RENANDO"
+      ]
+    },
+    {
+      "day": 14,
+      "date": "2027-01-06",
+      "language": "ru",
+      "niche": "coffee",
+      "cover": "Что успеем за сутки?",
+      "hook_0_2s": "Сайт за сутки?",
+      "duration_s": 21,
+      "storyboard": [
+        {
+          "start_s": 0,
+          "end_s": 3,
+          "shot": "С первого кадра разделить слои латте свайпом, титр «24 часа».",
+          "voice": "Сайт за сутки? Вот пример."
+        },
+        {
+          "start_s": 3,
+          "end_s": 6,
+          "shot": "Положить телефон поверх меню, открыть список напитков.",
+          "voice": "С чего начнём? С вашего меню."
+        },
+        {
+          "start_s": 6,
+          "end_s": 9,
+          "shot": "Указать на латте в меню и на такую же фотографию.",
+          "voice": "Выбираем напиток для первого экрана."
+        },
+        {
+          "start_s": 9,
+          "end_s": 12,
+          "shot": "Одним движением развести молоко и кофе на экране.",
+          "voice": "При прокрутке стакан разбирается по слоям."
+        },
+        {
+          "start_s": 12,
+          "end_s": 15,
+          "shot": "Перейти к карточкам, коснуться выбранного напитка.",
+          "voice": "А ниже уже можно выбрать кофе."
+        },
+        {
+          "start_s": 15,
+          "end_s": 18,
+          "shot": "Отъезд камеры, стакан рядом с телефоном, титр «Разработка • 150 AZN».",
+          "voice": "Такой сайт стоит сто пятьдесят манатов."
+        },
+        {
+          "start_s": 18,
+          "end_s": 21,
+          "shot": "Заморозить экран, затемнить фон. По центру «RENANDO • 24 часа», ниже «Ссылка в шапке профиля • WhatsApp WHATSAPP_NUMBER».",
+          "voice": "WhatsApp по ссылке в шапке профиля."
+        }
+      ],
+      "voiceover": "Сайт за сутки? Вот пример. С чего начнём? С вашего меню. Выбираем напиток для первого экрана. При прокрутке стакан разбирается по слоям. А ниже уже можно выбрать кофе. Такой сайт стоит сто пятьдесят манатов. WhatsApp по ссылке в шапке профиля.",
+      "caption": "У вас кофейня в Баку? Пришлите меню и фото фирменного напитка. За 24 часа соберём сайт с анимацией за 150 AZN. Сопровождение по желанию, 30 AZN в месяц.\nПишите в WhatsApp по ссылке в шапке профиля.\nWhatsApp WHATSAPP_NUMBER",
+      "hashtags": [
+        "#КофейняБаку",
+        "#БизнесБаку",
+        "#КафеБаку",
+        "#БизнесВБаку",
+        "#СайтыБаку",
+        "#RENANDO"
+      ]
+    }
+  ]
+}

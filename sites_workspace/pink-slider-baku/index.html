@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ember &amp; Bloom | Coffee, beyond the ordinary</title>
+<meta name="description" content="Ember &amp; Bloom is a specialty coffee concept: Cherry Espresso, Mocha, Iced Latte and Matcha in 3D, plus the full menu.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ember &amp; Bloom | Coffee, beyond the ordinary">
+<meta property="og:description" content="Explore our flagship drinks in 3D and browse the full menu.">
+<meta name="theme-color" content="#0d0d0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='19' r='9' fill='%23b0172b'/%3E%3Cpath d='M16 10c1-5 5-7 8-7' stroke='%2373765d' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="styles.css">
+<script defer src="menu.js"></script>
+<script defer src="main.js"></script>
+<style>
+    :root {
+        --primary-pink: #D85A7F;
+        --soft-pink: #FFF5F7;
+        --dusty-rose: #E8AAB8;
+        --accent-gold: #FFD7E9;
+    }
+    body { background-color: var(--soft-pink) !important; color: #4A4A4A; }
+    .hero, section { background: linear-gradient(135deg, #FFF5F7 0%, #FDE2E8 100%) !important; }
+    h1, h2, h3 { color: var(--primary-pink) !important; font-family: 'Playfair Display', serif; }
+    .btn, button, .slider-handle { background-color: var(--primary-pink) !important; border-radius: 50px; }
+    </style></head>
+<body>
+<a class="skip" href="#menu" data-ru="Перейти к меню">Skip to the menu</a>
+<header class="nav" id="top">
+ <a class="logo" href="#home">Ember <i>&amp;</i> Bloom</a>
+ <nav id="nav" aria-label="Main" data-ru-aria="Основное" data-az-aria="Asas"><a href="#home" data-ru="Главная">Home</a><a href="#menu" data-ru="Меню">Menu</a><a href="#story" data-ru="История">Story</a><a href="#visit" data-ru="Контакты">Visit</a></nav>
+ <button class="cartbtn" id="lang" type="button" aria-label="Switch language">RU | AZ</button>
+ <button class="cartbtn" id="cartOpen" type="button" aria-label="Open basket" data-ru-aria="Открыть корзину"><span data-ru="Корзина">Basket</span> <b id="cartCount">0</b></button>
+ <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+</header>
+<main>
+<section id="home" class="stage" aria-label="Flagship drinks" data-ru-aria="Фирменные напитки">
+ <!-- New ChatGPT hero animation -->
+<div class="vids" id="vids" aria-hidden="true">
+ <video class="on" style="--fx:70%" src="new-hero.mp4" poster="cherry-espresso.jpg" muted loop playsinline autoplay preload="auto"></video>
+</div>
+ <div class="copy" id="copy" aria-live="polite">
+  <h1 data-ru="Кофе за гранью обычного." data-az="Кофе за гранью ordinary." data-az="Кофе за гранью ordinary.">Coffee, beyond the ordinary.</h1>
+  <h2 id="dName">Cherry Espresso</h2>
+  <p class="notes" id="dNotes" data-ru="Notes" data-az="IstifodAT" data-az="IstifodAT">Notes</p>
+  <p id="dDesc"></p>
+  <div class="cta"><a class="btn" href="#menu" data-ru="Смотреть меню" data-az="Menyuyu bax" data-az="Menyuyu bax">Explore the menu</a><button class="btn ghost" id="dAdd" type="button" data-ru="Add to basket" data-az="Səbəti əlavə et" data-az="Səbəti əlavə et">Add to basket</button></div>
+ </div>
+ <div class="ctrl">
+  <button class="rb" id="prev" type="button" aria-label="Previous drink" data-ru-aria="Предыдущий напиток">&#8249;</button>
+  <div id="tabs" role="group" aria-label="Flagship drinks" data-ru-aria="Фирменные напитки"></div>
+  <button class="rb" id="next" type="button" aria-label="Next drink" data-ru-aria="Следующий напиток">&#8250;</button>
+  <a class="scroll" href="#menu" data-ru="Вниз">Scroll</a>
+ </div>
+</section>
+<div class="ribbon" aria-hidden="true"><div><span data-ru="Вишня Какао Лёд Матча Крема Пена ">Cherry&emsp;Cocoa&emsp;Ice&emsp;Matcha&emsp;Crema&emsp;Foam&emsp;</span><span data-ru="Вишня Какао Лёд Матча Крема Пена ">Cherry&emsp;Cocoa&emsp;Ice&emsp;Matcha&emsp;Crema&emsp;Foam&emsp;</span></div></div>
+<section id="menu" class="menu"><div class="wrap">
+ <h2 class="rv" data-ru="Наше меню">Pour, press, pull.</h2>
+ <p class="sub rv" data-ru="Цены демонстрационные.">Prices are demonstration values.</p>
+ <div class="tools rv"><div class="chips" id="chips" role="group" aria-label="Menu categories" data-ru-aria="Категории меню"></div>
+ <label class="srch"><span class="sr" data-ru="Поиск по меню">Search the menu</span><input id="q" type="search" placeholder="Search the menu" data-ru-ph="Поиск по меню" autocomplete="off"></label></div>
+ <p id="found" class="sr" role="status"></p>
+ <ul id="items" class="items"></ul>
+</div></section>
+<section id="story" class="story"><div class="ring" data-par="-.1" aria-hidden="true"></div><div class="wrap">
+ <h2 class="rv" data-ru="Ритуал, а не спешка.">A ritual, not a rush.</h2>
+ <p class="lead rv" data-ru="Ember &amp; Bloom построен на одной идее: чашка заслуживает такой же заботы, как тарелка. Шоты тянутся неспешно, молоко отмеряется, а каждый напиток задуман так, чтобы им любовались до первого глотка.">Ember &amp; Bloom is a coffee house built on one idea: a cup deserves the care of a plate. Shots are pulled slowly, milk is measured, and every drink is designed to be looked at before it is tasted.</p>
+ <div class="pillars rv"><div><h3 data-ru="Мастерство">Craft</h3><p data-ru="Настроенный эспрессо и выверенное молоко, без поблажек.">Dialled-in shots and measured milk, with no shortcuts.</p></div><div><h3 data-ru="Ритуал">Ritual</h3><p data-ru="Пауза в течение дня, которую стоит беречь.">A pause in the day that is worth protecting.</p></div><div><h3 data-ru="Атмосфера">Atmosphere</h3><p data-ru="Тёплый свет, тихий звук и удобные места.">Warm light, low sound and good seats.</p></div></div>
+ <p class="fine rv" data-ru="Концептуальный текст. Замените его настоящей историей перед запуском.">Concept copy. Replace it with your real story before launch.</p>
+</div></section>
+<section id="visit" class="visit"><div class="wrap">
+ <h2 class="rv" data-ru="Контакты">Visit</h2>
+ <dl class="rv"><div><dt data-ru="Адрес">Address</dt><dd data-ru="[Ваш адрес]">[Your street address]</dd></div><div><dt data-ru="Часы работы">Hours</dt><dd data-ru="[Часы работы]">[Opening hours]</dd></div><div><dt data-ru="Телефон">Phone</dt><dd data-ru="[Номер телефона]">[Phone number]</dd></div><div><dt data-ru="Эл. почта">Email</dt><dd data-ru="[Адрес эл. почты]">[Email address]</dd></div><div><dt data-ru="Соцсети">Social</dt><dd data-ru="[Ник в Instagram]">[Instagram handle]</dd></div></dl>
+ <div class="map rv" data-ru="[Карта: вставьте ссылку или iframe]">[Map embed: paste your map link or iframe here]</div>
+</div></section>
+</main>
+<footer><p data-ru="© Ember &amp; Bloom, концептуальный сайт. Цены демонстрационные, платежи не принимаются.">&copy; Ember &amp; Bloom, a concept website. Prices are demonstrations and no payments are processed.</p></footer>
+<div class="scrim" id="scrim" hidden></div>
+<aside id="cart" class="cart" aria-labelledby="cartH" inert>
+ <div class="ch"><h2 id="cartH" data-ru="Ваша корзина">Your basket</h2><button id="cartClose" type="button" aria-label="Close basket" data-ru-aria="Закрыть корзину">&#10005;</button></div>
+ <ul id="cartList"></ul>
+ <p class="tot"><span data-ru="Итого">Subtotal</span> <b id="sub">$0.00</b></p>
+ <p class="fine" data-ru="Демо-корзина: оплата не принимается, заказ в кафе не отправляется.">Demonstration basket: no payment is taken and no order is sent to the caf&eacute;.</p>
+ <button class="btn ghost" id="clear" type="button" data-ru="Очистить корзину">Empty basket</button>
+</aside>
+
+
+// Currency rounding: USD to 0.10 step, RUB down to tens
+document.addEventListener('DOMContentLoaded', function() {
+    // Round USD prices to 0.10 step
+    const usdElements = document.querySelectorAll('[data-usd-price], .usd-price, .price.usd');
+    usdElements.forEach(function(el) {
+        if (el.dataset && el.dataset.usdPrice) {
+            const val = parseFloat(el.dataset.usdPrice);
+            if (!isNaN(val)) {
+                el.textContent = (Math.round(val * 10) / 10).toFixed(1) + ' AZN';
+            }
+        } else {
+            // Try to parse existing text
+            const text = el.textContent.replace(' AZN', '').replace(' manat', '').trim();
+            const num = parseFloat(text);
+            if (!isNaN(num)) {
+                el.textContent = (Math.round(num * 10) / 10).toFixed(1) + ' AZN';
+            }
+        }
+    });
+
+    // Round RUB prices down to tens
+    const rubElements = document.querySelectorAll('[data-rub-price], .rub-price, .price.rub');
+    rubElements.forEach(function(el) {
+        if (el.dataset && el.dataset.rubPrice) {
+            const val = parseFloat(el.dataset.rubPrice);
+            if (!isNaN(val)) {
+                el.textContent = (Math.floor(val / 10) * 10) + ' ₽';
+            }
+        } else {
+            const text = el.textContent.replace('₽', '').replace(' RUB', '').trim();
+            const num = parseFloat(text);
+            if (!isNaN(num)) {
+                el.textContent = (Math.floor(num / 10) * 10) + ' ₽';
+            }
+        }
+    });
+});
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Language switcher
+    const langSelect = document.getElementById('lang');
+    if (!langSelect) return;
+
+    // Store current language state
+    let currentLang = 'ru';  // Default to RU
+
+    // Apply language to all elements with data-ru/data-az attributes
+    function applyLanguage(lang) {
+        currentLang = lang;
+        const isAZ = lang === 'az';
+
+        // Find all elements with translated attributes
+        const elements = document.querySelectorAll('[data-ru][data-az]');
+
+        elements.forEach(el => {
+            const ruText = el.getAttribute('data-ru');
+            const azText = el.getAttribute('data-az');
+
+            if (isAZ) {
+                el.textContent = azText;
+            } else {
+                el.textContent = ruText;
+            }
+        });
+    }
+
+    // Initial application
+    applyLanguage('ru');
+
+    // Add change listener
+    langSelect.addEventListener('change', function() {
+        const selectedValue = this.value;
+        // Map: az -> Azerbaijani, ru -> Russian, en -> English
+        const langMap = {'az': 'az', 'ru': 'ru', 'en': 'ru'};
+        applyLanguage(langMap[selectedValue]);
+    });
+});
+</script><script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Language switcher
+    const langSelect = document.getElementById('lang');
+    if (!langSelect) return;
+
+    // Store current language state
+    let currentLang = 'ru';  // Default to RU
+
+    // Apply language to all elements with data-ru/data-az attributes
+    function applyLanguage(lang) {
+        currentLang = lang;
+        const isAZ = lang === 'az';
+
+        // Find all elements with translated attributes
+        const elements = document.querySelectorAll('[data-ru][data-az]');
+
+        elements.forEach(el => {
+            const ruText = el.getAttribute('data-ru');
+            const azText = el.getAttribute('data-az');
+
+            if (isAZ) {
+                el.textContent = azText;
+            } else {
+                el.textContent = ruText;
+            }
+        });
+    }
+
+    // Initial application
+    applyLanguage('ru');
+
+    // Add change listener
+    langSelect.addEventListener('change', function() {
+        const selectedValue = this.value;
+        // Map: az -> Azerbaijani, ru -> Russian, en -> English
+        const langMap = {'az': 'az', 'ru': 'ru', 'en': 'ru'};
+        applyLanguage(langMap[selectedValue]);
+    });
+});
+</script><script>document.addEventListener('DOMContentLoaded', function() {
+    const langSelect = document.getElementById('lang');
+    if (!langSelect) return;
+    let currentLang = 'ru';
+    function applyLanguage(lang) {
+        currentLang = lang;
+        const isAZ = lang === 'az';
+        const elements = document.querySelectorAll('[data-ru][data-az]');
+        elements.forEach(el => {
+            const ruText = el.getAttribute('data-ru');
+            const azText = el.getAttribute('data-az');
+            if (isAZ) {
+                el.textContent = azText;
+            } else {
+                el.textContent = ruText;
+            }
+        });
+    }
+    applyLanguage('ru');
+    langSelect.addEventListener('change', function() {
+        const selectedValue = this.value;
+        const langMap = {'az': 'az', 'ru': 'ru', 'en': 'ru'};
+        applyLanguage(langMap[selectedValue]);
+    });
+});</script><script>document.addEventListener('DOMContentLoaded', function() {
+    const langSelect = document.getElementById('lang');
+    if (!langSelect) return;
+    let currentLang = 'ru';
+    function applyLanguage(lang) {
+        currentLang = lang;
+        const isAZ = lang === 'az';
+        const elements = document.querySelectorAll('[data-ru][data-az]');
+        elements.forEach(el => {
+            const ruText = el.getAttribute('data-ru');
+            const azText = el.getAttribute('data-az');
+            if (isAZ) {
+                el.textContent = azText;
+            } else {
+                el.textContent = ruText;
+            }
+        });
+    }
+    applyLanguage('ru');
+    langSelect.addEventListener('change', function() {
+        const selectedValue = this.value;
+        const langMap = {'az': 'az', 'ru': 'ru', 'en': 'ru'};
+        applyLanguage(langMap[selectedValue]);
+    });
+});</script><a class="btn wa" href="https://wa.me/994775958501?text=Salam%21%20Ember%20Bloom%20Coffee%20menyusu%20ve%20sifarisle%20bagli." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+</body>
+</html>

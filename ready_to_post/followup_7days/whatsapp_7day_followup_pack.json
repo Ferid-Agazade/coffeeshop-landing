@@ -1,0 +1,87 @@
+{
+  "send_rules": {
+    "timezone": "Asia/Baku",
+    "send_window": "10:00-20:00",
+    "delay_counted_from": "первое сообщение с демо или ценой, оставшееся без ответа",
+    "stop_if": [
+      "клиент ответил",
+      "клиент отказался или просил не писать",
+      "клиент оплатил"
+    ],
+    "tone": "один тон на всю цепочку для одного клиента"
+  },
+  "followup_sequence": {
+    "step_1_4h": {
+      "az": {
+        "soft_friendly": "Salam, {NAME}. {BUSINESS_NAME} üçün demo rahat vaxtınız olanda baxmaq üçün buradadır: {DEMO_URL}\nTelefonda nəsə düz açılmasa, yazın, yoxlayım.",
+        "business_direct": "Salam, {NAME}. {BUSINESS_NAME} üçün demo linki: {DEMO_URL}\nBaxanda bir şeyi qeyd edin: müştəri sizə WhatsApp-da yazmaq üçün düyməni rahat tapırmı?"
+      },
+      "ru": {
+        "soft_friendly": "{NAME}, здравствуйте. Оставлю демо для {BUSINESS_NAME} здесь, чтобы вечером не искать: {DEMO_URL}\nЕсли на телефоне что-то откроется криво, напишите, проверю.",
+        "business_direct": "{NAME}, здравствуйте. Ссылка на демо для {BUSINESS_NAME}: {DEMO_URL}\nКогда будете смотреть, проверьте главное: удобно ли клиенту нажать кнопку и написать вам в WhatsApp."
+      }
+    },
+    "step_2_24h": {
+      "az": {
+        "soft_friendly": "Salam, {NAME}. Demoda mətn, şəkil və ya qiymətlərdən nəyi dəyişmək istərdiniz?\n{BUSINESS_NAME} üçün bir-iki düzəlişi yazsanız, baxıb edərik.",
+        "business_direct": "Salam, {NAME}. {BUSINESS_NAME} saytını işə salmaq üçün qiymətləriniz, şəkilləriniz və WhatsApp nömrəniz lazımdır.\nDemo uyğundursa, hansından başlayaq?"
+      },
+      "ru": {
+        "soft_friendly": "{NAME}, добрый день. Что бы вы поменяли в демо: тексты, фото или цены?\nНапишите пару правок для {BUSINESS_NAME}, посмотрим и внесём.",
+        "business_direct": "{NAME}, добрый день. Для запуска сайта {BUSINESS_NAME} нужны ваши цены, фото и номер WhatsApp.\nЕсли демо в целом подходит, с чего начнём?"
+      }
+    },
+    "step_3_day3": {
+      "az": {
+        "soft_friendly": "Salam, {NAME}. Qiymət sualı qalıbsa: paketlər 30, 60, 90 və 150 AZN, müşayiət isə ayrıca ayda 30 AZN təşkil edir.\n{BUSINESS_NAME} üçün hamısı lazım olmaya bilər, istəsəniz uyğun olanı deyim.",
+        "business_direct": "Salam {NAME}, paketlər belədir: Vizitka 30, Lendinq 60, Biznes 90, Ultra 150 AZN, müşayiət ayrıca ayda 30 AZN.\nƏvvəlcə prototipə baxırsınız, bəyənsəniz ödəyirsiniz: {DEMO_URL}\n{BUSINESS_NAME} üçün hansı paketi hazırlayaq?"
+      },
+      "ru": {
+        "soft_friendly": "{NAME}, здравствуйте. Если вопрос в цене: пакеты 30, 60, 90 и 150 AZN, сопровождение отдельно 30 AZN в месяц.\nДля {BUSINESS_NAME} не обязательно брать самый большой, могу подсказать подходящий.",
+        "business_direct": "{NAME}, здравствуйте, по пакетам: Визитка 30, Лендинг 60, Бизнес 90, Ультра 150 AZN, сопровождение отдельно 30 AZN в месяц.\nСначала смотрите прототип и платите, только если понравился: {DEMO_URL}\nКакой пакет готовим для {BUSINESS_NAME}?"
+      }
+    },
+    "step_4_day7": {
+      "az": {
+        "soft_friendly": "Salam, {NAME}. Yəqin indi işiniz çoxdur, ona görə hələlik narahat etməyəcəm.\n{BUSINESS_NAME} saytına qayıtmaq istəsəniz, sadəcə bura yazın.",
+        "business_direct": "Salam, {NAME}. {BUSINESS_NAME} üçün demo hələ aktualdır, yoxsa bu mövzunu bağlayaq?\nİkisi də normaldır, sadəcə bir söz yazın."
+      },
+      "ru": {
+        "soft_friendly": "{NAME}, добрый день. Наверное, сейчас много дел, поэтому пока не буду отвлекать.\nЗахотите вернуться к сайту {BUSINESS_NAME}, просто напишите сюда.",
+        "business_direct": "{NAME}, добрый день. Демо для {BUSINESS_NAME} ещё актуально или пока закрываем вопрос?\nЛюбой ответ нормален, хватит одного слова."
+      }
+    }
+  },
+  "seasonal_hooks_baku": [
+    {
+      "id": "weekend",
+      "az": "{NAME}, həftəsonu yaxınlaşır, insanlar hara gedəcəyini telefonda axtarır. {BUSINESS_NAME} saytını işə salaq?",
+      "ru": "{NAME}, скоро выходные, люди выбирают с телефона, куда пойти. Запустим сайт {BUSINESS_NAME}?"
+    },
+    {
+      "id": "tourists",
+      "az": "{NAME}, Bakıya gələn turist sizi tanımır, əvvəlcə telefonda baxır. {BUSINESS_NAME} üçün qiymət, ünvan və WhatsApp bir səhifədə olsa, ona rahat olar.",
+      "ru": "{NAME}, турист в Баку вас не знает и сначала смотрит с телефона. Если у {BUSINESS_NAME} цены, адрес и WhatsApp будут на одной странице, ему проще написать."
+    },
+    {
+      "id": "instagram_ads",
+      "az": "{NAME}, Instagram-da reklam verməyi planlaşdırırsınızsa, klik edən adamı qiymət və WhatsApp düyməsi olan səhifəyə yönəltmək rahatdır. {BUSINESS_NAME} üçün demo: {DEMO_URL}",
+      "ru": "{NAME}, если планируете таргет в Instagram, удобно вести людей на страницу с ценами и кнопкой WhatsApp. Демо для {BUSINESS_NAME}: {DEMO_URL}"
+    },
+    {
+      "id": "price_update",
+      "az": "{NAME}, menyu və ya qiymətləri yeniləyirsinizsə, elə indi sayta da yerləşdirmək olar. {BUSINESS_NAME} üçün yeni siyahını göndərə bilərsiniz?",
+      "ru": "{NAME}, если обновляете меню или прайс, можно сразу поставить его на сайт. Пришлёте новый список для {BUSINESS_NAME}?"
+    },
+    {
+      "id": "holidays",
+      "az": "{NAME}, bayram qabağı aksiyanız olacaqsa, onu saytda ayrıca göstərə bilərik. {BUSINESS_NAME} üçün nə planlaşdırırsınız?",
+      "ru": "{NAME}, если к праздникам будет акция, можно вынести её на сайте отдельным блоком. Что планируете в {BUSINESS_NAME}?"
+    },
+    {
+      "id": "google_search",
+      "az": "{NAME}, bəzi müştərilər yazmazdan əvvəl biznesi Google-da yoxlayır. {BUSINESS_NAME} barədə əsas məlumatı bir səhifəyə yığaq?",
+      "ru": "{NAME}, часть клиентов перед тем как написать проверяет бизнес в Google. Соберём главное о {BUSINESS_NAME} на одной странице?"
+    }
+  ]
+}

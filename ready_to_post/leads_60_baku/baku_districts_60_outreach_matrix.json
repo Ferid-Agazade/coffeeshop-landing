@@ -1,0 +1,2596 @@
+{
+  "studio": "RENANDO",
+  "whatsapp": "WHATSAPP_NUMBER",
+  "cta": "https://wa.me/WHATSAPP_NUMBER",
+  "tariffs_azn": [
+    30,
+    60,
+    90,
+    150
+  ],
+  "optional_monthly_azn": 30,
+  "terms": {
+    "ru": "Демо за 24 часа после получения материалов. Оплата после просмотра на телефоне и согласования.",
+    "az": "Materiallar gələndən sonra demo 24 saata hazır olur. Ödəniş telefonda baxıb təsdiqlədikdən sonra edilir."
+  },
+  "scope": {
+    "ru": "60 поисковых слотов. Зоны продаж могут пересекаться. Маржа условная, без сопровождения.",
+    "az": "60 axtarış mövqeyi. Satış əraziləri üst-üstə düşə bilər. Marja nümunədir, aylıq dəstək daxil deyil."
+  },
+  "zones": [
+    {
+      "zone_id": 1,
+      "name": {
+        "ru": "Центр / Торговая и Ичеришехер",
+        "az": "Mərkəz / Tarqovı və İçərişəhər"
+      },
+      "slots": [
+        {
+          "id": "01-01",
+          "niche": {
+            "ru": "Нишевая парфюмерия, распив",
+            "az": "Niş ətirlər, açıq satış"
+          },
+          "area": {
+            "ru": "на Торговой",
+            "az": "Tarqovıda"
+          },
+          "search": {
+            "ru": "распив духов Торговая Баку",
+            "az": "niş ətir 5 ml Tarqovı Bakı"
+          },
+          "check_before_contact": {
+            "ru": "объём указан, цены за 5 и 10 мл нет",
+            "az": "həcm var, 5 və 10 ml üçün qiymət yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/niche-perfume-baku/",
+          "demo_label": {
+            "ru": "Витрина парфюмерии",
+            "az": "Ətir vitrini"
+          },
+          "cross_niche": false,
+          "price_azn": 150,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса на Торговой. Покупатель выберет аромат и объём, а вам в WhatsApp придёт готовый запрос. Витрина парфюмерии https://ferid-agazade.github.io/niche-perfume-baku/ Какой аромат поставить первым?",
+            "az": "Salam! RENANDO-dan yazıram. Tarqovıda belə bir sayt təklif edirik. Alıcı ətri və həcmi seçib sifarişi WhatsApp-a göndərər. Ətir vitrini https://ferid-agazade.github.io/niche-perfume-baku/ İlk olaraq hansı ətri göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса на Торговой за 150 AZN. Покупатель выберет аромат и объём, а вам в WhatsApp придёт готовый запрос. Витрина парфюмерии https://ferid-agazade.github.io/niche-perfume-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Tarqovıda biznesiniz üçün sayt 150 AZN-ə başa gəlir. Alıcı ətri və həcmi seçib sifarişi WhatsApp-a göndərər. Ətir vitrini https://ferid-agazade.github.io/niche-perfume-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 25,
+            "extra_orders": 6,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 25 AZN, сайт за 150 AZN окупится при таком числе дополнительных заказов: 6 × 25 = 150 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 25 AZN qalırsa, 6 əlavə sifariş saytın 150 AZN xərcini ödəyər (6 × 25 = 150 AZN)."
+            }
+          }
+        },
+        {
+          "id": "01-02",
+          "niche": {
+            "ru": "Спешелти-кофейня, кофе с собой",
+            "az": "Spesialti kafe, paket servis"
+          },
+          "area": {
+            "ru": "в Ичеришехере",
+            "az": "İçərişəhərdə"
+          },
+          "search": {
+            "ru": "кофе с собой Ичеришехер Баку",
+            "az": "specialty coffee İçərişəhər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "меню только в сторис",
+            "az": "menyu yalnız hekayələrdədir"
+          },
+          "demo_url": "https://ferid-agazade.github.io/ember-bloom-baku/",
+          "demo_label": {
+            "ru": "Меню кофейни",
+            "az": "Kafe menyusu"
+          },
+          "cross_niche": false,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Ичеришехере. Гость откроет меню и укажет в WhatsApp, к какому часу приготовить кофе. Меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Показать на примере латте?",
+            "az": "Salam! RENANDO-dan yazıram. İçərişəhərdə belə bir sayt təklif edirik. Qonaq menyudan içki seçib onu saat neçədə götürəcəyini WhatsApp-da yazar. Kafe menyusu https://ferid-agazade.github.io/ember-bloom-baku/ Latte ilə göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Ичеришехере за 60 AZN. Гость откроет меню и укажет в WhatsApp, к какому часу приготовить кофе. Меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. İçərişəhərdə biznesiniz üçün sayt 60 AZN-ə başa gəlir. Qonaq menyudan içki seçib onu saat neçədə götürəcəyini WhatsApp-da yazar. Kafe menyusu https://ferid-agazade.github.io/ember-bloom-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 4,
+            "extra_orders": 15,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 4 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 15 × 4 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 4 AZN qalırsa, 15 əlavə sifariş saytın 60 AZN xərcini ödəyər (15 × 4 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "01-03",
+          "niche": {
+            "ru": "Кондитерская в розовых тонах, бенто-торты",
+            "az": "Çəhrayı üslubda şirniyyat evi, bento tortlar"
+          },
+          "area": {
+            "ru": "на Торговой",
+            "az": "Tarqovıda"
+          },
+          "search": {
+            "ru": "розовые бенто торты Торговая Баку",
+            "az": "çəhrayı bento tort Tarqovı Bakı"
+          },
+          "check_before_contact": {
+            "ru": "фото без размера или срока заказа",
+            "az": "şəkildə ölçü və ya sifariş müddəti yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/ember-bloom-baku/",
+          "demo_label": {
+            "ru": "Пример меню кофейни",
+            "az": "Kafe menyusu nümunəsi"
+          },
+          "cross_niche": true,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса на Торговой. Клиент выберет бенто-торт и пришлёт в WhatsApp дату и надпись. Пример меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Добавим выбор начинки?",
+            "az": "Salam! RENANDO-dan yazıram. Tarqovıda belə bir sayt təklif edirik. Müştəri bento tortu seçib tarixi və tortun üzərindəki yazını WhatsApp-la göndərər. Kafe menyusu nümunəsi https://ferid-agazade.github.io/ember-bloom-baku/ İçlik seçimini də əlavə edək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса на Торговой за 60 AZN. Клиент выберет бенто-торт и пришлёт в WhatsApp дату и надпись. Пример меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Tarqovıda biznesiniz üçün sayt 60 AZN-ə başa gəlir. Müştəri bento tortu seçib tarixi və tortun üzərindəki yazını WhatsApp-la göndərər. Kafe menyusu nümunəsi https://ferid-agazade.github.io/ember-bloom-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 12,
+            "extra_orders": 5,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 12 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 5 × 12 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 12 AZN qalırsa, 5 əlavə sifariş saytın 60 AZN xərcini ödəyər (5 × 12 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "01-04",
+          "niche": {
+            "ru": "Цветочная студия, розовые букеты в коробках",
+            "az": "Gül studiyası, qutuda çəhrayı güllər"
+          },
+          "area": {
+            "ru": "в Ичеришехере",
+            "az": "İçərişəhərdə"
+          },
+          "search": {
+            "ru": "розовые букеты в коробке Ичеришехер Баку",
+            "az": "qutuda çəhrayı gül İçərişəhər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "есть фото, неясно, что входит в бюджет",
+            "az": "şəkil var, büdcəyə uyğun seçim aydın deyil"
+          },
+          "demo_url": "https://ferid-agazade.github.io/niche-perfume-baku/",
+          "demo_label": {
+            "ru": "Пример каталога духов",
+            "az": "Ətir kataloqu nümunəsi"
+          },
+          "cross_niche": true,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Ичеришехере. Заказчик выберет букет по бюджету и отправит в WhatsApp время доставки. Пример каталога духов https://ferid-agazade.github.io/niche-perfume-baku/ Показать три размера букета?",
+            "az": "Salam! RENANDO-dan yazıram. İçərişəhərdə belə bir sayt təklif edirik. Müştəri büdcəsinə uyğun buket seçib çatdırılma vaxtını WhatsApp-da qeyd edər. Ətir kataloqu nümunəsi https://ferid-agazade.github.io/niche-perfume-baku/ Buketi üç ölçüdə göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Ичеришехере за 90 AZN. Заказчик выберет букет по бюджету и отправит в WhatsApp время доставки. Пример каталога духов https://ferid-agazade.github.io/niche-perfume-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. İçərişəhərdə biznesiniz üçün sayt 90 AZN-ə başa gəlir. Müştəri büdcəsinə uyğun buket seçib çatdırılma vaxtını WhatsApp-da qeyd edər. Ətir kataloqu nümunəsi https://ferid-agazade.github.io/niche-perfume-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 18,
+            "extra_orders": 5,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 18 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 5 × 18 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 18 AZN qalırsa, 5 əlavə sifariş saytın 90 AZN xərcini ödəyər (5 × 18 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "01-05",
+          "niche": {
+            "ru": "Стоматология, первичная консультация ортодонта",
+            "az": "Stomatologiya, ilkin ortodont müayinəsi"
+          },
+          "area": {
+            "ru": "на Торговой",
+            "az": "Tarqovıda"
+          },
+          "search": {
+            "ru": "консультация ортодонта Торговая Баку",
+            "az": "ortodont qəbulu Tarqovı Bakı"
+          },
+          "check_before_contact": {
+            "ru": "врач указан, запись только через Direct",
+            "az": "həkim göstərilib, qeydiyyat yalnız Direct vasitəsilədir"
+          },
+          "demo_url": "https://ferid-agazade.github.io/dental-baku/",
+          "demo_label": {
+            "ru": "Пример для клиники",
+            "az": "Klinika nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса на Торговой. Пациент выберет ортодонта и запросит удобное время в WhatsApp. Пример для клиники https://ferid-agazade.github.io/dental-baku/ Добавим дни приёма врача?",
+            "az": "Salam! RENANDO-dan yazıram. Tarqovıda belə bir sayt təklif edirik. Pasiyent ortodontu seçib uyğun vaxtı WhatsApp-da soruşar. Klinika nümunəsi https://ferid-agazade.github.io/dental-baku/ Həkimin qəbul günlərini də yazaq?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса на Торговой за 90 AZN. Пациент выберет ортодонта и запросит удобное время в WhatsApp. Пример для клиники https://ferid-agazade.github.io/dental-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Tarqovıda biznesiniz üçün sayt 90 AZN-ə başa gəlir. Pasiyent ortodontu seçib uyğun vaxtı WhatsApp-da soruşar. Klinika nümunəsi https://ferid-agazade.github.io/dental-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 30,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 30 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 3 × 30 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 30 AZN qalırsa, 3 əlavə sifariş saytın 90 AZN xərcini ödəyər (3 × 30 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "01-06",
+          "niche": {
+            "ru": "Эстетическая косметология, уход за лицом",
+            "az": "Estetik kosmetologiya, üzə qulluq"
+          },
+          "area": {
+            "ru": "в Ичеришехере",
+            "az": "İçərişəhərdə"
+          },
+          "search": {
+            "ru": "студия ухода за лицом Ичеришехер Баку",
+            "az": "üzə qulluq studiyası İçərişəhər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "нет длительности сеанса рядом с ценой",
+            "az": "qiymətin yanında seans müddəti yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/cosmetology-baku/",
+          "demo_label": {
+            "ru": "Пример для салона",
+            "az": "Salon nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Ичеришехере. Клиент увидит цену и длительность ухода и напишет в WhatsApp по конкретной услуге. Пример для салона https://ferid-agazade.github.io/cosmetology-baku/ Какой уход показать первым?",
+            "az": "Salam! RENANDO-dan yazıram. İçərişəhərdə belə bir sayt təklif edirik. Müştəri qiyməti və müddəti görüb seçdiyi qulluq xidməti barədə WhatsApp-da yazar. Salon nümunəsi https://ferid-agazade.github.io/cosmetology-baku/ İlk olaraq hansı qulluq xidmətini göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Ичеришехере за 60 AZN. Клиент увидит цену и длительность ухода и напишет в WhatsApp по конкретной услуге. Пример для салона https://ferid-agazade.github.io/cosmetology-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. İçərişəhərdə biznesiniz üçün sayt 60 AZN-ə başa gəlir. Müştəri qiyməti və müddəti görüb seçdiyi qulluq xidməti barədə WhatsApp-da yazar. Salon nümunəsi https://ferid-agazade.github.io/cosmetology-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 20,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 20 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 3 × 20 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 20 AZN qalırsa, 3 əlavə sifariş saytın 60 AZN xərcini ödəyər (3 × 20 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "01-07",
+          "niche": {
+            "ru": "Автотюнинг, оклейка деталей плёнкой",
+            "az": "Avtotüninq, hissələrin plyonka ilə üzlənməsi"
+          },
+          "area": {
+            "ru": "на Торговой",
+            "az": "Tarqovıda"
+          },
+          "search": {
+            "ru": "оклейка авто плёнкой Торговая Баку",
+            "az": "avto plyonka Tarqovı Bakı"
+          },
+          "check_before_contact": {
+            "ru": "показаны работы без состава пакета",
+            "az": "iş nümunələri var, paketə daxil olan hissələr yazılmayıb"
+          },
+          "demo_url": "https://ferid-agazade.github.io/tuning-baku/",
+          "demo_label": {
+            "ru": "Пример для автостудии",
+            "az": "Avtostudiya nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 150,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса на Торговой. Водитель отметит детали для оклейки и отправит список в WhatsApp. Пример для автостудии https://ferid-agazade.github.io/tuning-baku/ Показать расчёт для капота?",
+            "az": "Salam! RENANDO-dan yazıram. Tarqovıda belə bir sayt təklif edirik. Sürücü plyonka çəkiləcək hissələri seçib siyahını WhatsApp-a göndərər. Avtostudiya nümunəsi https://ferid-agazade.github.io/tuning-baku/ Kapot üçün hesablamanı göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса на Торговой за 150 AZN. Водитель отметит детали для оклейки и отправит список в WhatsApp. Пример для автостудии https://ferid-agazade.github.io/tuning-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Tarqovıda biznesiniz üçün sayt 150 AZN-ə başa gəlir. Sürücü plyonka çəkiləcək hissələri seçib siyahını WhatsApp-a göndərər. Avtostudiya nümunəsi https://ferid-agazade.github.io/tuning-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 75,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 75 AZN, сайт за 150 AZN окупится при таком числе дополнительных заказов: 2 × 75 = 150 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 75 AZN qalırsa, 2 əlavə sifariş saytın 150 AZN xərcini ödəyər (2 × 75 = 150 AZN)."
+            }
+          }
+        },
+        {
+          "id": "01-08",
+          "niche": {
+            "ru": "Барбершоп, стрижка с оформлением бороды",
+            "az": "Bərbərxana, saç və saqqal kəsimi"
+          },
+          "area": {
+            "ru": "в Ичеришехере",
+            "az": "İçərişəhərdə"
+          },
+          "search": {
+            "ru": "барбершоп стрижка бороды Ичеришехер Баку",
+            "az": "saç saqqal kəsimi İçərişəhər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "для записи приходится уточнять адрес",
+            "az": "qeydiyyat üçün ünvanı ayrıca soruşurlar"
+          },
+          "demo_url": "https://ferid-agazade.github.io/barbershop-baku/",
+          "demo_label": {
+            "ru": "Пример для барбершопа",
+            "az": "Bərbərxana nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 30,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Ичеришехере. Клиент увидит адрес и одним нажатием откроет WhatsApp с запросом на стрижку. Пример для барбершопа https://ferid-agazade.github.io/barbershop-baku/ Добавим запись на стрижку с бородой?",
+            "az": "Salam! RENANDO-dan yazıram. İçərişəhərdə belə bir sayt təklif edirik. Müştəri ünvanı görüb bir toxunuşla WhatsApp-da saç kəsimi üçün hazır sorğunu açar. Bərbərxana nümunəsi https://ferid-agazade.github.io/barbershop-baku/ Saç və saqqal üçün birgə qeydiyyat əlavə edək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Ичеришехере за 30 AZN. Клиент увидит адрес и одним нажатием откроет WhatsApp с запросом на стрижку. Пример для барбершопа https://ferid-agazade.github.io/barbershop-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. İçərişəhərdə biznesiniz üçün sayt 30 AZN-ə başa gəlir. Müştəri ünvanı görüb bir toxunuşla WhatsApp-da saç kəsimi üçün hazır sorğunu açar. Bərbərxana nümunəsi https://ferid-agazade.github.io/barbershop-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 10,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 10 AZN, сайт за 30 AZN окупится при таком числе дополнительных заказов: 3 × 10 = 30 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 10 AZN qalırsa, 3 əlavə sifariş saytın 30 AZN xərcini ödəyər (3 × 10 = 30 AZN)."
+            }
+          }
+        },
+        {
+          "id": "01-09",
+          "niche": {
+            "ru": "Реформер-пилатес, пробное занятие",
+            "az": "Reformer pilates, sınaq dərsi"
+          },
+          "area": {
+            "ru": "на Торговой",
+            "az": "Tarqovıda"
+          },
+          "search": {
+            "ru": "пробное занятие реформер Торговая Баку",
+            "az": "reformer sınaq dərsi Tarqovı Bakı"
+          },
+          "check_before_contact": {
+            "ru": "расписание разбросано по публикациям",
+            "az": "cədvəl ayrı-ayrı paylaşımlardadır"
+          },
+          "demo_url": "https://ferid-agazade.github.io/pilates-baku/",
+          "demo_label": {
+            "ru": "Пример для пилатеса",
+            "az": "Pilates studiyası nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса на Торговой. Новичок выберет группу и уточнит в WhatsApp, есть ли место на пробное занятие. Пример для пилатеса https://ferid-agazade.github.io/pilates-baku/ Вывести утренние группы отдельно?",
+            "az": "Salam! RENANDO-dan yazıram. Tarqovıda belə bir sayt təklif edirik. Yeni müştəri qrupu seçib sınaq dərsində boş yer olub-olmadığını WhatsApp-da soruşar. Pilates studiyası nümunəsi https://ferid-agazade.github.io/pilates-baku/ Səhər qruplarını ayrıca göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса на Торговой за 90 AZN. Новичок выберет группу и уточнит в WhatsApp, есть ли место на пробное занятие. Пример для пилатеса https://ferid-agazade.github.io/pilates-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Tarqovıda biznesiniz üçün sayt 90 AZN-ə başa gəlir. Yeni müştəri qrupu seçib sınaq dərsində boş yer olub-olmadığını WhatsApp-da soruşar. Pilates studiyası nümunəsi https://ferid-agazade.github.io/pilates-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 30,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 30 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 3 × 30 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 30 AZN qalırsa, 3 əlavə sifariş saytın 90 AZN xərcini ödəyər (3 × 30 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "01-10",
+          "niche": {
+            "ru": "Выездной кейтеринг, кофе-брейки для офисов",
+            "az": "Səyyar keyterinq, ofislər üçün kofe fasiləsi"
+          },
+          "area": {
+            "ru": "в Ичеришехере",
+            "az": "İçərişəhərdə"
+          },
+          "search": {
+            "ru": "кейтеринг кофе-брейк Ичеришехер Баку",
+            "az": "ofis üçün keyterinq İçərişəhər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "цена дана на человека без расчёта на группу",
+            "az": "adambaşına qiymət var, qrup üzrə hesab yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/catering-baku/",
+          "demo_label": {
+            "ru": "Пример кейтеринга",
+            "az": "Keyterinq nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Ичеришехере. Заказчик укажет число гостей, увидит сумму и отправит дату в WhatsApp. Пример кейтеринга https://ferid-agazade.github.io/catering-baku/ Показать расчёт на 20 гостей?",
+            "az": "Salam! RENANDO-dan yazıram. İçərişəhərdə belə bir sayt təklif edirik. Sifarişçi qonaq sayını daxil edib məbləği görər və tarixi WhatsApp-la göndərər. Keyterinq nümunəsi https://ferid-agazade.github.io/catering-baku/ 20 nəfər üçün hesablamanı göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Ичеришехере за 90 AZN. Заказчик укажет число гостей, увидит сумму и отправит дату в WhatsApp. Пример кейтеринга https://ferid-agazade.github.io/catering-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. İçərişəhərdə biznesiniz üçün sayt 90 AZN-ə başa gəlir. Sifarişçi qonaq sayını daxil edib məbləği görər və tarixi WhatsApp-la göndərər. Keyterinq nümunəsi https://ferid-agazade.github.io/catering-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 50,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 50 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 2 × 50 = 100 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 50 AZN qalırsa, 2 əlavə sifariş saytın 90 AZN xərcini ödəyər (2 × 50 = 100 AZN)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "zone_id": 2,
+      "name": {
+        "ru": "Нариманов / Гянджлик",
+        "az": "Nərimanov / Gənclik"
+      },
+      "slots": [
+        {
+          "id": "02-01",
+          "niche": {
+            "ru": "Нишевая парфюмерия, распив",
+            "az": "Niş ətirlər, açıq satış"
+          },
+          "area": {
+            "ru": "в Нариманове",
+            "az": "Nərimanovda"
+          },
+          "search": {
+            "ru": "распив духов Нариманов Баку",
+            "az": "niş ətir 5 ml Nərimanov Bakı"
+          },
+          "check_before_contact": {
+            "ru": "объём указан, цены за 5 и 10 мл нет",
+            "az": "həcm var, 5 və 10 ml üçün qiymət yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/niche-perfume-baku/",
+          "demo_label": {
+            "ru": "Витрина парфюмерии",
+            "az": "Ətir vitrini"
+          },
+          "cross_niche": false,
+          "price_azn": 150,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Нариманове. Покупатель выберет аромат и объём, а вам в WhatsApp придёт готовый запрос. Витрина парфюмерии https://ferid-agazade.github.io/niche-perfume-baku/ Какой аромат поставить первым?",
+            "az": "Salam! RENANDO-dan yazıram. Nərimanovda belə bir sayt təklif edirik. Alıcı ətri və həcmi seçib sifarişi WhatsApp-a göndərər. Ətir vitrini https://ferid-agazade.github.io/niche-perfume-baku/ İlk olaraq hansı ətri göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Нариманове за 150 AZN. Покупатель выберет аромат и объём, а вам в WhatsApp придёт готовый запрос. Витрина парфюмерии https://ferid-agazade.github.io/niche-perfume-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Nərimanovda biznesiniz üçün sayt 150 AZN-ə başa gəlir. Alıcı ətri və həcmi seçib sifarişi WhatsApp-a göndərər. Ətir vitrini https://ferid-agazade.github.io/niche-perfume-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 25,
+            "extra_orders": 6,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 25 AZN, сайт за 150 AZN окупится при таком числе дополнительных заказов: 6 × 25 = 150 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 25 AZN qalırsa, 6 əlavə sifariş saytın 150 AZN xərcini ödəyər (6 × 25 = 150 AZN)."
+            }
+          }
+        },
+        {
+          "id": "02-02",
+          "niche": {
+            "ru": "Спешелти-кофейня, кофе с собой",
+            "az": "Spesialti kafe, paket servis"
+          },
+          "area": {
+            "ru": "у метро «Гянджлик»",
+            "az": "Gənclik metrosunun yanında"
+          },
+          "search": {
+            "ru": "кофе с собой Гянджлик Баку",
+            "az": "specialty coffee Gənclik Bakı"
+          },
+          "check_before_contact": {
+            "ru": "меню только в сторис",
+            "az": "menyu yalnız hekayələrdədir"
+          },
+          "demo_url": "https://ferid-agazade.github.io/ember-bloom-baku/",
+          "demo_label": {
+            "ru": "Меню кофейни",
+            "az": "Kafe menyusu"
+          },
+          "cross_niche": false,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Гянджлик». Гость откроет меню и укажет в WhatsApp, к какому часу приготовить кофе. Меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Показать на примере латте?",
+            "az": "Salam! RENANDO-dan yazıram. Gənclik metrosunun yanında belə bir sayt təklif edirik. Qonaq menyudan içki seçib onu saat neçədə götürəcəyini WhatsApp-da yazar. Kafe menyusu https://ferid-agazade.github.io/ember-bloom-baku/ Latte ilə göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Гянджлик» за 60 AZN. Гость откроет меню и укажет в WhatsApp, к какому часу приготовить кофе. Меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Gənclik metrosunun yanında biznesiniz üçün sayt 60 AZN-ə başa gəlir. Qonaq menyudan içki seçib onu saat neçədə götürəcəyini WhatsApp-da yazar. Kafe menyusu https://ferid-agazade.github.io/ember-bloom-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 4,
+            "extra_orders": 15,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 4 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 15 × 4 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 4 AZN qalırsa, 15 əlavə sifariş saytın 60 AZN xərcini ödəyər (15 × 4 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "02-03",
+          "niche": {
+            "ru": "Кондитерская в розовых тонах, бенто-торты",
+            "az": "Çəhrayı üslubda şirniyyat evi, bento tortlar"
+          },
+          "area": {
+            "ru": "в Нариманове",
+            "az": "Nərimanovda"
+          },
+          "search": {
+            "ru": "розовые бенто торты Нариманов Баку",
+            "az": "çəhrayı bento tort Nərimanov Bakı"
+          },
+          "check_before_contact": {
+            "ru": "фото без размера или срока заказа",
+            "az": "şəkildə ölçü və ya sifariş müddəti yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/ember-bloom-baku/",
+          "demo_label": {
+            "ru": "Пример меню кофейни",
+            "az": "Kafe menyusu nümunəsi"
+          },
+          "cross_niche": true,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Нариманове. Клиент выберет бенто-торт и пришлёт в WhatsApp дату и надпись. Пример меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Добавим выбор начинки?",
+            "az": "Salam! RENANDO-dan yazıram. Nərimanovda belə bir sayt təklif edirik. Müştəri bento tortu seçib tarixi və tortun üzərindəki yazını WhatsApp-la göndərər. Kafe menyusu nümunəsi https://ferid-agazade.github.io/ember-bloom-baku/ İçlik seçimini də əlavə edək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Нариманове за 60 AZN. Клиент выберет бенто-торт и пришлёт в WhatsApp дату и надпись. Пример меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Nərimanovda biznesiniz üçün sayt 60 AZN-ə başa gəlir. Müştəri bento tortu seçib tarixi və tortun üzərindəki yazını WhatsApp-la göndərər. Kafe menyusu nümunəsi https://ferid-agazade.github.io/ember-bloom-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 12,
+            "extra_orders": 5,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 12 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 5 × 12 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 12 AZN qalırsa, 5 əlavə sifariş saytın 60 AZN xərcini ödəyər (5 × 12 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "02-04",
+          "niche": {
+            "ru": "Цветочная студия, розовые букеты в коробках",
+            "az": "Gül studiyası, qutuda çəhrayı güllər"
+          },
+          "area": {
+            "ru": "у метро «Гянджлик»",
+            "az": "Gənclik metrosunun yanında"
+          },
+          "search": {
+            "ru": "розовые букеты в коробке Гянджлик Баку",
+            "az": "qutuda çəhrayı gül Gənclik Bakı"
+          },
+          "check_before_contact": {
+            "ru": "есть фото, неясно, что входит в бюджет",
+            "az": "şəkil var, büdcəyə uyğun seçim aydın deyil"
+          },
+          "demo_url": "https://ferid-agazade.github.io/niche-perfume-baku/",
+          "demo_label": {
+            "ru": "Пример каталога духов",
+            "az": "Ətir kataloqu nümunəsi"
+          },
+          "cross_niche": true,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Гянджлик». Заказчик выберет букет по бюджету и отправит в WhatsApp время доставки. Пример каталога духов https://ferid-agazade.github.io/niche-perfume-baku/ Показать три размера букета?",
+            "az": "Salam! RENANDO-dan yazıram. Gənclik metrosunun yanında belə bir sayt təklif edirik. Müştəri büdcəsinə uyğun buket seçib çatdırılma vaxtını WhatsApp-da qeyd edər. Ətir kataloqu nümunəsi https://ferid-agazade.github.io/niche-perfume-baku/ Buketi üç ölçüdə göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Гянджлик» за 90 AZN. Заказчик выберет букет по бюджету и отправит в WhatsApp время доставки. Пример каталога духов https://ferid-agazade.github.io/niche-perfume-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Gənclik metrosunun yanında biznesiniz üçün sayt 90 AZN-ə başa gəlir. Müştəri büdcəsinə uyğun buket seçib çatdırılma vaxtını WhatsApp-da qeyd edər. Ətir kataloqu nümunəsi https://ferid-agazade.github.io/niche-perfume-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 18,
+            "extra_orders": 5,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 18 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 5 × 18 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 18 AZN qalırsa, 5 əlavə sifariş saytın 90 AZN xərcini ödəyər (5 × 18 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "02-05",
+          "niche": {
+            "ru": "Стоматология, первичная консультация ортодонта",
+            "az": "Stomatologiya, ilkin ortodont müayinəsi"
+          },
+          "area": {
+            "ru": "в Нариманове",
+            "az": "Nərimanovda"
+          },
+          "search": {
+            "ru": "консультация ортодонта Нариманов Баку",
+            "az": "ortodont qəbulu Nərimanov Bakı"
+          },
+          "check_before_contact": {
+            "ru": "врач указан, запись только через Direct",
+            "az": "həkim göstərilib, qeydiyyat yalnız Direct vasitəsilədir"
+          },
+          "demo_url": "https://ferid-agazade.github.io/dental-baku/",
+          "demo_label": {
+            "ru": "Пример для клиники",
+            "az": "Klinika nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Нариманове. Пациент выберет ортодонта и запросит удобное время в WhatsApp. Пример для клиники https://ferid-agazade.github.io/dental-baku/ Добавим дни приёма врача?",
+            "az": "Salam! RENANDO-dan yazıram. Nərimanovda belə bir sayt təklif edirik. Pasiyent ortodontu seçib uyğun vaxtı WhatsApp-da soruşar. Klinika nümunəsi https://ferid-agazade.github.io/dental-baku/ Həkimin qəbul günlərini də yazaq?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Нариманове за 90 AZN. Пациент выберет ортодонта и запросит удобное время в WhatsApp. Пример для клиники https://ferid-agazade.github.io/dental-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Nərimanovda biznesiniz üçün sayt 90 AZN-ə başa gəlir. Pasiyent ortodontu seçib uyğun vaxtı WhatsApp-da soruşar. Klinika nümunəsi https://ferid-agazade.github.io/dental-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 30,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 30 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 3 × 30 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 30 AZN qalırsa, 3 əlavə sifariş saytın 90 AZN xərcini ödəyər (3 × 30 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "02-06",
+          "niche": {
+            "ru": "Эстетическая косметология, уход за лицом",
+            "az": "Estetik kosmetologiya, üzə qulluq"
+          },
+          "area": {
+            "ru": "у метро «Гянджлик»",
+            "az": "Gənclik metrosunun yanında"
+          },
+          "search": {
+            "ru": "студия ухода за лицом Гянджлик Баку",
+            "az": "üzə qulluq studiyası Gənclik Bakı"
+          },
+          "check_before_contact": {
+            "ru": "нет длительности сеанса рядом с ценой",
+            "az": "qiymətin yanında seans müddəti yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/cosmetology-baku/",
+          "demo_label": {
+            "ru": "Пример для салона",
+            "az": "Salon nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Гянджлик». Клиент увидит цену и длительность ухода и напишет в WhatsApp по конкретной услуге. Пример для салона https://ferid-agazade.github.io/cosmetology-baku/ Какой уход показать первым?",
+            "az": "Salam! RENANDO-dan yazıram. Gənclik metrosunun yanında belə bir sayt təklif edirik. Müştəri qiyməti və müddəti görüb seçdiyi qulluq xidməti barədə WhatsApp-da yazar. Salon nümunəsi https://ferid-agazade.github.io/cosmetology-baku/ İlk olaraq hansı qulluq xidmətini göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Гянджлик» за 60 AZN. Клиент увидит цену и длительность ухода и напишет в WhatsApp по конкретной услуге. Пример для салона https://ferid-agazade.github.io/cosmetology-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Gənclik metrosunun yanında biznesiniz üçün sayt 60 AZN-ə başa gəlir. Müştəri qiyməti və müddəti görüb seçdiyi qulluq xidməti barədə WhatsApp-da yazar. Salon nümunəsi https://ferid-agazade.github.io/cosmetology-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 20,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 20 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 3 × 20 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 20 AZN qalırsa, 3 əlavə sifariş saytın 60 AZN xərcini ödəyər (3 × 20 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "02-07",
+          "niche": {
+            "ru": "Детейлинг, химчистка салона",
+            "az": "Deteylinq, salonun kimyəvi təmizlənməsi"
+          },
+          "area": {
+            "ru": "в Нариманове",
+            "az": "Nərimanovda"
+          },
+          "search": {
+            "ru": "химчистка салона авто Нариманов Баку",
+            "az": "avtomobil kimyəvi təmizləmə Nərimanov Bakı"
+          },
+          "check_before_contact": {
+            "ru": "в комментариях спрашивают цену для разных кузовов",
+            "az": "şərhlərdə fərqli kuzovlar üçün qiymət soruşulur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/detailing-baku/",
+          "demo_label": {
+            "ru": "Пример для детейлинга",
+            "az": "Deteylinq nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Нариманове. Водитель выберет тип кузова и запросит цену химчистки в WhatsApp. Пример для детейлинга https://ferid-agazade.github.io/detailing-baku/ Начнём с седана и кроссовера?",
+            "az": "Salam! RENANDO-dan yazıram. Nərimanovda belə bir sayt təklif edirik. Sürücü kuzov növünü seçib kimyəvi təmizləmə qiymətini WhatsApp-da soruşar. Deteylinq nümunəsi https://ferid-agazade.github.io/detailing-baku/ Sedan və krossoverlə başlayaq?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Нариманове за 90 AZN. Водитель выберет тип кузова и запросит цену химчистки в WhatsApp. Пример для детейлинга https://ferid-agazade.github.io/detailing-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Nərimanovda biznesiniz üçün sayt 90 AZN-ə başa gəlir. Sürücü kuzov növünü seçib kimyəvi təmizləmə qiymətini WhatsApp-da soruşar. Deteylinq nümunəsi https://ferid-agazade.github.io/detailing-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 45,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 45 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 2 × 45 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 45 AZN qalırsa, 2 əlavə sifariş saytın 90 AZN xərcini ödəyər (2 × 45 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "02-08",
+          "niche": {
+            "ru": "Автотюнинг, оклейка деталей плёнкой",
+            "az": "Avtotüninq, hissələrin plyonka ilə üzlənməsi"
+          },
+          "area": {
+            "ru": "у метро «Гянджлик»",
+            "az": "Gənclik metrosunun yanında"
+          },
+          "search": {
+            "ru": "оклейка авто плёнкой Гянджлик Баку",
+            "az": "avto plyonka Gənclik Bakı"
+          },
+          "check_before_contact": {
+            "ru": "показаны работы без состава пакета",
+            "az": "iş nümunələri var, paketə daxil olan hissələr yazılmayıb"
+          },
+          "demo_url": "https://ferid-agazade.github.io/tuning-baku/",
+          "demo_label": {
+            "ru": "Пример для автостудии",
+            "az": "Avtostudiya nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 150,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Гянджлик». Водитель отметит детали для оклейки и отправит список в WhatsApp. Пример для автостудии https://ferid-agazade.github.io/tuning-baku/ Показать расчёт для капота?",
+            "az": "Salam! RENANDO-dan yazıram. Gənclik metrosunun yanında belə bir sayt təklif edirik. Sürücü plyonka çəkiləcək hissələri seçib siyahını WhatsApp-a göndərər. Avtostudiya nümunəsi https://ferid-agazade.github.io/tuning-baku/ Kapot üçün hesablamanı göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Гянджлик» за 150 AZN. Водитель отметит детали для оклейки и отправит список в WhatsApp. Пример для автостудии https://ferid-agazade.github.io/tuning-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Gənclik metrosunun yanında biznesiniz üçün sayt 150 AZN-ə başa gəlir. Sürücü plyonka çəkiləcək hissələri seçib siyahını WhatsApp-a göndərər. Avtostudiya nümunəsi https://ferid-agazade.github.io/tuning-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 75,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 75 AZN, сайт за 150 AZN окупится при таком числе дополнительных заказов: 2 × 75 = 150 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 75 AZN qalırsa, 2 əlavə sifariş saytın 150 AZN xərcini ödəyər (2 × 75 = 150 AZN)."
+            }
+          }
+        },
+        {
+          "id": "02-09",
+          "niche": {
+            "ru": "Барбершоп, стрижка с оформлением бороды",
+            "az": "Bərbərxana, saç və saqqal kəsimi"
+          },
+          "area": {
+            "ru": "в Нариманове",
+            "az": "Nərimanovda"
+          },
+          "search": {
+            "ru": "барбершоп стрижка бороды Нариманов Баку",
+            "az": "saç saqqal kəsimi Nərimanov Bakı"
+          },
+          "check_before_contact": {
+            "ru": "для записи приходится уточнять адрес",
+            "az": "qeydiyyat üçün ünvanı ayrıca soruşurlar"
+          },
+          "demo_url": "https://ferid-agazade.github.io/barbershop-baku/",
+          "demo_label": {
+            "ru": "Пример для барбершопа",
+            "az": "Bərbərxana nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 30,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Нариманове. Клиент увидит адрес и одним нажатием откроет WhatsApp с запросом на стрижку. Пример для барбершопа https://ferid-agazade.github.io/barbershop-baku/ Добавим запись на стрижку с бородой?",
+            "az": "Salam! RENANDO-dan yazıram. Nərimanovda belə bir sayt təklif edirik. Müştəri ünvanı görüb bir toxunuşla WhatsApp-da saç kəsimi üçün hazır sorğunu açar. Bərbərxana nümunəsi https://ferid-agazade.github.io/barbershop-baku/ Saç və saqqal üçün birgə qeydiyyat əlavə edək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Нариманове за 30 AZN. Клиент увидит адрес и одним нажатием откроет WhatsApp с запросом на стрижку. Пример для барбершопа https://ferid-agazade.github.io/barbershop-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Nərimanovda biznesiniz üçün sayt 30 AZN-ə başa gəlir. Müştəri ünvanı görüb bir toxunuşla WhatsApp-da saç kəsimi üçün hazır sorğunu açar. Bərbərxana nümunəsi https://ferid-agazade.github.io/barbershop-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 10,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 10 AZN, сайт за 30 AZN окупится при таком числе дополнительных заказов: 3 × 10 = 30 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 10 AZN qalırsa, 3 əlavə sifariş saytın 30 AZN xərcini ödəyər (3 × 10 = 30 AZN)."
+            }
+          }
+        },
+        {
+          "id": "02-10",
+          "niche": {
+            "ru": "Реформер-пилатес, пробное занятие",
+            "az": "Reformer pilates, sınaq dərsi"
+          },
+          "area": {
+            "ru": "у метро «Гянджлик»",
+            "az": "Gənclik metrosunun yanında"
+          },
+          "search": {
+            "ru": "пробное занятие реформер Гянджлик Баку",
+            "az": "reformer sınaq dərsi Gənclik Bakı"
+          },
+          "check_before_contact": {
+            "ru": "расписание разбросано по публикациям",
+            "az": "cədvəl ayrı-ayrı paylaşımlardadır"
+          },
+          "demo_url": "https://ferid-agazade.github.io/pilates-baku/",
+          "demo_label": {
+            "ru": "Пример для пилатеса",
+            "az": "Pilates studiyası nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Гянджлик». Новичок выберет группу и уточнит в WhatsApp, есть ли место на пробное занятие. Пример для пилатеса https://ferid-agazade.github.io/pilates-baku/ Вывести утренние группы отдельно?",
+            "az": "Salam! RENANDO-dan yazıram. Gənclik metrosunun yanında belə bir sayt təklif edirik. Yeni müştəri qrupu seçib sınaq dərsində boş yer olub-olmadığını WhatsApp-da soruşar. Pilates studiyası nümunəsi https://ferid-agazade.github.io/pilates-baku/ Səhər qruplarını ayrıca göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Гянджлик» за 90 AZN. Новичок выберет группу и уточнит в WhatsApp, есть ли место на пробное занятие. Пример для пилатеса https://ferid-agazade.github.io/pilates-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Gənclik metrosunun yanında biznesiniz üçün sayt 90 AZN-ə başa gəlir. Yeni müştəri qrupu seçib sınaq dərsində boş yer olub-olmadığını WhatsApp-da soruşar. Pilates studiyası nümunəsi https://ferid-agazade.github.io/pilates-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 30,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 30 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 3 × 30 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 30 AZN qalırsa, 3 əlavə sifariş saytın 90 AZN xərcini ödəyər (3 × 30 = 90 AZN)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "zone_id": 3,
+      "name": {
+        "ru": "Белый город / Хатаи",
+        "az": "Ağ Şəhər / Xətai"
+      },
+      "slots": [
+        {
+          "id": "03-01",
+          "niche": {
+            "ru": "Нишевая парфюмерия, распив",
+            "az": "Niş ətirlər, açıq satış"
+          },
+          "area": {
+            "ru": "в Белом городе",
+            "az": "Ağ Şəhərdə"
+          },
+          "search": {
+            "ru": "распив духов Белый город Баку",
+            "az": "niş ətir 5 ml Ağ Şəhər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "объём указан, цены за 5 и 10 мл нет",
+            "az": "həcm var, 5 və 10 ml üçün qiymət yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/niche-perfume-baku/",
+          "demo_label": {
+            "ru": "Витрина парфюмерии",
+            "az": "Ətir vitrini"
+          },
+          "cross_niche": false,
+          "price_azn": 150,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Белом городе. Покупатель выберет аромат и объём, а вам в WhatsApp придёт готовый запрос. Витрина парфюмерии https://ferid-agazade.github.io/niche-perfume-baku/ Какой аромат поставить первым?",
+            "az": "Salam! RENANDO-dan yazıram. Ağ Şəhərdə belə bir sayt təklif edirik. Alıcı ətri və həcmi seçib sifarişi WhatsApp-a göndərər. Ətir vitrini https://ferid-agazade.github.io/niche-perfume-baku/ İlk olaraq hansı ətri göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Белом городе за 150 AZN. Покупатель выберет аромат и объём, а вам в WhatsApp придёт готовый запрос. Витрина парфюмерии https://ferid-agazade.github.io/niche-perfume-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Ağ Şəhərdə biznesiniz üçün sayt 150 AZN-ə başa gəlir. Alıcı ətri və həcmi seçib sifarişi WhatsApp-a göndərər. Ətir vitrini https://ferid-agazade.github.io/niche-perfume-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 25,
+            "extra_orders": 6,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 25 AZN, сайт за 150 AZN окупится при таком числе дополнительных заказов: 6 × 25 = 150 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 25 AZN qalırsa, 6 əlavə sifariş saytın 150 AZN xərcini ödəyər (6 × 25 = 150 AZN)."
+            }
+          }
+        },
+        {
+          "id": "03-02",
+          "niche": {
+            "ru": "Спешелти-кофейня, кофе с собой",
+            "az": "Spesialti kafe, paket servis"
+          },
+          "area": {
+            "ru": "у метро «Хатаи»",
+            "az": "Xətai metrosunun yanında"
+          },
+          "search": {
+            "ru": "кофе с собой Хатаи Баку",
+            "az": "specialty coffee Xətai Bakı"
+          },
+          "check_before_contact": {
+            "ru": "меню только в сторис",
+            "az": "menyu yalnız hekayələrdədir"
+          },
+          "demo_url": "https://ferid-agazade.github.io/ember-bloom-baku/",
+          "demo_label": {
+            "ru": "Меню кофейни",
+            "az": "Kafe menyusu"
+          },
+          "cross_niche": false,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Хатаи». Гость откроет меню и укажет в WhatsApp, к какому часу приготовить кофе. Меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Показать на примере латте?",
+            "az": "Salam! RENANDO-dan yazıram. Xətai metrosunun yanında belə bir sayt təklif edirik. Qonaq menyudan içki seçib onu saat neçədə götürəcəyini WhatsApp-da yazar. Kafe menyusu https://ferid-agazade.github.io/ember-bloom-baku/ Latte ilə göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Хатаи» за 60 AZN. Гость откроет меню и укажет в WhatsApp, к какому часу приготовить кофе. Меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Xətai metrosunun yanında biznesiniz üçün sayt 60 AZN-ə başa gəlir. Qonaq menyudan içki seçib onu saat neçədə götürəcəyini WhatsApp-da yazar. Kafe menyusu https://ferid-agazade.github.io/ember-bloom-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 4,
+            "extra_orders": 15,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 4 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 15 × 4 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 4 AZN qalırsa, 15 əlavə sifariş saytın 60 AZN xərcini ödəyər (15 × 4 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "03-03",
+          "niche": {
+            "ru": "Кондитерская в розовых тонах, бенто-торты",
+            "az": "Çəhrayı üslubda şirniyyat evi, bento tortlar"
+          },
+          "area": {
+            "ru": "в Белом городе",
+            "az": "Ağ Şəhərdə"
+          },
+          "search": {
+            "ru": "розовые бенто торты Белый город Баку",
+            "az": "çəhrayı bento tort Ağ Şəhər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "фото без размера или срока заказа",
+            "az": "şəkildə ölçü və ya sifariş müddəti yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/ember-bloom-baku/",
+          "demo_label": {
+            "ru": "Пример меню кофейни",
+            "az": "Kafe menyusu nümunəsi"
+          },
+          "cross_niche": true,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Белом городе. Клиент выберет бенто-торт и пришлёт в WhatsApp дату и надпись. Пример меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Добавим выбор начинки?",
+            "az": "Salam! RENANDO-dan yazıram. Ağ Şəhərdə belə bir sayt təklif edirik. Müştəri bento tortu seçib tarixi və tortun üzərindəki yazını WhatsApp-la göndərər. Kafe menyusu nümunəsi https://ferid-agazade.github.io/ember-bloom-baku/ İçlik seçimini də əlavə edək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Белом городе за 60 AZN. Клиент выберет бенто-торт и пришлёт в WhatsApp дату и надпись. Пример меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Ağ Şəhərdə biznesiniz üçün sayt 60 AZN-ə başa gəlir. Müştəri bento tortu seçib tarixi və tortun üzərindəki yazını WhatsApp-la göndərər. Kafe menyusu nümunəsi https://ferid-agazade.github.io/ember-bloom-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 12,
+            "extra_orders": 5,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 12 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 5 × 12 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 12 AZN qalırsa, 5 əlavə sifariş saytın 60 AZN xərcini ödəyər (5 × 12 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "03-04",
+          "niche": {
+            "ru": "Цветочная студия, розовые букеты в коробках",
+            "az": "Gül studiyası, qutuda çəhrayı güllər"
+          },
+          "area": {
+            "ru": "у метро «Хатаи»",
+            "az": "Xətai metrosunun yanında"
+          },
+          "search": {
+            "ru": "розовые букеты в коробке Хатаи Баку",
+            "az": "qutuda çəhrayı gül Xətai Bakı"
+          },
+          "check_before_contact": {
+            "ru": "есть фото, неясно, что входит в бюджет",
+            "az": "şəkil var, büdcəyə uyğun seçim aydın deyil"
+          },
+          "demo_url": "https://ferid-agazade.github.io/niche-perfume-baku/",
+          "demo_label": {
+            "ru": "Пример каталога духов",
+            "az": "Ətir kataloqu nümunəsi"
+          },
+          "cross_niche": true,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Хатаи». Заказчик выберет букет по бюджету и отправит в WhatsApp время доставки. Пример каталога духов https://ferid-agazade.github.io/niche-perfume-baku/ Показать три размера букета?",
+            "az": "Salam! RENANDO-dan yazıram. Xətai metrosunun yanında belə bir sayt təklif edirik. Müştəri büdcəsinə uyğun buket seçib çatdırılma vaxtını WhatsApp-da qeyd edər. Ətir kataloqu nümunəsi https://ferid-agazade.github.io/niche-perfume-baku/ Buketi üç ölçüdə göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Хатаи» за 90 AZN. Заказчик выберет букет по бюджету и отправит в WhatsApp время доставки. Пример каталога духов https://ferid-agazade.github.io/niche-perfume-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Xətai metrosunun yanında biznesiniz üçün sayt 90 AZN-ə başa gəlir. Müştəri büdcəsinə uyğun buket seçib çatdırılma vaxtını WhatsApp-da qeyd edər. Ətir kataloqu nümunəsi https://ferid-agazade.github.io/niche-perfume-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 18,
+            "extra_orders": 5,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 18 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 5 × 18 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 18 AZN qalırsa, 5 əlavə sifariş saytın 90 AZN xərcini ödəyər (5 × 18 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "03-05",
+          "niche": {
+            "ru": "Стоматология, первичная консультация ортодонта",
+            "az": "Stomatologiya, ilkin ortodont müayinəsi"
+          },
+          "area": {
+            "ru": "в Белом городе",
+            "az": "Ağ Şəhərdə"
+          },
+          "search": {
+            "ru": "консультация ортодонта Белый город Баку",
+            "az": "ortodont qəbulu Ağ Şəhər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "врач указан, запись только через Direct",
+            "az": "həkim göstərilib, qeydiyyat yalnız Direct vasitəsilədir"
+          },
+          "demo_url": "https://ferid-agazade.github.io/dental-baku/",
+          "demo_label": {
+            "ru": "Пример для клиники",
+            "az": "Klinika nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Белом городе. Пациент выберет ортодонта и запросит удобное время в WhatsApp. Пример для клиники https://ferid-agazade.github.io/dental-baku/ Добавим дни приёма врача?",
+            "az": "Salam! RENANDO-dan yazıram. Ağ Şəhərdə belə bir sayt təklif edirik. Pasiyent ortodontu seçib uyğun vaxtı WhatsApp-da soruşar. Klinika nümunəsi https://ferid-agazade.github.io/dental-baku/ Həkimin qəbul günlərini də yazaq?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Белом городе за 90 AZN. Пациент выберет ортодонта и запросит удобное время в WhatsApp. Пример для клиники https://ferid-agazade.github.io/dental-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Ağ Şəhərdə biznesiniz üçün sayt 90 AZN-ə başa gəlir. Pasiyent ortodontu seçib uyğun vaxtı WhatsApp-da soruşar. Klinika nümunəsi https://ferid-agazade.github.io/dental-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 30,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 30 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 3 × 30 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 30 AZN qalırsa, 3 əlavə sifariş saytın 90 AZN xərcini ödəyər (3 × 30 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "03-06",
+          "niche": {
+            "ru": "Эстетическая косметология, уход за лицом",
+            "az": "Estetik kosmetologiya, üzə qulluq"
+          },
+          "area": {
+            "ru": "у метро «Хатаи»",
+            "az": "Xətai metrosunun yanında"
+          },
+          "search": {
+            "ru": "студия ухода за лицом Хатаи Баку",
+            "az": "üzə qulluq studiyası Xətai Bakı"
+          },
+          "check_before_contact": {
+            "ru": "нет длительности сеанса рядом с ценой",
+            "az": "qiymətin yanında seans müddəti yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/cosmetology-baku/",
+          "demo_label": {
+            "ru": "Пример для салона",
+            "az": "Salon nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Хатаи». Клиент увидит цену и длительность ухода и напишет в WhatsApp по конкретной услуге. Пример для салона https://ferid-agazade.github.io/cosmetology-baku/ Какой уход показать первым?",
+            "az": "Salam! RENANDO-dan yazıram. Xətai metrosunun yanında belə bir sayt təklif edirik. Müştəri qiyməti və müddəti görüb seçdiyi qulluq xidməti barədə WhatsApp-da yazar. Salon nümunəsi https://ferid-agazade.github.io/cosmetology-baku/ İlk olaraq hansı qulluq xidmətini göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Хатаи» за 60 AZN. Клиент увидит цену и длительность ухода и напишет в WhatsApp по конкретной услуге. Пример для салона https://ferid-agazade.github.io/cosmetology-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Xətai metrosunun yanında biznesiniz üçün sayt 60 AZN-ə başa gəlir. Müştəri qiyməti və müddəti görüb seçdiyi qulluq xidməti barədə WhatsApp-da yazar. Salon nümunəsi https://ferid-agazade.github.io/cosmetology-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 20,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 20 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 3 × 20 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 20 AZN qalırsa, 3 əlavə sifariş saytın 60 AZN xərcini ödəyər (3 × 20 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "03-07",
+          "niche": {
+            "ru": "Детейлинг, химчистка салона",
+            "az": "Deteylinq, salonun kimyəvi təmizlənməsi"
+          },
+          "area": {
+            "ru": "в Белом городе",
+            "az": "Ağ Şəhərdə"
+          },
+          "search": {
+            "ru": "химчистка салона авто Белый город Баку",
+            "az": "avtomobil kimyəvi təmizləmə Ağ Şəhər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "в комментариях спрашивают цену для разных кузовов",
+            "az": "şərhlərdə fərqli kuzovlar üçün qiymət soruşulur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/detailing-baku/",
+          "demo_label": {
+            "ru": "Пример для детейлинга",
+            "az": "Deteylinq nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Белом городе. Водитель выберет тип кузова и запросит цену химчистки в WhatsApp. Пример для детейлинга https://ferid-agazade.github.io/detailing-baku/ Начнём с седана и кроссовера?",
+            "az": "Salam! RENANDO-dan yazıram. Ağ Şəhərdə belə bir sayt təklif edirik. Sürücü kuzov növünü seçib kimyəvi təmizləmə qiymətini WhatsApp-da soruşar. Deteylinq nümunəsi https://ferid-agazade.github.io/detailing-baku/ Sedan və krossoverlə başlayaq?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Белом городе за 90 AZN. Водитель выберет тип кузова и запросит цену химчистки в WhatsApp. Пример для детейлинга https://ferid-agazade.github.io/detailing-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Ağ Şəhərdə biznesiniz üçün sayt 90 AZN-ə başa gəlir. Sürücü kuzov növünü seçib kimyəvi təmizləmə qiymətini WhatsApp-da soruşar. Deteylinq nümunəsi https://ferid-agazade.github.io/detailing-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 45,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 45 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 2 × 45 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 45 AZN qalırsa, 2 əlavə sifariş saytın 90 AZN xərcini ödəyər (2 × 45 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "03-08",
+          "niche": {
+            "ru": "Барбершоп, стрижка с оформлением бороды",
+            "az": "Bərbərxana, saç və saqqal kəsimi"
+          },
+          "area": {
+            "ru": "у метро «Хатаи»",
+            "az": "Xətai metrosunun yanında"
+          },
+          "search": {
+            "ru": "барбершоп стрижка бороды Хатаи Баку",
+            "az": "saç saqqal kəsimi Xətai Bakı"
+          },
+          "check_before_contact": {
+            "ru": "для записи приходится уточнять адрес",
+            "az": "qeydiyyat üçün ünvanı ayrıca soruşurlar"
+          },
+          "demo_url": "https://ferid-agazade.github.io/barbershop-baku/",
+          "demo_label": {
+            "ru": "Пример для барбершопа",
+            "az": "Bərbərxana nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 30,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Хатаи». Клиент увидит адрес и одним нажатием откроет WhatsApp с запросом на стрижку. Пример для барбершопа https://ferid-agazade.github.io/barbershop-baku/ Добавим запись на стрижку с бородой?",
+            "az": "Salam! RENANDO-dan yazıram. Xətai metrosunun yanında belə bir sayt təklif edirik. Müştəri ünvanı görüb bir toxunuşla WhatsApp-da saç kəsimi üçün hazır sorğunu açar. Bərbərxana nümunəsi https://ferid-agazade.github.io/barbershop-baku/ Saç və saqqal üçün birgə qeydiyyat əlavə edək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Хатаи» за 30 AZN. Клиент увидит адрес и одним нажатием откроет WhatsApp с запросом на стрижку. Пример для барбершопа https://ferid-agazade.github.io/barbershop-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Xətai metrosunun yanında biznesiniz üçün sayt 30 AZN-ə başa gəlir. Müştəri ünvanı görüb bir toxunuşla WhatsApp-da saç kəsimi üçün hazır sorğunu açar. Bərbərxana nümunəsi https://ferid-agazade.github.io/barbershop-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 10,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 10 AZN, сайт за 30 AZN окупится при таком числе дополнительных заказов: 3 × 10 = 30 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 10 AZN qalırsa, 3 əlavə sifariş saytın 30 AZN xərcini ödəyər (3 × 10 = 30 AZN)."
+            }
+          }
+        },
+        {
+          "id": "03-09",
+          "niche": {
+            "ru": "Реформер-пилатес, пробное занятие",
+            "az": "Reformer pilates, sınaq dərsi"
+          },
+          "area": {
+            "ru": "в Белом городе",
+            "az": "Ağ Şəhərdə"
+          },
+          "search": {
+            "ru": "пробное занятие реформер Белый город Баку",
+            "az": "reformer sınaq dərsi Ağ Şəhər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "расписание разбросано по публикациям",
+            "az": "cədvəl ayrı-ayrı paylaşımlardadır"
+          },
+          "demo_url": "https://ferid-agazade.github.io/pilates-baku/",
+          "demo_label": {
+            "ru": "Пример для пилатеса",
+            "az": "Pilates studiyası nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Белом городе. Новичок выберет группу и уточнит в WhatsApp, есть ли место на пробное занятие. Пример для пилатеса https://ferid-agazade.github.io/pilates-baku/ Вывести утренние группы отдельно?",
+            "az": "Salam! RENANDO-dan yazıram. Ağ Şəhərdə belə bir sayt təklif edirik. Yeni müştəri qrupu seçib sınaq dərsində boş yer olub-olmadığını WhatsApp-da soruşar. Pilates studiyası nümunəsi https://ferid-agazade.github.io/pilates-baku/ Səhər qruplarını ayrıca göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Белом городе за 90 AZN. Новичок выберет группу и уточнит в WhatsApp, есть ли место на пробное занятие. Пример для пилатеса https://ferid-agazade.github.io/pilates-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Ağ Şəhərdə biznesiniz üçün sayt 90 AZN-ə başa gəlir. Yeni müştəri qrupu seçib sınaq dərsində boş yer olub-olmadığını WhatsApp-da soruşar. Pilates studiyası nümunəsi https://ferid-agazade.github.io/pilates-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 30,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 30 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 3 × 30 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 30 AZN qalırsa, 3 əlavə sifariş saytın 90 AZN xərcini ödəyər (3 × 30 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "03-10",
+          "niche": {
+            "ru": "Выездной кейтеринг, кофе-брейки для офисов",
+            "az": "Səyyar keyterinq, ofislər üçün kofe fasiləsi"
+          },
+          "area": {
+            "ru": "у метро «Хатаи»",
+            "az": "Xətai metrosunun yanında"
+          },
+          "search": {
+            "ru": "кейтеринг кофе-брейк Хатаи Баку",
+            "az": "ofis üçün keyterinq Xətai Bakı"
+          },
+          "check_before_contact": {
+            "ru": "цена дана на человека без расчёта на группу",
+            "az": "adambaşına qiymət var, qrup üzrə hesab yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/catering-baku/",
+          "demo_label": {
+            "ru": "Пример кейтеринга",
+            "az": "Keyterinq nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Хатаи». Заказчик укажет число гостей, увидит сумму и отправит дату в WhatsApp. Пример кейтеринга https://ferid-agazade.github.io/catering-baku/ Показать расчёт на 20 гостей?",
+            "az": "Salam! RENANDO-dan yazıram. Xətai metrosunun yanında belə bir sayt təklif edirik. Sifarişçi qonaq sayını daxil edib məbləği görər və tarixi WhatsApp-la göndərər. Keyterinq nümunəsi https://ferid-agazade.github.io/catering-baku/ 20 nəfər üçün hesablamanı göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Хатаи» за 90 AZN. Заказчик укажет число гостей, увидит сумму и отправит дату в WhatsApp. Пример кейтеринга https://ferid-agazade.github.io/catering-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Xətai metrosunun yanında biznesiniz üçün sayt 90 AZN-ə başa gəlir. Sifarişçi qonaq sayını daxil edib məbləği görər və tarixi WhatsApp-la göndərər. Keyterinq nümunəsi https://ferid-agazade.github.io/catering-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 50,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 50 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 2 × 50 = 100 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 50 AZN qalırsa, 2 əlavə sifariş saytın 90 AZN xərcini ödəyər (2 × 50 = 100 AZN)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "zone_id": 4,
+      "name": {
+        "ru": "Ясамал / Эльмляр",
+        "az": "Yasamal / Elmlər"
+      },
+      "slots": [
+        {
+          "id": "04-01",
+          "niche": {
+            "ru": "Нишевая парфюмерия, распив",
+            "az": "Niş ətirlər, açıq satış"
+          },
+          "area": {
+            "ru": "в Ясамале",
+            "az": "Yasamalda"
+          },
+          "search": {
+            "ru": "распив духов Ясамал Баку",
+            "az": "niş ətir 5 ml Yasamal Bakı"
+          },
+          "check_before_contact": {
+            "ru": "объём указан, цены за 5 и 10 мл нет",
+            "az": "həcm var, 5 və 10 ml üçün qiymət yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/niche-perfume-baku/",
+          "demo_label": {
+            "ru": "Витрина парфюмерии",
+            "az": "Ətir vitrini"
+          },
+          "cross_niche": false,
+          "price_azn": 150,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Ясамале. Покупатель выберет аромат и объём, а вам в WhatsApp придёт готовый запрос. Витрина парфюмерии https://ferid-agazade.github.io/niche-perfume-baku/ Какой аромат поставить первым?",
+            "az": "Salam! RENANDO-dan yazıram. Yasamalda belə bir sayt təklif edirik. Alıcı ətri və həcmi seçib sifarişi WhatsApp-a göndərər. Ətir vitrini https://ferid-agazade.github.io/niche-perfume-baku/ İlk olaraq hansı ətri göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Ясамале за 150 AZN. Покупатель выберет аромат и объём, а вам в WhatsApp придёт готовый запрос. Витрина парфюмерии https://ferid-agazade.github.io/niche-perfume-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Yasamalda biznesiniz üçün sayt 150 AZN-ə başa gəlir. Alıcı ətri və həcmi seçib sifarişi WhatsApp-a göndərər. Ətir vitrini https://ferid-agazade.github.io/niche-perfume-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 25,
+            "extra_orders": 6,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 25 AZN, сайт за 150 AZN окупится при таком числе дополнительных заказов: 6 × 25 = 150 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 25 AZN qalırsa, 6 əlavə sifariş saytın 150 AZN xərcini ödəyər (6 × 25 = 150 AZN)."
+            }
+          }
+        },
+        {
+          "id": "04-02",
+          "niche": {
+            "ru": "Спешелти-кофейня, кофе с собой",
+            "az": "Spesialti kafe, paket servis"
+          },
+          "area": {
+            "ru": "у метро «Эльмляр»",
+            "az": "Elmlər metrosunun yanında"
+          },
+          "search": {
+            "ru": "кофе с собой Эльмляр Баку",
+            "az": "specialty coffee Elmlər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "меню только в сторис",
+            "az": "menyu yalnız hekayələrdədir"
+          },
+          "demo_url": "https://ferid-agazade.github.io/ember-bloom-baku/",
+          "demo_label": {
+            "ru": "Меню кофейни",
+            "az": "Kafe menyusu"
+          },
+          "cross_niche": false,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Эльмляр». Гость откроет меню и укажет в WhatsApp, к какому часу приготовить кофе. Меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Показать на примере латте?",
+            "az": "Salam! RENANDO-dan yazıram. Elmlər metrosunun yanında belə bir sayt təklif edirik. Qonaq menyudan içki seçib onu saat neçədə götürəcəyini WhatsApp-da yazar. Kafe menyusu https://ferid-agazade.github.io/ember-bloom-baku/ Latte ilə göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Эльмляр» за 60 AZN. Гость откроет меню и укажет в WhatsApp, к какому часу приготовить кофе. Меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Elmlər metrosunun yanında biznesiniz üçün sayt 60 AZN-ə başa gəlir. Qonaq menyudan içki seçib onu saat neçədə götürəcəyini WhatsApp-da yazar. Kafe menyusu https://ferid-agazade.github.io/ember-bloom-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 4,
+            "extra_orders": 15,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 4 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 15 × 4 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 4 AZN qalırsa, 15 əlavə sifariş saytın 60 AZN xərcini ödəyər (15 × 4 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "04-03",
+          "niche": {
+            "ru": "Кондитерская в розовых тонах, бенто-торты",
+            "az": "Çəhrayı üslubda şirniyyat evi, bento tortlar"
+          },
+          "area": {
+            "ru": "в Ясамале",
+            "az": "Yasamalda"
+          },
+          "search": {
+            "ru": "розовые бенто торты Ясамал Баку",
+            "az": "çəhrayı bento tort Yasamal Bakı"
+          },
+          "check_before_contact": {
+            "ru": "фото без размера или срока заказа",
+            "az": "şəkildə ölçü və ya sifariş müddəti yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/ember-bloom-baku/",
+          "demo_label": {
+            "ru": "Пример меню кофейни",
+            "az": "Kafe menyusu nümunəsi"
+          },
+          "cross_niche": true,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Ясамале. Клиент выберет бенто-торт и пришлёт в WhatsApp дату и надпись. Пример меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Добавим выбор начинки?",
+            "az": "Salam! RENANDO-dan yazıram. Yasamalda belə bir sayt təklif edirik. Müştəri bento tortu seçib tarixi və tortun üzərindəki yazını WhatsApp-la göndərər. Kafe menyusu nümunəsi https://ferid-agazade.github.io/ember-bloom-baku/ İçlik seçimini də əlavə edək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Ясамале за 60 AZN. Клиент выберет бенто-торт и пришлёт в WhatsApp дату и надпись. Пример меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Yasamalda biznesiniz üçün sayt 60 AZN-ə başa gəlir. Müştəri bento tortu seçib tarixi və tortun üzərindəki yazını WhatsApp-la göndərər. Kafe menyusu nümunəsi https://ferid-agazade.github.io/ember-bloom-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 12,
+            "extra_orders": 5,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 12 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 5 × 12 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 12 AZN qalırsa, 5 əlavə sifariş saytın 60 AZN xərcini ödəyər (5 × 12 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "04-04",
+          "niche": {
+            "ru": "Стоматология, первичная консультация ортодонта",
+            "az": "Stomatologiya, ilkin ortodont müayinəsi"
+          },
+          "area": {
+            "ru": "у метро «Эльмляр»",
+            "az": "Elmlər metrosunun yanında"
+          },
+          "search": {
+            "ru": "консультация ортодонта Эльмляр Баку",
+            "az": "ortodont qəbulu Elmlər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "врач указан, запись только через Direct",
+            "az": "həkim göstərilib, qeydiyyat yalnız Direct vasitəsilədir"
+          },
+          "demo_url": "https://ferid-agazade.github.io/dental-baku/",
+          "demo_label": {
+            "ru": "Пример для клиники",
+            "az": "Klinika nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Эльмляр». Пациент выберет ортодонта и запросит удобное время в WhatsApp. Пример для клиники https://ferid-agazade.github.io/dental-baku/ Добавим дни приёма врача?",
+            "az": "Salam! RENANDO-dan yazıram. Elmlər metrosunun yanında belə bir sayt təklif edirik. Pasiyent ortodontu seçib uyğun vaxtı WhatsApp-da soruşar. Klinika nümunəsi https://ferid-agazade.github.io/dental-baku/ Həkimin qəbul günlərini də yazaq?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Эльмляр» за 90 AZN. Пациент выберет ортодонта и запросит удобное время в WhatsApp. Пример для клиники https://ferid-agazade.github.io/dental-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Elmlər metrosunun yanında biznesiniz üçün sayt 90 AZN-ə başa gəlir. Pasiyent ortodontu seçib uyğun vaxtı WhatsApp-da soruşar. Klinika nümunəsi https://ferid-agazade.github.io/dental-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 30,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 30 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 3 × 30 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 30 AZN qalırsa, 3 əlavə sifariş saytın 90 AZN xərcini ödəyər (3 × 30 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "04-05",
+          "niche": {
+            "ru": "Эстетическая косметология, уход за лицом",
+            "az": "Estetik kosmetologiya, üzə qulluq"
+          },
+          "area": {
+            "ru": "в Ясамале",
+            "az": "Yasamalda"
+          },
+          "search": {
+            "ru": "студия ухода за лицом Ясамал Баку",
+            "az": "üzə qulluq studiyası Yasamal Bakı"
+          },
+          "check_before_contact": {
+            "ru": "нет длительности сеанса рядом с ценой",
+            "az": "qiymətin yanında seans müddəti yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/cosmetology-baku/",
+          "demo_label": {
+            "ru": "Пример для салона",
+            "az": "Salon nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Ясамале. Клиент увидит цену и длительность ухода и напишет в WhatsApp по конкретной услуге. Пример для салона https://ferid-agazade.github.io/cosmetology-baku/ Какой уход показать первым?",
+            "az": "Salam! RENANDO-dan yazıram. Yasamalda belə bir sayt təklif edirik. Müştəri qiyməti və müddəti görüb seçdiyi qulluq xidməti barədə WhatsApp-da yazar. Salon nümunəsi https://ferid-agazade.github.io/cosmetology-baku/ İlk olaraq hansı qulluq xidmətini göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Ясамале за 60 AZN. Клиент увидит цену и длительность ухода и напишет в WhatsApp по конкретной услуге. Пример для салона https://ferid-agazade.github.io/cosmetology-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Yasamalda biznesiniz üçün sayt 60 AZN-ə başa gəlir. Müştəri qiyməti və müddəti görüb seçdiyi qulluq xidməti barədə WhatsApp-da yazar. Salon nümunəsi https://ferid-agazade.github.io/cosmetology-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 20,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 20 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 3 × 20 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 20 AZN qalırsa, 3 əlavə sifariş saytın 60 AZN xərcini ödəyər (3 × 20 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "04-06",
+          "niche": {
+            "ru": "Детейлинг, химчистка салона",
+            "az": "Deteylinq, salonun kimyəvi təmizlənməsi"
+          },
+          "area": {
+            "ru": "у метро «Эльмляр»",
+            "az": "Elmlər metrosunun yanında"
+          },
+          "search": {
+            "ru": "химчистка салона авто Эльмляр Баку",
+            "az": "avtomobil kimyəvi təmizləmə Elmlər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "в комментариях спрашивают цену для разных кузовов",
+            "az": "şərhlərdə fərqli kuzovlar üçün qiymət soruşulur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/detailing-baku/",
+          "demo_label": {
+            "ru": "Пример для детейлинга",
+            "az": "Deteylinq nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Эльмляр». Водитель выберет тип кузова и запросит цену химчистки в WhatsApp. Пример для детейлинга https://ferid-agazade.github.io/detailing-baku/ Начнём с седана и кроссовера?",
+            "az": "Salam! RENANDO-dan yazıram. Elmlər metrosunun yanında belə bir sayt təklif edirik. Sürücü kuzov növünü seçib kimyəvi təmizləmə qiymətini WhatsApp-da soruşar. Deteylinq nümunəsi https://ferid-agazade.github.io/detailing-baku/ Sedan və krossoverlə başlayaq?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Эльмляр» за 90 AZN. Водитель выберет тип кузова и запросит цену химчистки в WhatsApp. Пример для детейлинга https://ferid-agazade.github.io/detailing-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Elmlər metrosunun yanında biznesiniz üçün sayt 90 AZN-ə başa gəlir. Sürücü kuzov növünü seçib kimyəvi təmizləmə qiymətini WhatsApp-da soruşar. Deteylinq nümunəsi https://ferid-agazade.github.io/detailing-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 45,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 45 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 2 × 45 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 45 AZN qalırsa, 2 əlavə sifariş saytın 90 AZN xərcini ödəyər (2 × 45 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "04-07",
+          "niche": {
+            "ru": "Автотюнинг, оклейка деталей плёнкой",
+            "az": "Avtotüninq, hissələrin plyonka ilə üzlənməsi"
+          },
+          "area": {
+            "ru": "в Ясамале",
+            "az": "Yasamalda"
+          },
+          "search": {
+            "ru": "оклейка авто плёнкой Ясамал Баку",
+            "az": "avto plyonka Yasamal Bakı"
+          },
+          "check_before_contact": {
+            "ru": "показаны работы без состава пакета",
+            "az": "iş nümunələri var, paketə daxil olan hissələr yazılmayıb"
+          },
+          "demo_url": "https://ferid-agazade.github.io/tuning-baku/",
+          "demo_label": {
+            "ru": "Пример для автостудии",
+            "az": "Avtostudiya nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 150,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Ясамале. Водитель отметит детали для оклейки и отправит список в WhatsApp. Пример для автостудии https://ferid-agazade.github.io/tuning-baku/ Показать расчёт для капота?",
+            "az": "Salam! RENANDO-dan yazıram. Yasamalda belə bir sayt təklif edirik. Sürücü plyonka çəkiləcək hissələri seçib siyahını WhatsApp-a göndərər. Avtostudiya nümunəsi https://ferid-agazade.github.io/tuning-baku/ Kapot üçün hesablamanı göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Ясамале за 150 AZN. Водитель отметит детали для оклейки и отправит список в WhatsApp. Пример для автостудии https://ferid-agazade.github.io/tuning-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Yasamalda biznesiniz üçün sayt 150 AZN-ə başa gəlir. Sürücü plyonka çəkiləcək hissələri seçib siyahını WhatsApp-a göndərər. Avtostudiya nümunəsi https://ferid-agazade.github.io/tuning-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 75,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 75 AZN, сайт за 150 AZN окупится при таком числе дополнительных заказов: 2 × 75 = 150 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 75 AZN qalırsa, 2 əlavə sifariş saytın 150 AZN xərcini ödəyər (2 × 75 = 150 AZN)."
+            }
+          }
+        },
+        {
+          "id": "04-08",
+          "niche": {
+            "ru": "Барбершоп, стрижка с оформлением бороды",
+            "az": "Bərbərxana, saç və saqqal kəsimi"
+          },
+          "area": {
+            "ru": "у метро «Эльмляр»",
+            "az": "Elmlər metrosunun yanında"
+          },
+          "search": {
+            "ru": "барбершоп стрижка бороды Эльмляр Баку",
+            "az": "saç saqqal kəsimi Elmlər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "для записи приходится уточнять адрес",
+            "az": "qeydiyyat üçün ünvanı ayrıca soruşurlar"
+          },
+          "demo_url": "https://ferid-agazade.github.io/barbershop-baku/",
+          "demo_label": {
+            "ru": "Пример для барбершопа",
+            "az": "Bərbərxana nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 30,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Эльмляр». Клиент увидит адрес и одним нажатием откроет WhatsApp с запросом на стрижку. Пример для барбершопа https://ferid-agazade.github.io/barbershop-baku/ Добавим запись на стрижку с бородой?",
+            "az": "Salam! RENANDO-dan yazıram. Elmlər metrosunun yanında belə bir sayt təklif edirik. Müştəri ünvanı görüb bir toxunuşla WhatsApp-da saç kəsimi üçün hazır sorğunu açar. Bərbərxana nümunəsi https://ferid-agazade.github.io/barbershop-baku/ Saç və saqqal üçün birgə qeydiyyat əlavə edək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Эльмляр» за 30 AZN. Клиент увидит адрес и одним нажатием откроет WhatsApp с запросом на стрижку. Пример для барбершопа https://ferid-agazade.github.io/barbershop-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Elmlər metrosunun yanında biznesiniz üçün sayt 30 AZN-ə başa gəlir. Müştəri ünvanı görüb bir toxunuşla WhatsApp-da saç kəsimi üçün hazır sorğunu açar. Bərbərxana nümunəsi https://ferid-agazade.github.io/barbershop-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 10,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 10 AZN, сайт за 30 AZN окупится при таком числе дополнительных заказов: 3 × 10 = 30 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 10 AZN qalırsa, 3 əlavə sifariş saytın 30 AZN xərcini ödəyər (3 × 10 = 30 AZN)."
+            }
+          }
+        },
+        {
+          "id": "04-09",
+          "niche": {
+            "ru": "Реформер-пилатес, пробное занятие",
+            "az": "Reformer pilates, sınaq dərsi"
+          },
+          "area": {
+            "ru": "в Ясамале",
+            "az": "Yasamalda"
+          },
+          "search": {
+            "ru": "пробное занятие реформер Ясамал Баку",
+            "az": "reformer sınaq dərsi Yasamal Bakı"
+          },
+          "check_before_contact": {
+            "ru": "расписание разбросано по публикациям",
+            "az": "cədvəl ayrı-ayrı paylaşımlardadır"
+          },
+          "demo_url": "https://ferid-agazade.github.io/pilates-baku/",
+          "demo_label": {
+            "ru": "Пример для пилатеса",
+            "az": "Pilates studiyası nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Ясамале. Новичок выберет группу и уточнит в WhatsApp, есть ли место на пробное занятие. Пример для пилатеса https://ferid-agazade.github.io/pilates-baku/ Вывести утренние группы отдельно?",
+            "az": "Salam! RENANDO-dan yazıram. Yasamalda belə bir sayt təklif edirik. Yeni müştəri qrupu seçib sınaq dərsində boş yer olub-olmadığını WhatsApp-da soruşar. Pilates studiyası nümunəsi https://ferid-agazade.github.io/pilates-baku/ Səhər qruplarını ayrıca göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Ясамале за 90 AZN. Новичок выберет группу и уточнит в WhatsApp, есть ли место на пробное занятие. Пример для пилатеса https://ferid-agazade.github.io/pilates-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Yasamalda biznesiniz üçün sayt 90 AZN-ə başa gəlir. Yeni müştəri qrupu seçib sınaq dərsində boş yer olub-olmadığını WhatsApp-da soruşar. Pilates studiyası nümunəsi https://ferid-agazade.github.io/pilates-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 30,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 30 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 3 × 30 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 30 AZN qalırsa, 3 əlavə sifariş saytın 90 AZN xərcini ödəyər (3 × 30 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "04-10",
+          "niche": {
+            "ru": "Выездной кейтеринг, кофе-брейки для офисов",
+            "az": "Səyyar keyterinq, ofislər üçün kofe fasiləsi"
+          },
+          "area": {
+            "ru": "у метро «Эльмляр»",
+            "az": "Elmlər metrosunun yanında"
+          },
+          "search": {
+            "ru": "кейтеринг кофе-брейк Эльмляр Баку",
+            "az": "ofis üçün keyterinq Elmlər Bakı"
+          },
+          "check_before_contact": {
+            "ru": "цена дана на человека без расчёта на группу",
+            "az": "adambaşına qiymət var, qrup üzrə hesab yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/catering-baku/",
+          "demo_label": {
+            "ru": "Пример кейтеринга",
+            "az": "Keyterinq nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Эльмляр». Заказчик укажет число гостей, увидит сумму и отправит дату в WhatsApp. Пример кейтеринга https://ferid-agazade.github.io/catering-baku/ Показать расчёт на 20 гостей?",
+            "az": "Salam! RENANDO-dan yazıram. Elmlər metrosunun yanında belə bir sayt təklif edirik. Sifarişçi qonaq sayını daxil edib məbləği görər və tarixi WhatsApp-la göndərər. Keyterinq nümunəsi https://ferid-agazade.github.io/catering-baku/ 20 nəfər üçün hesablamanı göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Эльмляр» за 90 AZN. Заказчик укажет число гостей, увидит сумму и отправит дату в WhatsApp. Пример кейтеринга https://ferid-agazade.github.io/catering-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Elmlər metrosunun yanında biznesiniz üçün sayt 90 AZN-ə başa gəlir. Sifarişçi qonaq sayını daxil edib məbləği görər və tarixi WhatsApp-la göndərər. Keyterinq nümunəsi https://ferid-agazade.github.io/catering-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 50,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 50 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 2 × 50 = 100 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 50 AZN qalırsa, 2 əlavə sifariş saytın 90 AZN xərcini ödəyər (2 × 50 = 100 AZN)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "zone_id": 5,
+      "name": {
+        "ru": "Сабаил / Бадамдар",
+        "az": "Səbail / Badamdar"
+      },
+      "slots": [
+        {
+          "id": "05-01",
+          "niche": {
+            "ru": "Нишевая парфюмерия, распив",
+            "az": "Niş ətirlər, açıq satış"
+          },
+          "area": {
+            "ru": "в Сабаиле",
+            "az": "Səbaildə"
+          },
+          "search": {
+            "ru": "распив духов Сабаил Баку",
+            "az": "niş ətir 5 ml Səbail Bakı"
+          },
+          "check_before_contact": {
+            "ru": "объём указан, цены за 5 и 10 мл нет",
+            "az": "həcm var, 5 və 10 ml üçün qiymət yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/niche-perfume-baku/",
+          "demo_label": {
+            "ru": "Витрина парфюмерии",
+            "az": "Ətir vitrini"
+          },
+          "cross_niche": false,
+          "price_azn": 150,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Сабаиле. Покупатель выберет аромат и объём, а вам в WhatsApp придёт готовый запрос. Витрина парфюмерии https://ferid-agazade.github.io/niche-perfume-baku/ Какой аромат поставить первым?",
+            "az": "Salam! RENANDO-dan yazıram. Səbaildə belə bir sayt təklif edirik. Alıcı ətri və həcmi seçib sifarişi WhatsApp-a göndərər. Ətir vitrini https://ferid-agazade.github.io/niche-perfume-baku/ İlk olaraq hansı ətri göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Сабаиле за 150 AZN. Покупатель выберет аромат и объём, а вам в WhatsApp придёт готовый запрос. Витрина парфюмерии https://ferid-agazade.github.io/niche-perfume-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Səbaildə biznesiniz üçün sayt 150 AZN-ə başa gəlir. Alıcı ətri və həcmi seçib sifarişi WhatsApp-a göndərər. Ətir vitrini https://ferid-agazade.github.io/niche-perfume-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 25,
+            "extra_orders": 6,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 25 AZN, сайт за 150 AZN окупится при таком числе дополнительных заказов: 6 × 25 = 150 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 25 AZN qalırsa, 6 əlavə sifariş saytın 150 AZN xərcini ödəyər (6 × 25 = 150 AZN)."
+            }
+          }
+        },
+        {
+          "id": "05-02",
+          "niche": {
+            "ru": "Спешелти-кофейня, кофе с собой",
+            "az": "Spesialti kafe, paket servis"
+          },
+          "area": {
+            "ru": "в Бадамдаре",
+            "az": "Badamdarda"
+          },
+          "search": {
+            "ru": "кофе с собой Бадамдар Баку",
+            "az": "specialty coffee Badamdar Bakı"
+          },
+          "check_before_contact": {
+            "ru": "меню только в сторис",
+            "az": "menyu yalnız hekayələrdədir"
+          },
+          "demo_url": "https://ferid-agazade.github.io/ember-bloom-baku/",
+          "demo_label": {
+            "ru": "Меню кофейни",
+            "az": "Kafe menyusu"
+          },
+          "cross_niche": false,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Бадамдаре. Гость откроет меню и укажет в WhatsApp, к какому часу приготовить кофе. Меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Показать на примере латте?",
+            "az": "Salam! RENANDO-dan yazıram. Badamdarda belə bir sayt təklif edirik. Qonaq menyudan içki seçib onu saat neçədə götürəcəyini WhatsApp-da yazar. Kafe menyusu https://ferid-agazade.github.io/ember-bloom-baku/ Latte ilə göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Бадамдаре за 60 AZN. Гость откроет меню и укажет в WhatsApp, к какому часу приготовить кофе. Меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Badamdarda biznesiniz üçün sayt 60 AZN-ə başa gəlir. Qonaq menyudan içki seçib onu saat neçədə götürəcəyini WhatsApp-da yazar. Kafe menyusu https://ferid-agazade.github.io/ember-bloom-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 4,
+            "extra_orders": 15,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 4 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 15 × 4 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 4 AZN qalırsa, 15 əlavə sifariş saytın 60 AZN xərcini ödəyər (15 × 4 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "05-03",
+          "niche": {
+            "ru": "Цветочная студия, розовые букеты в коробках",
+            "az": "Gül studiyası, qutuda çəhrayı güllər"
+          },
+          "area": {
+            "ru": "в Сабаиле",
+            "az": "Səbaildə"
+          },
+          "search": {
+            "ru": "розовые букеты в коробке Сабаил Баку",
+            "az": "qutuda çəhrayı gül Səbail Bakı"
+          },
+          "check_before_contact": {
+            "ru": "есть фото, неясно, что входит в бюджет",
+            "az": "şəkil var, büdcəyə uyğun seçim aydın deyil"
+          },
+          "demo_url": "https://ferid-agazade.github.io/niche-perfume-baku/",
+          "demo_label": {
+            "ru": "Пример каталога духов",
+            "az": "Ətir kataloqu nümunəsi"
+          },
+          "cross_niche": true,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Сабаиле. Заказчик выберет букет по бюджету и отправит в WhatsApp время доставки. Пример каталога духов https://ferid-agazade.github.io/niche-perfume-baku/ Показать три размера букета?",
+            "az": "Salam! RENANDO-dan yazıram. Səbaildə belə bir sayt təklif edirik. Müştəri büdcəsinə uyğun buket seçib çatdırılma vaxtını WhatsApp-da qeyd edər. Ətir kataloqu nümunəsi https://ferid-agazade.github.io/niche-perfume-baku/ Buketi üç ölçüdə göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Сабаиле за 90 AZN. Заказчик выберет букет по бюджету и отправит в WhatsApp время доставки. Пример каталога духов https://ferid-agazade.github.io/niche-perfume-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Səbaildə biznesiniz üçün sayt 90 AZN-ə başa gəlir. Müştəri büdcəsinə uyğun buket seçib çatdırılma vaxtını WhatsApp-da qeyd edər. Ətir kataloqu nümunəsi https://ferid-agazade.github.io/niche-perfume-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 18,
+            "extra_orders": 5,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 18 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 5 × 18 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 18 AZN qalırsa, 5 əlavə sifariş saytın 90 AZN xərcini ödəyər (5 × 18 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "05-04",
+          "niche": {
+            "ru": "Стоматология, первичная консультация ортодонта",
+            "az": "Stomatologiya, ilkin ortodont müayinəsi"
+          },
+          "area": {
+            "ru": "в Бадамдаре",
+            "az": "Badamdarda"
+          },
+          "search": {
+            "ru": "консультация ортодонта Бадамдар Баку",
+            "az": "ortodont qəbulu Badamdar Bakı"
+          },
+          "check_before_contact": {
+            "ru": "врач указан, запись только через Direct",
+            "az": "həkim göstərilib, qeydiyyat yalnız Direct vasitəsilədir"
+          },
+          "demo_url": "https://ferid-agazade.github.io/dental-baku/",
+          "demo_label": {
+            "ru": "Пример для клиники",
+            "az": "Klinika nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Бадамдаре. Пациент выберет ортодонта и запросит удобное время в WhatsApp. Пример для клиники https://ferid-agazade.github.io/dental-baku/ Добавим дни приёма врача?",
+            "az": "Salam! RENANDO-dan yazıram. Badamdarda belə bir sayt təklif edirik. Pasiyent ortodontu seçib uyğun vaxtı WhatsApp-da soruşar. Klinika nümunəsi https://ferid-agazade.github.io/dental-baku/ Həkimin qəbul günlərini də yazaq?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Бадамдаре за 90 AZN. Пациент выберет ортодонта и запросит удобное время в WhatsApp. Пример для клиники https://ferid-agazade.github.io/dental-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Badamdarda biznesiniz üçün sayt 90 AZN-ə başa gəlir. Pasiyent ortodontu seçib uyğun vaxtı WhatsApp-da soruşar. Klinika nümunəsi https://ferid-agazade.github.io/dental-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 30,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 30 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 3 × 30 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 30 AZN qalırsa, 3 əlavə sifariş saytın 90 AZN xərcini ödəyər (3 × 30 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "05-05",
+          "niche": {
+            "ru": "Эстетическая косметология, уход за лицом",
+            "az": "Estetik kosmetologiya, üzə qulluq"
+          },
+          "area": {
+            "ru": "в Сабаиле",
+            "az": "Səbaildə"
+          },
+          "search": {
+            "ru": "студия ухода за лицом Сабаил Баку",
+            "az": "üzə qulluq studiyası Səbail Bakı"
+          },
+          "check_before_contact": {
+            "ru": "нет длительности сеанса рядом с ценой",
+            "az": "qiymətin yanında seans müddəti yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/cosmetology-baku/",
+          "demo_label": {
+            "ru": "Пример для салона",
+            "az": "Salon nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Сабаиле. Клиент увидит цену и длительность ухода и напишет в WhatsApp по конкретной услуге. Пример для салона https://ferid-agazade.github.io/cosmetology-baku/ Какой уход показать первым?",
+            "az": "Salam! RENANDO-dan yazıram. Səbaildə belə bir sayt təklif edirik. Müştəri qiyməti və müddəti görüb seçdiyi qulluq xidməti barədə WhatsApp-da yazar. Salon nümunəsi https://ferid-agazade.github.io/cosmetology-baku/ İlk olaraq hansı qulluq xidmətini göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Сабаиле за 60 AZN. Клиент увидит цену и длительность ухода и напишет в WhatsApp по конкретной услуге. Пример для салона https://ferid-agazade.github.io/cosmetology-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Səbaildə biznesiniz üçün sayt 60 AZN-ə başa gəlir. Müştəri qiyməti və müddəti görüb seçdiyi qulluq xidməti barədə WhatsApp-da yazar. Salon nümunəsi https://ferid-agazade.github.io/cosmetology-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 20,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 20 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 3 × 20 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 20 AZN qalırsa, 3 əlavə sifariş saytın 60 AZN xərcini ödəyər (3 × 20 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "05-06",
+          "niche": {
+            "ru": "Детейлинг, химчистка салона",
+            "az": "Deteylinq, salonun kimyəvi təmizlənməsi"
+          },
+          "area": {
+            "ru": "в Бадамдаре",
+            "az": "Badamdarda"
+          },
+          "search": {
+            "ru": "химчистка салона авто Бадамдар Баку",
+            "az": "avtomobil kimyəvi təmizləmə Badamdar Bakı"
+          },
+          "check_before_contact": {
+            "ru": "в комментариях спрашивают цену для разных кузовов",
+            "az": "şərhlərdə fərqli kuzovlar üçün qiymət soruşulur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/detailing-baku/",
+          "demo_label": {
+            "ru": "Пример для детейлинга",
+            "az": "Deteylinq nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Бадамдаре. Водитель выберет тип кузова и запросит цену химчистки в WhatsApp. Пример для детейлинга https://ferid-agazade.github.io/detailing-baku/ Начнём с седана и кроссовера?",
+            "az": "Salam! RENANDO-dan yazıram. Badamdarda belə bir sayt təklif edirik. Sürücü kuzov növünü seçib kimyəvi təmizləmə qiymətini WhatsApp-da soruşar. Deteylinq nümunəsi https://ferid-agazade.github.io/detailing-baku/ Sedan və krossoverlə başlayaq?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Бадамдаре за 90 AZN. Водитель выберет тип кузова и запросит цену химчистки в WhatsApp. Пример для детейлинга https://ferid-agazade.github.io/detailing-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Badamdarda biznesiniz üçün sayt 90 AZN-ə başa gəlir. Sürücü kuzov növünü seçib kimyəvi təmizləmə qiymətini WhatsApp-da soruşar. Deteylinq nümunəsi https://ferid-agazade.github.io/detailing-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 45,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 45 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 2 × 45 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 45 AZN qalırsa, 2 əlavə sifariş saytın 90 AZN xərcini ödəyər (2 × 45 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "05-07",
+          "niche": {
+            "ru": "Автотюнинг, оклейка деталей плёнкой",
+            "az": "Avtotüninq, hissələrin plyonka ilə üzlənməsi"
+          },
+          "area": {
+            "ru": "в Сабаиле",
+            "az": "Səbaildə"
+          },
+          "search": {
+            "ru": "оклейка авто плёнкой Сабаил Баку",
+            "az": "avto plyonka Səbail Bakı"
+          },
+          "check_before_contact": {
+            "ru": "показаны работы без состава пакета",
+            "az": "iş nümunələri var, paketə daxil olan hissələr yazılmayıb"
+          },
+          "demo_url": "https://ferid-agazade.github.io/tuning-baku/",
+          "demo_label": {
+            "ru": "Пример для автостудии",
+            "az": "Avtostudiya nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 150,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Сабаиле. Водитель отметит детали для оклейки и отправит список в WhatsApp. Пример для автостудии https://ferid-agazade.github.io/tuning-baku/ Показать расчёт для капота?",
+            "az": "Salam! RENANDO-dan yazıram. Səbaildə belə bir sayt təklif edirik. Sürücü plyonka çəkiləcək hissələri seçib siyahını WhatsApp-a göndərər. Avtostudiya nümunəsi https://ferid-agazade.github.io/tuning-baku/ Kapot üçün hesablamanı göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Сабаиле за 150 AZN. Водитель отметит детали для оклейки и отправит список в WhatsApp. Пример для автостудии https://ferid-agazade.github.io/tuning-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Səbaildə biznesiniz üçün sayt 150 AZN-ə başa gəlir. Sürücü plyonka çəkiləcək hissələri seçib siyahını WhatsApp-a göndərər. Avtostudiya nümunəsi https://ferid-agazade.github.io/tuning-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 75,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 75 AZN, сайт за 150 AZN окупится при таком числе дополнительных заказов: 2 × 75 = 150 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 75 AZN qalırsa, 2 əlavə sifariş saytın 150 AZN xərcini ödəyər (2 × 75 = 150 AZN)."
+            }
+          }
+        },
+        {
+          "id": "05-08",
+          "niche": {
+            "ru": "Барбершоп, стрижка с оформлением бороды",
+            "az": "Bərbərxana, saç və saqqal kəsimi"
+          },
+          "area": {
+            "ru": "в Бадамдаре",
+            "az": "Badamdarda"
+          },
+          "search": {
+            "ru": "барбершоп стрижка бороды Бадамдар Баку",
+            "az": "saç saqqal kəsimi Badamdar Bakı"
+          },
+          "check_before_contact": {
+            "ru": "для записи приходится уточнять адрес",
+            "az": "qeydiyyat üçün ünvanı ayrıca soruşurlar"
+          },
+          "demo_url": "https://ferid-agazade.github.io/barbershop-baku/",
+          "demo_label": {
+            "ru": "Пример для барбершопа",
+            "az": "Bərbərxana nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 30,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Бадамдаре. Клиент увидит адрес и одним нажатием откроет WhatsApp с запросом на стрижку. Пример для барбершопа https://ferid-agazade.github.io/barbershop-baku/ Добавим запись на стрижку с бородой?",
+            "az": "Salam! RENANDO-dan yazıram. Badamdarda belə bir sayt təklif edirik. Müştəri ünvanı görüb bir toxunuşla WhatsApp-da saç kəsimi üçün hazır sorğunu açar. Bərbərxana nümunəsi https://ferid-agazade.github.io/barbershop-baku/ Saç və saqqal üçün birgə qeydiyyat əlavə edək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Бадамдаре за 30 AZN. Клиент увидит адрес и одним нажатием откроет WhatsApp с запросом на стрижку. Пример для барбершопа https://ferid-agazade.github.io/barbershop-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Badamdarda biznesiniz üçün sayt 30 AZN-ə başa gəlir. Müştəri ünvanı görüb bir toxunuşla WhatsApp-da saç kəsimi üçün hazır sorğunu açar. Bərbərxana nümunəsi https://ferid-agazade.github.io/barbershop-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 10,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 10 AZN, сайт за 30 AZN окупится при таком числе дополнительных заказов: 3 × 10 = 30 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 10 AZN qalırsa, 3 əlavə sifariş saytın 30 AZN xərcini ödəyər (3 × 10 = 30 AZN)."
+            }
+          }
+        },
+        {
+          "id": "05-09",
+          "niche": {
+            "ru": "Реформер-пилатес, пробное занятие",
+            "az": "Reformer pilates, sınaq dərsi"
+          },
+          "area": {
+            "ru": "в Сабаиле",
+            "az": "Səbaildə"
+          },
+          "search": {
+            "ru": "пробное занятие реформер Сабаил Баку",
+            "az": "reformer sınaq dərsi Səbail Bakı"
+          },
+          "check_before_contact": {
+            "ru": "расписание разбросано по публикациям",
+            "az": "cədvəl ayrı-ayrı paylaşımlardadır"
+          },
+          "demo_url": "https://ferid-agazade.github.io/pilates-baku/",
+          "demo_label": {
+            "ru": "Пример для пилатеса",
+            "az": "Pilates studiyası nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Сабаиле. Новичок выберет группу и уточнит в WhatsApp, есть ли место на пробное занятие. Пример для пилатеса https://ferid-agazade.github.io/pilates-baku/ Вывести утренние группы отдельно?",
+            "az": "Salam! RENANDO-dan yazıram. Səbaildə belə bir sayt təklif edirik. Yeni müştəri qrupu seçib sınaq dərsində boş yer olub-olmadığını WhatsApp-da soruşar. Pilates studiyası nümunəsi https://ferid-agazade.github.io/pilates-baku/ Səhər qruplarını ayrıca göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Сабаиле за 90 AZN. Новичок выберет группу и уточнит в WhatsApp, есть ли место на пробное занятие. Пример для пилатеса https://ferid-agazade.github.io/pilates-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Səbaildə biznesiniz üçün sayt 90 AZN-ə başa gəlir. Yeni müştəri qrupu seçib sınaq dərsində boş yer olub-olmadığını WhatsApp-da soruşar. Pilates studiyası nümunəsi https://ferid-agazade.github.io/pilates-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 30,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 30 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 3 × 30 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 30 AZN qalırsa, 3 əlavə sifariş saytın 90 AZN xərcini ödəyər (3 × 30 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "05-10",
+          "niche": {
+            "ru": "Выездной кейтеринг, кофе-брейки для офисов",
+            "az": "Səyyar keyterinq, ofislər üçün kofe fasiləsi"
+          },
+          "area": {
+            "ru": "в Бадамдаре",
+            "az": "Badamdarda"
+          },
+          "search": {
+            "ru": "кейтеринг кофе-брейк Бадамдар Баку",
+            "az": "ofis üçün keyterinq Badamdar Bakı"
+          },
+          "check_before_contact": {
+            "ru": "цена дана на человека без расчёта на группу",
+            "az": "adambaşına qiymət var, qrup üzrə hesab yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/catering-baku/",
+          "demo_label": {
+            "ru": "Пример кейтеринга",
+            "az": "Keyterinq nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Бадамдаре. Заказчик укажет число гостей, увидит сумму и отправит дату в WhatsApp. Пример кейтеринга https://ferid-agazade.github.io/catering-baku/ Показать расчёт на 20 гостей?",
+            "az": "Salam! RENANDO-dan yazıram. Badamdarda belə bir sayt təklif edirik. Sifarişçi qonaq sayını daxil edib məbləği görər və tarixi WhatsApp-la göndərər. Keyterinq nümunəsi https://ferid-agazade.github.io/catering-baku/ 20 nəfər üçün hesablamanı göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Бадамдаре за 90 AZN. Заказчик укажет число гостей, увидит сумму и отправит дату в WhatsApp. Пример кейтеринга https://ferid-agazade.github.io/catering-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Badamdarda biznesiniz üçün sayt 90 AZN-ə başa gəlir. Sifarişçi qonaq sayını daxil edib məbləği görər və tarixi WhatsApp-la göndərər. Keyterinq nümunəsi https://ferid-agazade.github.io/catering-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 50,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 50 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 2 × 50 = 100 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 50 AZN qalırsa, 2 əlavə sifariş saytın 90 AZN xərcini ödəyər (2 × 50 = 100 AZN)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "zone_id": 6,
+      "name": {
+        "ru": "Сураханы / Халглар / Ахмедлы",
+        "az": "Suraxanı / Xalqlar / Əhmədli"
+      },
+      "slots": [
+        {
+          "id": "06-01",
+          "niche": {
+            "ru": "Спешелти-кофейня, кофе с собой",
+            "az": "Spesialti kafe, paket servis"
+          },
+          "area": {
+            "ru": "в Сураханах",
+            "az": "Suraxanıda"
+          },
+          "search": {
+            "ru": "кофе с собой Сураханы Баку",
+            "az": "specialty coffee Suraxanı Bakı"
+          },
+          "check_before_contact": {
+            "ru": "меню только в сторис",
+            "az": "menyu yalnız hekayələrdədir"
+          },
+          "demo_url": "https://ferid-agazade.github.io/ember-bloom-baku/",
+          "demo_label": {
+            "ru": "Меню кофейни",
+            "az": "Kafe menyusu"
+          },
+          "cross_niche": false,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Сураханах. Гость откроет меню и укажет в WhatsApp, к какому часу приготовить кофе. Меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Показать на примере латте?",
+            "az": "Salam! RENANDO-dan yazıram. Suraxanıda belə bir sayt təklif edirik. Qonaq menyudan içki seçib onu saat neçədə götürəcəyini WhatsApp-da yazar. Kafe menyusu https://ferid-agazade.github.io/ember-bloom-baku/ Latte ilə göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Сураханах за 60 AZN. Гость откроет меню и укажет в WhatsApp, к какому часу приготовить кофе. Меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Suraxanıda biznesiniz üçün sayt 60 AZN-ə başa gəlir. Qonaq menyudan içki seçib onu saat neçədə götürəcəyini WhatsApp-da yazar. Kafe menyusu https://ferid-agazade.github.io/ember-bloom-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 4,
+            "extra_orders": 15,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 4 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 15 × 4 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 4 AZN qalırsa, 15 əlavə sifariş saytın 60 AZN xərcini ödəyər (15 × 4 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "06-02",
+          "niche": {
+            "ru": "Кондитерская в розовых тонах, бенто-торты",
+            "az": "Çəhrayı üslubda şirniyyat evi, bento tortlar"
+          },
+          "area": {
+            "ru": "у метро «Халглар Достлугу»",
+            "az": "Xalqlar Dostluğu metrosunun yanında"
+          },
+          "search": {
+            "ru": "розовые бенто торты Халглар Баку",
+            "az": "çəhrayı bento tort Xalqlar Bakı"
+          },
+          "check_before_contact": {
+            "ru": "фото без размера или срока заказа",
+            "az": "şəkildə ölçü və ya sifariş müddəti yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/ember-bloom-baku/",
+          "demo_label": {
+            "ru": "Пример меню кофейни",
+            "az": "Kafe menyusu nümunəsi"
+          },
+          "cross_niche": true,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Халглар Достлугу». Клиент выберет бенто-торт и пришлёт в WhatsApp дату и надпись. Пример меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Добавим выбор начинки?",
+            "az": "Salam! RENANDO-dan yazıram. Xalqlar Dostluğu metrosunun yanında belə bir sayt təklif edirik. Müştəri bento tortu seçib tarixi və tortun üzərindəki yazını WhatsApp-la göndərər. Kafe menyusu nümunəsi https://ferid-agazade.github.io/ember-bloom-baku/ İçlik seçimini də əlavə edək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Халглар Достлугу» за 60 AZN. Клиент выберет бенто-торт и пришлёт в WhatsApp дату и надпись. Пример меню кофейни https://ferid-agazade.github.io/ember-bloom-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Xalqlar Dostluğu metrosunun yanında biznesiniz üçün sayt 60 AZN-ə başa gəlir. Müştəri bento tortu seçib tarixi və tortun üzərindəki yazını WhatsApp-la göndərər. Kafe menyusu nümunəsi https://ferid-agazade.github.io/ember-bloom-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 12,
+            "extra_orders": 5,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 12 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 5 × 12 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 12 AZN qalırsa, 5 əlavə sifariş saytın 60 AZN xərcini ödəyər (5 × 12 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "06-03",
+          "niche": {
+            "ru": "Цветочная студия, розовые букеты в коробках",
+            "az": "Gül studiyası, qutuda çəhrayı güllər"
+          },
+          "area": {
+            "ru": "в Ахмедлы",
+            "az": "Əhmədlidə"
+          },
+          "search": {
+            "ru": "розовые букеты в коробке Ахмедлы Баку",
+            "az": "qutuda çəhrayı gül Əhmədli Bakı"
+          },
+          "check_before_contact": {
+            "ru": "есть фото, неясно, что входит в бюджет",
+            "az": "şəkil var, büdcəyə uyğun seçim aydın deyil"
+          },
+          "demo_url": "https://ferid-agazade.github.io/niche-perfume-baku/",
+          "demo_label": {
+            "ru": "Пример каталога духов",
+            "az": "Ətir kataloqu nümunəsi"
+          },
+          "cross_niche": true,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Ахмедлы. Заказчик выберет букет по бюджету и отправит в WhatsApp время доставки. Пример каталога духов https://ferid-agazade.github.io/niche-perfume-baku/ Показать три размера букета?",
+            "az": "Salam! RENANDO-dan yazıram. Əhmədlidə belə bir sayt təklif edirik. Müştəri büdcəsinə uyğun buket seçib çatdırılma vaxtını WhatsApp-da qeyd edər. Ətir kataloqu nümunəsi https://ferid-agazade.github.io/niche-perfume-baku/ Buketi üç ölçüdə göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Ахмедлы за 90 AZN. Заказчик выберет букет по бюджету и отправит в WhatsApp время доставки. Пример каталога духов https://ferid-agazade.github.io/niche-perfume-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Əhmədlidə biznesiniz üçün sayt 90 AZN-ə başa gəlir. Müştəri büdcəsinə uyğun buket seçib çatdırılma vaxtını WhatsApp-da qeyd edər. Ətir kataloqu nümunəsi https://ferid-agazade.github.io/niche-perfume-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 18,
+            "extra_orders": 5,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 18 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 5 × 18 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 18 AZN qalırsa, 5 əlavə sifariş saytın 90 AZN xərcini ödəyər (5 × 18 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "06-04",
+          "niche": {
+            "ru": "Стоматология, первичная консультация ортодонта",
+            "az": "Stomatologiya, ilkin ortodont müayinəsi"
+          },
+          "area": {
+            "ru": "в Сураханах",
+            "az": "Suraxanıda"
+          },
+          "search": {
+            "ru": "консультация ортодонта Сураханы Баку",
+            "az": "ortodont qəbulu Suraxanı Bakı"
+          },
+          "check_before_contact": {
+            "ru": "врач указан, запись только через Direct",
+            "az": "həkim göstərilib, qeydiyyat yalnız Direct vasitəsilədir"
+          },
+          "demo_url": "https://ferid-agazade.github.io/dental-baku/",
+          "demo_label": {
+            "ru": "Пример для клиники",
+            "az": "Klinika nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Сураханах. Пациент выберет ортодонта и запросит удобное время в WhatsApp. Пример для клиники https://ferid-agazade.github.io/dental-baku/ Добавим дни приёма врача?",
+            "az": "Salam! RENANDO-dan yazıram. Suraxanıda belə bir sayt təklif edirik. Pasiyent ortodontu seçib uyğun vaxtı WhatsApp-da soruşar. Klinika nümunəsi https://ferid-agazade.github.io/dental-baku/ Həkimin qəbul günlərini də yazaq?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Сураханах за 90 AZN. Пациент выберет ортодонта и запросит удобное время в WhatsApp. Пример для клиники https://ferid-agazade.github.io/dental-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Suraxanıda biznesiniz üçün sayt 90 AZN-ə başa gəlir. Pasiyent ortodontu seçib uyğun vaxtı WhatsApp-da soruşar. Klinika nümunəsi https://ferid-agazade.github.io/dental-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 30,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 30 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 3 × 30 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 30 AZN qalırsa, 3 əlavə sifariş saytın 90 AZN xərcini ödəyər (3 × 30 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "06-05",
+          "niche": {
+            "ru": "Эстетическая косметология, уход за лицом",
+            "az": "Estetik kosmetologiya, üzə qulluq"
+          },
+          "area": {
+            "ru": "у метро «Халглар Достлугу»",
+            "az": "Xalqlar Dostluğu metrosunun yanında"
+          },
+          "search": {
+            "ru": "студия ухода за лицом Халглар Баку",
+            "az": "üzə qulluq studiyası Xalqlar Bakı"
+          },
+          "check_before_contact": {
+            "ru": "нет длительности сеанса рядом с ценой",
+            "az": "qiymətin yanında seans müddəti yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/cosmetology-baku/",
+          "demo_label": {
+            "ru": "Пример для салона",
+            "az": "Salon nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 60,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Халглар Достлугу». Клиент увидит цену и длительность ухода и напишет в WhatsApp по конкретной услуге. Пример для салона https://ferid-agazade.github.io/cosmetology-baku/ Какой уход показать первым?",
+            "az": "Salam! RENANDO-dan yazıram. Xalqlar Dostluğu metrosunun yanında belə bir sayt təklif edirik. Müştəri qiyməti və müddəti görüb seçdiyi qulluq xidməti barədə WhatsApp-da yazar. Salon nümunəsi https://ferid-agazade.github.io/cosmetology-baku/ İlk olaraq hansı qulluq xidmətini göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Халглар Достлугу» за 60 AZN. Клиент увидит цену и длительность ухода и напишет в WhatsApp по конкретной услуге. Пример для салона https://ferid-agazade.github.io/cosmetology-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Xalqlar Dostluğu metrosunun yanında biznesiniz üçün sayt 60 AZN-ə başa gəlir. Müştəri qiyməti və müddəti görüb seçdiyi qulluq xidməti barədə WhatsApp-da yazar. Salon nümunəsi https://ferid-agazade.github.io/cosmetology-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 20,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 20 AZN, сайт за 60 AZN окупится при таком числе дополнительных заказов: 3 × 20 = 60 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 20 AZN qalırsa, 3 əlavə sifariş saytın 60 AZN xərcini ödəyər (3 × 20 = 60 AZN)."
+            }
+          }
+        },
+        {
+          "id": "06-06",
+          "niche": {
+            "ru": "Детейлинг, химчистка салона",
+            "az": "Deteylinq, salonun kimyəvi təmizlənməsi"
+          },
+          "area": {
+            "ru": "в Ахмедлы",
+            "az": "Əhmədlidə"
+          },
+          "search": {
+            "ru": "химчистка салона авто Ахмедлы Баку",
+            "az": "avtomobil kimyəvi təmizləmə Əhmədli Bakı"
+          },
+          "check_before_contact": {
+            "ru": "в комментариях спрашивают цену для разных кузовов",
+            "az": "şərhlərdə fərqli kuzovlar üçün qiymət soruşulur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/detailing-baku/",
+          "demo_label": {
+            "ru": "Пример для детейлинга",
+            "az": "Deteylinq nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Ахмедлы. Водитель выберет тип кузова и запросит цену химчистки в WhatsApp. Пример для детейлинга https://ferid-agazade.github.io/detailing-baku/ Начнём с седана и кроссовера?",
+            "az": "Salam! RENANDO-dan yazıram. Əhmədlidə belə bir sayt təklif edirik. Sürücü kuzov növünü seçib kimyəvi təmizləmə qiymətini WhatsApp-da soruşar. Deteylinq nümunəsi https://ferid-agazade.github.io/detailing-baku/ Sedan və krossoverlə başlayaq?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Ахмедлы за 90 AZN. Водитель выберет тип кузова и запросит цену химчистки в WhatsApp. Пример для детейлинга https://ferid-agazade.github.io/detailing-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Əhmədlidə biznesiniz üçün sayt 90 AZN-ə başa gəlir. Sürücü kuzov növünü seçib kimyəvi təmizləmə qiymətini WhatsApp-da soruşar. Deteylinq nümunəsi https://ferid-agazade.github.io/detailing-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 45,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 45 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 2 × 45 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 45 AZN qalırsa, 2 əlavə sifariş saytın 90 AZN xərcini ödəyər (2 × 45 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "06-07",
+          "niche": {
+            "ru": "Автотюнинг, оклейка деталей плёнкой",
+            "az": "Avtotüninq, hissələrin plyonka ilə üzlənməsi"
+          },
+          "area": {
+            "ru": "в Сураханах",
+            "az": "Suraxanıda"
+          },
+          "search": {
+            "ru": "оклейка авто плёнкой Сураханы Баку",
+            "az": "avto plyonka Suraxanı Bakı"
+          },
+          "check_before_contact": {
+            "ru": "показаны работы без состава пакета",
+            "az": "iş nümunələri var, paketə daxil olan hissələr yazılmayıb"
+          },
+          "demo_url": "https://ferid-agazade.github.io/tuning-baku/",
+          "demo_label": {
+            "ru": "Пример для автостудии",
+            "az": "Avtostudiya nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 150,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Сураханах. Водитель отметит детали для оклейки и отправит список в WhatsApp. Пример для автостудии https://ferid-agazade.github.io/tuning-baku/ Показать расчёт для капота?",
+            "az": "Salam! RENANDO-dan yazıram. Suraxanıda belə bir sayt təklif edirik. Sürücü plyonka çəkiləcək hissələri seçib siyahını WhatsApp-a göndərər. Avtostudiya nümunəsi https://ferid-agazade.github.io/tuning-baku/ Kapot üçün hesablamanı göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Сураханах за 150 AZN. Водитель отметит детали для оклейки и отправит список в WhatsApp. Пример для автостудии https://ferid-agazade.github.io/tuning-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Suraxanıda biznesiniz üçün sayt 150 AZN-ə başa gəlir. Sürücü plyonka çəkiləcək hissələri seçib siyahını WhatsApp-a göndərər. Avtostudiya nümunəsi https://ferid-agazade.github.io/tuning-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 75,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 75 AZN, сайт за 150 AZN окупится при таком числе дополнительных заказов: 2 × 75 = 150 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 75 AZN qalırsa, 2 əlavə sifariş saytın 150 AZN xərcini ödəyər (2 × 75 = 150 AZN)."
+            }
+          }
+        },
+        {
+          "id": "06-08",
+          "niche": {
+            "ru": "Барбершоп, стрижка с оформлением бороды",
+            "az": "Bərbərxana, saç və saqqal kəsimi"
+          },
+          "area": {
+            "ru": "у метро «Халглар Достлугу»",
+            "az": "Xalqlar Dostluğu metrosunun yanında"
+          },
+          "search": {
+            "ru": "барбершоп стрижка бороды Халглар Баку",
+            "az": "saç saqqal kəsimi Xalqlar Bakı"
+          },
+          "check_before_contact": {
+            "ru": "для записи приходится уточнять адрес",
+            "az": "qeydiyyat üçün ünvanı ayrıca soruşurlar"
+          },
+          "demo_url": "https://ferid-agazade.github.io/barbershop-baku/",
+          "demo_label": {
+            "ru": "Пример для барбершопа",
+            "az": "Bərbərxana nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 30,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса у метро «Халглар Достлугу». Клиент увидит адрес и одним нажатием откроет WhatsApp с запросом на стрижку. Пример для барбершопа https://ferid-agazade.github.io/barbershop-baku/ Добавим запись на стрижку с бородой?",
+            "az": "Salam! RENANDO-dan yazıram. Xalqlar Dostluğu metrosunun yanında belə bir sayt təklif edirik. Müştəri ünvanı görüb bir toxunuşla WhatsApp-da saç kəsimi üçün hazır sorğunu açar. Bərbərxana nümunəsi https://ferid-agazade.github.io/barbershop-baku/ Saç və saqqal üçün birgə qeydiyyat əlavə edək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса у метро «Халглар Достлугу» за 30 AZN. Клиент увидит адрес и одним нажатием откроет WhatsApp с запросом на стрижку. Пример для барбершопа https://ferid-agazade.github.io/barbershop-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Xalqlar Dostluğu metrosunun yanında biznesiniz üçün sayt 30 AZN-ə başa gəlir. Müştəri ünvanı görüb bir toxunuşla WhatsApp-da saç kəsimi üçün hazır sorğunu açar. Bərbərxana nümunəsi https://ferid-agazade.github.io/barbershop-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 10,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 10 AZN, сайт за 30 AZN окупится при таком числе дополнительных заказов: 3 × 10 = 30 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 10 AZN qalırsa, 3 əlavə sifariş saytın 30 AZN xərcini ödəyər (3 × 10 = 30 AZN)."
+            }
+          }
+        },
+        {
+          "id": "06-09",
+          "niche": {
+            "ru": "Реформер-пилатес, пробное занятие",
+            "az": "Reformer pilates, sınaq dərsi"
+          },
+          "area": {
+            "ru": "в Ахмедлы",
+            "az": "Əhmədlidə"
+          },
+          "search": {
+            "ru": "пробное занятие реформер Ахмедлы Баку",
+            "az": "reformer sınaq dərsi Əhmədli Bakı"
+          },
+          "check_before_contact": {
+            "ru": "расписание разбросано по публикациям",
+            "az": "cədvəl ayrı-ayrı paylaşımlardadır"
+          },
+          "demo_url": "https://ferid-agazade.github.io/pilates-baku/",
+          "demo_label": {
+            "ru": "Пример для пилатеса",
+            "az": "Pilates studiyası nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Ахмедлы. Новичок выберет группу и уточнит в WhatsApp, есть ли место на пробное занятие. Пример для пилатеса https://ferid-agazade.github.io/pilates-baku/ Вывести утренние группы отдельно?",
+            "az": "Salam! RENANDO-dan yazıram. Əhmədlidə belə bir sayt təklif edirik. Yeni müştəri qrupu seçib sınaq dərsində boş yer olub-olmadığını WhatsApp-da soruşar. Pilates studiyası nümunəsi https://ferid-agazade.github.io/pilates-baku/ Səhər qruplarını ayrıca göstərək?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Ахмедлы за 90 AZN. Новичок выберет группу и уточнит в WhatsApp, есть ли место на пробное занятие. Пример для пилатеса https://ferid-agazade.github.io/pilates-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Əhmədlidə biznesiniz üçün sayt 90 AZN-ə başa gəlir. Yeni müştəri qrupu seçib sınaq dərsində boş yer olub-olmadığını WhatsApp-da soruşar. Pilates studiyası nümunəsi https://ferid-agazade.github.io/pilates-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 30,
+            "extra_orders": 3,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 30 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 3 × 30 = 90 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 30 AZN qalırsa, 3 əlavə sifariş saytın 90 AZN xərcini ödəyər (3 × 30 = 90 AZN)."
+            }
+          }
+        },
+        {
+          "id": "06-10",
+          "niche": {
+            "ru": "Выездной кейтеринг, кофе-брейки для офисов",
+            "az": "Səyyar keyterinq, ofislər üçün kofe fasiləsi"
+          },
+          "area": {
+            "ru": "в Сураханах",
+            "az": "Suraxanıda"
+          },
+          "search": {
+            "ru": "кейтеринг кофе-брейк Сураханы Баку",
+            "az": "ofis üçün keyterinq Suraxanı Bakı"
+          },
+          "check_before_contact": {
+            "ru": "цена дана на человека без расчёта на группу",
+            "az": "adambaşına qiymət var, qrup üzrə hesab yoxdur"
+          },
+          "demo_url": "https://ferid-agazade.github.io/catering-baku/",
+          "demo_label": {
+            "ru": "Пример кейтеринга",
+            "az": "Keyterinq nümunəsi"
+          },
+          "cross_niche": false,
+          "price_azn": 90,
+          "instagram_direct": {
+            "ru": "Здравствуйте! RENANDO. Предлагаю сайт для вашего бизнеса в Сураханах. Заказчик укажет число гостей, увидит сумму и отправит дату в WhatsApp. Пример кейтеринга https://ferid-agazade.github.io/catering-baku/ Показать расчёт на 20 гостей?",
+            "az": "Salam! RENANDO-dan yazıram. Suraxanıda belə bir sayt təklif edirik. Sifarişçi qonaq sayını daxil edib məbləği görər və tarixi WhatsApp-la göndərər. Keyterinq nümunəsi https://ferid-agazade.github.io/catering-baku/ 20 nəfər üçün hesablamanı göstərim?"
+          },
+          "whatsapp": {
+            "ru": "Здравствуйте! Студия RENANDO. Предлагаем сайт для вашего бизнеса в Сураханах за 90 AZN. Заказчик укажет число гостей, увидит сумму и отправит дату в WhatsApp. Пример кейтеринга https://ferid-agazade.github.io/catering-baku/ Собрать ваше демо за 24 часа? Оплата после просмотра на телефоне.",
+            "az": "Salam! RENANDO-dan yazıram. Suraxanıda biznesiniz üçün sayt 90 AZN-ə başa gəlir. Sifarişçi qonaq sayını daxil edib məbləği görər və tarixi WhatsApp-la göndərər. Keyterinq nümunəsi https://ferid-agazade.github.io/catering-baku/ Sizin üçün 24 saata demo hazırlayaq? Əvvəl telefonda baxın, sonra ödəyin."
+          },
+          "break_even": {
+            "assumed_margin_azn": 50,
+            "extra_orders": 2,
+            "pitch": {
+              "ru": "Если после переменных расходов с заказа остаётся 50 AZN, сайт за 90 AZN окупится при таком числе дополнительных заказов: 2 × 50 = 100 AZN.",
+              "az": "Hər sifarişdən dəyişən xərclər çıxıldıqdan sonra 50 AZN qalırsa, 2 əlavə sifariş saytın 90 AZN xərcini ödəyər (2 × 50 = 100 AZN)."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
