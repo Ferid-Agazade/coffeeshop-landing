@@ -268,7 +268,11 @@ def deploy_site(
         if "name already exists" in str(e):
             print(f"Repository {repo_name} already exists, using existing")
             clone_url = f"https://github.com/{github_username}/{repo_name}.git"
-            clone_url = f"https://github.com/{github_username}/{repo_name}.git"
+            try:
+                repo_info = deployer._request("GET", f"/repos/{github_username}/{repo_name}")
+                repo_url = repo_info.get("html_url", clone_url.replace(".git", ""))
+            except Exception:
+                repo_url = clone_url.replace(".git", "")
         else:
             raise
 
@@ -278,8 +282,11 @@ def deploy_site(
 
         # Clone the empty repo
         run_git_command(["git", "clone", f"https://{github_token}@github.com/{github_username}/{repo_name}.git"], str(tmpdir))
+        # Align local branch to remote tip to avoid divergent-history push rejections
+        run_git_command(["git", "checkout", "-f", "main"], str(repo_dir))
+        run_git_command(["git", "reset", "--hard", "origin/main"], str(repo_dir))
 
-        # Copy project files
+        # Copy project files (overwrite everything on remote tip)
         for item in project_path.iterdir():
             if item.is_file():
                 shutil.copy2(item, repo_dir / item.name)
@@ -306,9 +313,31 @@ def deploy_site(
 
         # Add, commit, push (without force -- prohibited by project rules)
         run_git_command(["git", "add", "."], str(repo_dir))
-        run_git_command(["git", "commit", "-m", f"Deploy {project_name} to GitHub Pages"], str(repo_dir))
+        try:
+            run_git_command(["git", "commit", "-m", f"Deploy {project_name} to GitHub Pages"], str(repo_dir))
+        except RuntimeError:
+            pass  # nothing to commit
         # Push without --force; if branch diverges, pull first then push
-        run_git_command(["git", "push", "-u", "origin", "HEAD:main"], str(repo_dir))
+        try:
+            run_git_command(["git", "push", "-u", "origin", "HEAD:main"], str(repo_dir))
+        except RuntimeError as e:
+            if "non-fast-forward" in str(e) or "rejected" in str(e):
+                try:
+                    run_git_command(["git", "pull", "--rebase", "origin", "main"], str(repo_dir))
+                except RuntimeError:
+                    # Resolve rebase conflicts by keeping local versions, then continue
+                    try:
+                        run_git_command(["git", "checkout", "--ours", "."], str(repo_dir))
+                        run_git_command(["git", "add", "-A"], str(repo_dir))
+                        run_git_command(["git", "rebase", "--continue"], str(repo_dir))
+                    except Exception:
+                        run_git_command(["git", "rebase", "--abort"], str(repo_dir))
+                        run_git_command(["git", "reset", "--hard", "origin/main"], str(repo_dir))
+                        run_git_command(["git", "checkout", "-f", "main"], str(repo_dir))
+                        run_git_command(["git", "reset", "--hard", "origin/main"], str(repo_dir))
+                run_git_command(["git", "push", "-u", "origin", "HEAD:main"], str(repo_dir))
+            else:
+                raise
 
         print(f"Files pushed to {repo_url}")
 

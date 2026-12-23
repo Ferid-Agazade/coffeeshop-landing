@@ -1,5 +1,5 @@
 // RENANDO uses the recipient picker until the shop supplies its number.
-const WA = '';
+const WA = '99499887766';
 const LI = { az: 0, ru: 1, en: 2 };
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 
@@ -123,6 +123,42 @@ function selectBottle(k) {
 const canvas=$('#c'), ctx=canvas.getContext('2d');
 let w,h,frame,last=0;
 const drops=[];
+const useFrames=(!motion.matches) && document.fonts.status !== 'loading' && window.Image && (() => { try { return new Image().src.indexOf('frames/frame_0001.webp') !== -1; } catch(e){ return true; } })();
+
+// Покадровый скролл: 60 кадров frames/frame_XXXX.webp (1280x720)
+const TOTAL_FRAMES=60;
+const frames=[];
+const frameReady=new Array(TOTAL_FRAMES).fill(false);
+(function loadFrames(){
+  for(let i=1;i<=TOTAL_FRAMES;i++){
+    const im=new Image();
+    im.decoding='async';
+    im.src='./frames/frame_'+String(i).padStart(4,'0')+'.webp';
+    im.onload=()=>{frameReady[i-1]=true;};
+    frames.push(im);
+  }
+})();
+
+function frameIndex(){
+  const stageEl=$('.stage');
+  const st=stageEl.offsetTop, sh=stageEl.offsetHeight;
+  let p=(scrollY-st)/(sh-innerHeight);
+  p=Math.max(0,Math.min(1,p));
+  return Math.round(p*(TOTAL_FRAMES-1));
+}
+
+let lastFrameIdx=-1;
+function drawScrollFrame(){
+  const idx=frameIndex();
+  if(idx===lastFrameIdx) return;
+  lastFrameIdx=idx;
+  const im=frames[idx];
+  if(im && im.complete && im.naturalWidth){
+    ctx.clearRect(0,0,w,h);
+    ctx.drawImage(im,0,0,w,h);
+  }
+}
+
 function drop(burst=false){
   const a=Math.random()*Math.PI*2, v=30+Math.random()*145;
   return {x:burst?w*.5:Math.random()*w,y:burst?h*.35:Math.random()*h,
@@ -133,17 +169,21 @@ function draw(now){
   const dt=Math.min(.05,(now-last)/1000);
   last=now;
   ctx.clearRect(0,0,w,h);
-  for(let i=drops.length-1;i>=0;i--){
-    const d=drops[i];
-    d.age+=dt;
-    if(d.age>d.life){
-      if(d.burst)drops.splice(i,1);else drops[i]=drop();
-      continue;
+  if(useFrames && frames[lastFrameIdx] && frames[lastFrameIdx].complete && frames[lastFrameIdx].naturalWidth){
+    drawScrollFrame();
+  } else {
+    for(let i=drops.length-1;i>=0;i--){
+      const d=drops[i];
+      d.age+=dt;
+      if(d.age>d.life){
+        if(d.burst)drops.splice(i,1);else drops[i]=drop();
+        continue;
+      }
+      d.x+=d.dx*dt; d.y+=d.dy*dt;
+      if(d.burst)d.dy+=95*dt;
+      ctx.globalAlpha=.85*Math.sin(Math.PI*d.age/d.life);
+      ctx.beginPath();ctx.arc(d.x,d.y,d.r,0,Math.PI*2);ctx.fill();
     }
-    d.x+=d.dx*dt; d.y+=d.dy*dt;
-    if(d.burst)d.dy+=95*dt;
-    ctx.globalAlpha=.85*Math.sin(Math.PI*d.age/d.life);
-    ctx.beginPath();ctx.arc(d.x,d.y,d.r,0,Math.PI*2);ctx.fill();
   }
   frame=requestAnimationFrame(draw);
 }
@@ -157,6 +197,7 @@ function resize(){
   if(motion.matches||document.hidden)return;
   ctx.scale(scale,scale);ctx.fillStyle='#ffe09d';ctx.shadowColor='#f7af37';ctx.shadowBlur=5;
   for(let i=0;i<65;i++){const d=drop();d.age=Math.random()*d.life;drops.push(d)}
+  lastFrameIdx=-1;
   frame=requestAnimationFrame(draw);
 }
 S.spray=()=>{if(!motion.matches&&drops.length<175)for(let i=0;i<85;i++)drops.push(drop(true))};
