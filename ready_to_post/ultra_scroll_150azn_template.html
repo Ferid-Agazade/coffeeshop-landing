@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="az"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ultra | Bakıda biznes üçün sayt • 150 AZN</title>
+<meta name="description" content="Bakıda biznes üçün üç dildə sayt. Səhifəni sürüşdürün, qiyməti hesablayın və WhatsApp ilə müraciət edin.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf6f3;color:#191619;font:16px Arial,sans-serif}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{position:fixed;inset:0 0 auto;padding:16px 6vw;background:#faf6f3ed;z-index:3;border-bottom:1px solid #25162320}
+b{letter-spacing:-1px;font-size:20px}i{color:#c62550}button,a,select{color:inherit;font:inherit;cursor:pointer;border:0;border-radius:30px;text-decoration:none}
+button{background:none;font-size:13px;padding:10px}button[aria-pressed=true],.btn{background:#191619;color:white}
+.btn{display:inline-block;padding:17px 25px;font-weight:bold}.btn:hover{background:#ad1b44}
+#story{height:265vh}.pin{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:39% 61%;align-items:center;padding:75px 5vw 30px 6vw;background:radial-gradient(ellipse at 77% 47%,#ffd0de,transparent 53%)}
+small,footer{font:12px monospace;letter-spacing:1.3px;text-transform:uppercase}h1,h2{font-size:clamp(46px,6.6vw,112px);letter-spacing:-.071em;line-height:.98;margin:24px 0;overflow-wrap:anywhere}
+p{line-height:1.45;max-width:36ch;color:#56454e;font-size:clamp(16px,1.35vw,22px)}figure{margin:0;min-width:0}canvas{display:block;width:100%;height:66svh}footer{padding:10px 0}progress{width:32%;height:5px;accent-color:#cc204d}
+#order{background:#1b171b;color:white;min-height:85svh;padding:12vh 7vw;display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:6vw}
+h2{font-size:clamp(42px,5vw,85px)}#order p{color:#dfcdd6}article{background:#fff6f7;color:#191619;padding:clamp(20px,4vw,60px);border-radius:26px}.row{padding:18px 0;border-bottom:1px solid #d9cdd3;flex-wrap:wrap}select{padding:10px;background:#f2dce4;max-width:100%}output{font-size:36px;letter-spacing:-2px;font-weight:bold}#wa{display:block;text-align:center;margin-top:25px}#hint{display:block;margin-top:14px;line-height:1.4}
+@media(max-width:760px){.pin{grid-template-columns:100%;grid-template-rows:auto 1fr;padding:88px 6vw 10px}h1{font-size:clamp(38px,11vw,60px);margin:12px 0}p{margin:10px 0 15px}figure{height:100%;min-height:0}canvas{height:calc(100% - 40px)}footer{font-size:10px}#order{grid-template-columns:100%;padding:90px 6vw}.btn{padding:13px 18px}}
+@media(max-height:620px){.pin{grid-template-columns:48% 52%;grid-template-rows:auto;padding-top:64px}h1{font-size:6vh;margin:6px 0}p{font-size:13px;margin:6px 0}canvas{height:54svh}.btn{padding:10px}}
+@media(prefers-reduced-motion:reduce){#story{height:auto}.pin{position:relative}}
+</style></head><body>
+<header><b>BAKU<i> / </i>WEB</b><nav aria-label="Language"><button>AZ</button><button>RU</button><button>EN</button></nav></header>
+<main><section id="story"><div class="pin">
+<div><small>Ultra &nbsp; / &nbsp; 150 AZN</small><h1 id="hero">Hər detal görünür.</h1><p id="lead">Səhifəni aşağı sürüşdürün. Məhsulun hissələri bir-birindən ayrılır.</p><a class="btn" id="go" href="#order">Qiyməti hesabla ↘</a></div>
+<figure><canvas id="screen" aria-label="Ultra"></canvas><footer><span id="state"></span><progress max="60" value="0" aria-label="WebP"></progress><span id="counter"></span></footer></figure>
+</div></section>
+<section id="order"><div><small>BAKU / ULTRA</small><h2 id="title2"></h2><p id="detail"></p></div>
+<article><label class="row"><span id="planLabel"></span><select id="plan"></select></label>
+<label class="row"><span id="support"></span><select id="months"></select></label>
+<div class="row"><span id="total"></span><output id="amount"></output></div><a id="wa" class="btn" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><span id="hint"></span></article></section></main>
+<script>
+'use strict';
+const FRAMES = {"dir":"frames/","count":60};
+const WA_PHONE = ''; // International digits only. Empty opens WhatsApp contact picker.
+const $=id=>document.getElementById(id),plan=$('plan'),months=$('months'),c=$('screen'),ctx=c.getContext('2d');
+const copy={
+az:['Hər detal görünür.','Səhifəni aşağı sürüşdürün. Məhsulun hissələri bir-birindən ayrılır.','Qiyməti hesabla ↘','Sayt neçəyə başa gəlir?','Ultra paketinə skroll animasiyası, üç dil (AZ/RU/EN), kalkulyator və ilkin SEO daxildir.','Tarif','Dəstək · ayda 30 AZN','Cəmi','Vizit kartı|Lendinq|Biznes|Ultra','Lazım deyil','ay','Salam! Bakıda sayt sifariş etmək istəyirəm.','WhatsApp-da alıcını seçin.','Yüklənir','Demo','Sürüşdür ↓','Bakıda biznes üçün sayt'],
+ru:['Каждая деталь на виду.','Листайте вниз. Посмотрите, как товар разбирается на части прямо на странице.','Рассчитать цену ↘','Сколько стоит сайт?','В Ультра входят анимация при прокрутке, три языка (AZ/RU/EN), калькулятор и базовое SEO.','Тариф','Поддержка · 30 AZN/мес.','Итого','Визитка|Лендинг|Бизнес|Ультра','Без поддержки','мес.','Здравствуйте! Хочу заказать сайт в Баку.','Выберите получателя в WhatsApp.','Загрузка','Демо','Листайте ↓','Сайт для бизнеса в Баку'],
+en:['Every detail in view.','Scroll down to see the product come apart, layer by layer.','Calculate price ↘','What will it cost?','Ultra includes scroll animation, three languages (AZ/RU/EN), a calculator and basic SEO.','Plan','Support · 30 AZN/month','Total','Business card|Landing page|Business|Ultra','No support','mo.','Hello! I’d like a website in Baku.','Choose a recipient in WhatsApp.','Loading','Demo','Scroll ↓','Business websites in Baku']};
+let t,mode=13,loaded=0;
+function price(){
+ const sum=Number(plan.value)+30*Number(months.value);
+ $('amount').textContent=sum+' AZN';
+ const msg=[t[11],plan.selectedOptions[0].text,t[6]+' / '+months.selectedOptions[0].text,t[7]+' '+sum+' AZN'].join('\n');
+ const number=/^[1-9]\d{6,14}$/.test(WA_PHONE)?WA_PHONE:'';
+ $('wa').href='https://wa.me/'+number+'?text='+encodeURIComponent(msg);
+ $('hint').textContent=number?'':t[12];
+}
+function language(lang){
+ t=copy[lang]; document.documentElement.lang=lang;document.title='Ultra | '+t[16]+' • 150 AZN';
+ document.querySelector('meta[name=description]').content=t[4]+' 150 AZN.';
+ document.querySelectorAll('button').forEach(b=>{const l=b.textContent.toLowerCase();b.setAttribute('aria-pressed',l===lang);b.onclick=()=>language(l)});
+ ['hero','lead','go','title2','detail','planLabel','support','total'].forEach((id,i)=>$(id).textContent=t[i]);
+ const p=plan.value||150,m=months.value||0;
+ plan.replaceChildren(...[30,60,90,150].map((v,i)=>new Option(t[8].split('|')[i]+' · '+v+' AZN',v)));
+ months.replaceChildren(...[0,1,3,6,12].map(v=>new Option(v?v+' '+t[10]:t[9],v)));
+ plan.value=p;months.value=m;price();$('state').textContent=t[mode];
+}
+plan.onchange=months.onchange=price;language('az');
+const frames=[],N=FRAMES.count,bar=document.querySelector('progress'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+bar.max=N;
+function load(i){
+ return new Promise(resolve=>{
+ const im=new Image(),timer=setTimeout(()=>done(false),12000);
+ function done(ok){clearTimeout(timer);im.onload=im.onerror=null;if(ok){frames[i]=im;bar.value=++loaded}resolve(ok)}
+ im.onload=()=>done(true);im.onerror=()=>done(false);
+ im.src=FRAMES.dir+'frame_'+String(i+1).padStart(4,'0')+'.webp';
+ });
+}
+async function preload(){
+ if(await load(0)){
+ let next=1;
+ await Promise.all(Array.from({length:4},async()=>{while(next<N)await load(next++)}));
+ }
+ mode=loaded===N?15:14;if(mode===14)frames.length=0;
+ $('state').textContent=t[mode];draw();
+}
+function demo(p){
+ const g=ctx,s=Math.min(c.width,c.height)/680;
+ g.save();g.translate(c.width/2,c.height/2);g.scale(s,s);g.rotate(-.21+.22*p);
+ function disk(y,r,h,colors,top){
+ const grad=g.createLinearGradient(-r,0,r,0);colors.forEach((x,i)=>grad.addColorStop(i/(colors.length-1),x));
+ g.fillStyle=grad;g.beginPath();g.ellipse(0,y+h,r,r*.31,0,0,Math.PI);g.lineTo(-r,y);g.ellipse(0,y,r,r*.31,0,Math.PI,2*Math.PI);g.fill();
+ g.beginPath();g.ellipse(0,y,r,r*.31,0,0,Math.PI*2);g.fillStyle=top;g.fill();g.strokeStyle='#ffffff88';g.lineWidth=2;g.stroke();
+ }
+ const metal=['#373338','#faf7f5','#91858f','#f8efef','#50464d','#fff','#524b54'],pink=['#77062c','#ff7098','#eb114d','#9d002e','#fe7199'];
+ disk(65+153*p,195,42,metal,'#cabec4');disk(21+74*p,177,44,pink,'#ff759c');
+ disk(-17,180,38,metal,'#ebe3e6');disk(-62-70*p,177,45,pink,'#ff82a5');
+ disk(-110-136*p,195,48,metal,'#302b32');
+ const glass=g.createRadialGradient(-50,-126,2,0,-110,123);glass.addColorStop(0,'#fff');glass.addColorStop(.19,'#ff85ac');glass.addColorStop(.69,'#b00044');glass.addColorStop(1,'#230727');
+ disk(-115-136*p,137,4,pink,glass);g.restore();
+}
+let pos=0,target=0,raf=0;
+function draw(){
+ const f=pos*(N-1),i=Math.floor(f);
+ ctx.clearRect(0,0,c.width,c.height);
+ if(mode!==15)demo(pos);else{
+ for(let j=i;j<=Math.min(i+1,N-1);j++){
+ const im=frames[j],s=Math.min(c.width/im.width,c.height/im.height),w=im.width*s,h=im.height*s;
+ ctx.globalAlpha=j===i?1:f-i;ctx.drawImage(im,(c.width-w)/2,(c.height-h)/2,w,h);
+ }ctx.globalAlpha=1;
+ }
+ $('counter').textContent=String(Math.round(f)+1).padStart(2,'0')+' / '+N;
+ if(mode!==13)bar.value=f+1;
+}
+function tick(){
+ raf=0;pos+=(target-pos)*.16;
+ if(Math.abs(target-pos)<.0005)pos=target;else raf=requestAnimationFrame(tick);
+ draw();
+}
+function scrollFrame(){
+ const r=$('story').getBoundingClientRect();
+ target=reduce.matches?0:Math.max(0,Math.min(1,-r.top/Math.max(1,r.height-document.querySelector('.pin').offsetHeight)));
+ if(!raf&&target!==pos)raf=requestAnimationFrame(tick);
+}
+function size(){const d=Math.min(devicePixelRatio,2);c.width=c.clientWidth*d;c.height=c.clientHeight*d;draw();scrollFrame()}
+new ResizeObserver(size).observe(c);addEventListener('scroll',scrollFrame,{passive:true});reduce.addEventListener('change',scrollFrame);size();preload();
+</script></body></html>

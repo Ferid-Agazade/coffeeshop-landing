@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RENANDO: консоль продаж</title>
+<style>
+:root{color-scheme:light dark;--bg:#eef3f2;--card:#fff;--ink:#10282b;--mut:#566d70;--line:#c9d8d7;--acc:#00696e;--on:#fff;--hi:#f2b705}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1b1e;--card:#15282c;--ink:#e6f0ef;--mut:#9fb6b8;--line:#2c464b;--acc:#4fd1c5;--on:#06211f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,"Segoe UI",sans-serif}
+main{max-width:1100px;margin:auto;padding:12px}h1{font-size:22px;margin:4px 0 10px;border-left:8px solid var(--hi);padding-left:10px}h2{font-size:16px;margin:0 0 8px}
+input,select,button,textarea,.btn{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 11px;max-width:100%}
+input,select{width:100%}button,.btn{cursor:pointer;text-decoration:none}button.go,.on{background:var(--acc);color:var(--on);border-color:var(--acc)}
+:focus-visible{outline:3px solid var(--hi)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.row>input{flex:1 1 200px}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr))}
+article,section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px}
+article{margin:0;display:flex;flex-direction:column}article p{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 10px;flex:1}
+label{display:block;color:var(--mut);font-size:14px;flex:1 1 150px}textarea{width:100%;min-height:170px;margin:8px 0}
+#toast{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--hi);color:#000;padding:8px 16px;border-radius:8px}#toast:empty{display:none}
+</style>
+</head>
+<body>
+<main>
+<h1>RENANDO: консоль продаж</h1>
+<div class="row"><input id="q" type="search" placeholder="Поиск: кофейня, дорого, голосовое"><button id="ru">RU</button><button id="az">AZ</button><button id="dl">Скачать файл</button></div>
+<div class="row" id="niches"></div>
+<div class="row"><input id="client" placeholder="Название заведения клиента" maxlength="60"><input id="phone" type="tel" placeholder="WhatsApp: 050 123 45 67"></div>
+<section>
+<h2>Калькулятор предложения и окупаемости</h2>
+<div class="row">
+<label>Тариф<select id="plan"><option value="30">Визитка 30</option><option value="60">Лендинг 60</option><option value="90">Бизнес 90</option><option value="150" selected>Ультра 150</option></select></label>
+<label>Доп. услуга<input id="xname" maxlength="60" placeholder="например, фотосъёмка"></label>
+<label>Цена допа, AZN<input id="xprice" type="number" min="0" max="10000" value="0"></label>
+<label>Месяцев сопровождения<input id="months" type="number" min="0" max="24" value="1"></label>
+<label>Прибыль с 1 клиента, AZN (спросите)<input id="profit" type="number" min="1" max="100000"></label>
+</div>
+<textarea id="offer" aria-label="Текст предложения"></textarea>
+<div class="row"><button class="go" id="copyOffer">Скопировать предложение</button><button id="waOffer">Открыть в WhatsApp</button></div>
+</section>
+<div class="grid" id="cards"></div>
+</main>
+<div id="toast" role="status"></div>
+<script>
+"use strict";
+const SOURCE="<!DOCTYPE html>\n"+document.documentElement.outerHTML;
+const $=id=>document.getElementById(id);
+const BASE="https://ferid-agazade.github.io/";
+/* id, RU, AZ, боль RU, боль AZ, пример прибыли с клиента (допущение) */
+const NICHES=[
+["niche-perfume","Парфюмерия","Ətir butiki","клиент спрашивает в Direct про каждый аромат и цену","müştəri hər ətrin qiymətini Direct-də soruşur",30],
+["ember-bloom","Кофейня","Kofe evi","меню и адрес приходится искать по сторис","menyu və ünvanı storilərdə axtarmaq lazım gəlir",5],
+["dental","Стоматология","Stomatologiya","пациент не видит услуги и цены и пишет в другую клинику","pasiyent xidmət və qiymətləri görməyib başqa klinikaya yazır",60],
+["detailing","Детейлинг","Deteylinq","цену за полировку и керамику объясняют каждому заново","polirovka və keramika qiymətini hər kəsə təzədən izah edirsiniz",80],
+["barbershop","Барбершоп","Bərbər salonu","запись теряется в сообщениях","yazılışlar mesajların içində itir",10],
+["cosmetology","Косметология","Kosmetologiya","процедуры и цены разбросаны по постам","prosedur və qiymətlər postlara səpələnib",30],
+["catering","Кейтеринг","Keyterinq","меню на банкет собирают в переписке часами","banket menyusu yazışmada saatlarla yığılır",100],
+["pilates","Пилатес","Pilates studiyası","расписание и свободные места спрашивают по одному","cədvəl və boş yerləri tək-tək soruşurlar",20],
+["tuning","Тюнинг","Tüninq","примеры работ и цены тонут в ленте","iş nümunələri və qiymətlər lentdə itir",80],
+["agency","Другой бизнес","Digər biznes","клиенту негде быстро увидеть услуги и цены","müştəri xidmət və qiymətləri tez görə bilmir",30]];
+let lang="ru",cur=NICHES[0];
+const url=n=>BASE+n[0]+"-baku/";
+const who=()=>$("client").value.trim();
+function cards(){
+const n=cur,u=url(n),c=who();
+if(lang==="ru"){const hi="Здравствуйте"+(c?", "+c:"")+"! ";return[
+["WhatsApp: первое касание",hi+"Это студия RENANDO из Баку. Часто бывает так: "+n[3]+". Мы делаем сайт с ценами и кнопкой заявки в WhatsApp. Пример: "+u+"\nСоберём черновик под вас, заплатите только если понравится. Показать?"],
+["Instagram Direct",hi+"Сделали пример сайта для вашей сферы: "+u+"\nСобрать такой черновик под вас? Платите, только если понравится."],
+["Шпаргалка голосового (20 секунд)","1. Поздороваться, назвать RENANDO.\n2. Боль: "+n[3]+".\n3. Пример уже отправлен ссылкой.\n4. Черновик под клиента, оплата если понравится.\n5. Вопрос: «Какие 3 услуги поставить первыми?»"],
+["Почему Ультра 150 AZN","Ультра стоит 150 AZN: три языка (AZ, RU, EN), цены в разных валютах, калькулятор, SEO и анимация при прокрутке. Клиент сам считает сумму и пишет уже с готовым запросом. Это на 60 AZN больше тарифа Бизнес."],
+["Сопровождение 30 AZN/мес","30 AZN в месяц, это 1 AZN в день. Меняем цены, фото и тексты, следим, чтобы сайт открывался и кнопка WhatsApp работала. Вам не нужно искать разработчика ради одной правки."],
+["Возражение: дорого","Понимаю. Можно начать с Визитки за 30 AZN или Лендинга за 60 AZN. Какая сумма прибыли у вас с одного клиента? Посчитаем, сколько клиентов покроют сайт."],
+["Возражение: есть Instagram","Instagram оставляем. Сайт ставим в шапку профиля: там все цены и кнопка заявки, листать посты не нужно."],
+["Возражение: подумаю","Конечно. Давайте я пока соберу черновик, чтобы думать было над чем. Какие услуги и цены показать?"],
+["Возражение: нет времени","От вас нужны только логотип, 5 фото и прайс в WhatsApp. Остальное соберём сами."],
+["Возражение: знакомый сделает дешевле","Хорошо, сравните по результату: мы сначала показываем черновик, оплата после того, как он вам понравился. Риска для вас нет."],
+["Ссылка на демо",u]]}
+const hi="Salam"+(c?", "+c:"")+"! ";return[
+["WhatsApp: ilk mesaj",hi+"Bakıdan RENANDO studiyasıdır. Çox vaxt belə olur: "+n[4]+". Biz qiymətləri və WhatsApp sifariş düyməsi olan sayt hazırlayırıq. Nümunə: "+u+"\nSizin üçün qaralama yığaq, bəyənsəniz ödəyərsiniz. Göstərək?"],
+["Instagram Direct",hi+"Sizin sahə üçün nümunə sayt hazırlamışıq: "+u+"\nSizə də belə qaralama yığaq? Yalnız bəyənsəniz ödəyirsiniz."],
+["Səsli mesaj planı (20 saniyə)","1. Salamlaş, RENANDO de.\n2. Problem: "+n[4]+".\n3. Nümunə linki artıq göndərilib.\n4. Qaralama hazırlanır, bəyənsə ödəyir.\n5. Sual: «İlk hansı 3 xidməti yazaq?»"],
+["Niyə Ultra 150 AZN","Ultra 150 AZN-dir: üç dil (AZ, RU, EN), müxtəlif valyutalar, kalkulyator, SEO və sürüşdürmə animasiyası. Müştəri məbləği özü hesablayır və hazır sorğu ilə yazır. Biznes tarifindən 60 AZN bahadır."],
+["Aylıq dəstək 30 AZN","Ayda 30 AZN, gündə 1 AZN edir. Qiymət, şəkil və mətnləri dəyişirik, saytın açılmasına və WhatsApp düyməsinə nəzarət edirik."],
+["Etiraz: bahadır","Başa düşürəm. 30 AZN-lik Vizitka və ya 60 AZN-lik Lendinqdən başlaya bilərik. Bir müştəridən nə qədər qazanırsınız? Saytın neçə müştəri ilə çıxdığını hesablayaq."],
+["Etiraz: Instagram var","Instagram qalır. Saytı profil linkinə qoyuruq: bütün qiymətlər və sifariş düyməsi orada olur."],
+["Etiraz: fikirləşərəm","Əlbəttə. Mən hələlik qaralama yığım, baxıb qərar verərsiniz. Hansı xidmət və qiymətləri yazaq?"],
+["Etiraz: vaxtım yoxdur","Sizdən yalnız loqo, 5 şəkil və qiymət siyahısı lazımdır. Qalanını özümüz edirik."],
+["Etiraz: tanışım ucuz edər","Yaxşı, nəticəyə görə müqayisə edin: əvvəlcə qaralamanı göstəririk, bəyəndikdən sonra ödəyirsiniz."],
+["Demo linki",u]]}
+function num(id,max){const v=Number($(id).value);return Number.isFinite(v)?Math.min(Math.max(v,0),max):0}
+function offer(){
+const ru=lang==="ru",plan=Number($("plan").value),x=Math.round(num("xprice",10000)),m=Math.floor(num("months",24)),p=num("profit",100000);
+const name=$("plan").selectedOptions[0].text.replace(/ \d+$/,""),xn=$("xname").value.trim()||(ru?"Доп. услуга":"Əlavə xidmət"),once=plan+x,total=once+30*m;
+const t=[(ru?"Предложение RENANDO":"RENANDO təklifi")+(who()?(ru?" для ":": ")+who():""),(ru?"Тариф «":"Tarif «")+name+"»: "+plan+" AZN"];
+if(x)t.push(xn+": "+x+" AZN");
+if(m)t.push((ru?"Сопровождение, мес.: ":"Dəstək, ay: ")+m+" × 30 = "+30*m+" AZN");
+t.push((ru?"Итого: ":"Cəmi: ")+total+" AZN");
+if(p>0)t.push(ru?"Окупаемость: при прибыли "+p+" AZN с клиента разовая оплата "+once+" AZN покрывается за "+Math.ceil(once/p)+" новых клиентов."+(m?" Сопровождение: "+Math.ceil(30/p)+" клиентов в месяц.":""):"Xərcin çıxması: bir müştəridən "+p+" AZN qazancla "+once+" AZN birdəfəlik ödəniş "+Math.ceil(once/p)+" yeni müştəri ilə çıxır."+(m?" Dəstək: ayda "+Math.ceil(30/p)+" müştəri.":""));
+t.push((ru?"Пример: ":"Nümunə: ")+url(cur));
+$("offer").value=t.join("\n")}
+let timer;
+function toast(s){clearTimeout(timer);$("toast").textContent=s;timer=setTimeout(()=>$("toast").textContent="",2500)}
+function fallback(s){const a=document.createElement("textarea");a.value=s;a.readOnly=true;document.body.append(a);a.select();a.setSelectionRange(0,s.length);let ok=false;try{ok=document.execCommand("copy")}catch(e){ok=false}a.remove();if(!ok)prompt("Скопируйте вручную:",s);else toast("Скопировано")}
+function copy(s){if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(s).then(()=>toast("Скопировано"),()=>fallback(s));else fallback(s)}
+function wa(s){let d=$("phone").value.replace(/\D/g,"");if(/^0\d{9}$/.test(d))d="994"+d.slice(1);else if(/^\d{9}$/.test(d))d="994"+d;if(!/^994\d{9}$/.test(d)){toast("Проверьте номер: 050 123 45 67");return}window.open("https://wa.me/"+d+"?text="+encodeURIComponent(s),"_blank","noopener")}
+function el(tag,text,parent){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+function render(){
+const q=$("q").value.trim().toLowerCase(),hit=n=>(n[1]+" "+n[2]).toLowerCase().includes(q);
+const found=q?NICHES.find(hit):null;if(found&&found!==cur){cur=found;$("profit").value=cur[5]}
+$("niches").replaceChildren();
+NICHES.forEach(n=>{const b=el("button",lang==="ru"?n[1]:n[2],$("niches"));if(n===cur)b.className="on";b.onclick=()=>{cur=n;$("q").value="";$("profit").value=n[5];render()}});
+$("ru").className=lang==="ru"?"on":"";$("az").className=lang==="az"?"on":"";
+$("cards").replaceChildren();
+cards().filter(c=>!q||found||(c[0]+" "+c[1]).toLowerCase().includes(q)).forEach(([title,text])=>{const a=el("article","",$("cards"));el("h2",title,a);el("p",text,a);const r=el("div","",a);r.className="row";const b=el("button","Скопировать в 1 клик",r);b.className="go";b.onclick=()=>copy(text);if(/WhatsApp:/.test(title))el("button","Открыть в WhatsApp",r).onclick=()=>wa(text)});
+if(!$("cards").children.length)el("p","Ничего не найдено. Очистите поиск.",$("cards"));
+offer()}
+["ru","az"].forEach(l=>$(l).onclick=()=>{lang=l;render()});
+["q","client"].forEach(i=>$(i).addEventListener("input",render));
+["plan","xname","xprice","months","profit"].forEach(i=>$(i).addEventListener("input",offer));
+$("copyOffer").onclick=()=>copy($("offer").value);
+$("waOffer").onclick=()=>wa($("offer").value);
+$("dl").onclick=()=>{const a=document.createElement("a"),h=URL.createObjectURL(new Blob([SOURCE],{type:"text/html;charset=utf-8"}));a.href=h;a.download="renando_sales_console.html";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(h),1000)};
+$("profit").value=cur[5];
+render();
+</script>
+</body>
+</html>

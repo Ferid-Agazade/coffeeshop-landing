@@ -1,0 +1,257 @@
+{
+  "meta": {
+    "studio": "RENANDO",
+    "city": "Baku",
+    "currency": "AZN",
+    "contact": {
+      "whatsapp": "WHATSAPP_NUMBER",
+      "link": "https://wa.me/WHATSAPP_NUMBER"
+    },
+    "offer": {
+      "setup_azn": 150,
+      "monthly_azn": 30,
+      "delivery_hours": 24,
+      "payment": "после проверки готового сайта"
+    },
+    "formula": "clients = ceil((150 + 30 + ad_budget) / (average_check * gross_margin))",
+    "rules": [
+      "Считать только новых клиентов, которые пришли благодаря сайту: спрашивать 'откуда узнали' или смотреть текст заявки из WhatsApp.",
+      "Не обещать окупаемость за неделю и место в Google.",
+      "Перед отправкой подставить средний чек и маржу клиента."
+    ]
+  },
+  "roi_calculators_by_niche": [
+    {
+      "id": "perfume",
+      "niche": {
+        "az": "Niş parfümeriya",
+        "ru": "Нишевая парфюмерия"
+      },
+      "inputs": {
+        "average_check_azn": 120,
+        "gross_margin": 0.4,
+        "check_source": "допущение",
+        "margin_status": "допущение, замените цифрой клиента"
+      },
+      "margin_per_client_azn": 48.0,
+      "clients_to_cover_180_azn": 4,
+      "clients_to_cover_230_azn_with_50_azn_ads": 5,
+      "clients_per_month_to_cover_support_30_azn": 1,
+      "pitch": {
+        "az": "Ayda 4 əlavə satış 150 manatlıq saytı və ilk ayın 30 manatını çıxarır. Müştəri ətri, qiyməti görür və birbaşa WhatsApp-a yazır.",
+        "ru": "4 дополнительные продажи закрывают сайт за 150 и первый месяц за 30. Клиент видит аромат, цену и сразу пишет в WhatsApp."
+      }
+    },
+    {
+      "id": "dentistry",
+      "niche": {
+        "az": "Stomatologiya",
+        "ru": "Стоматология"
+      },
+      "inputs": {
+        "average_check_azn": 50,
+        "gross_margin": 0.5,
+        "check_source": "ориентир: объявление о чистке за 50 AZN на lalafo.az",
+        "margin_status": "допущение, замените цифрой клиента"
+      },
+      "margin_per_client_azn": 25.0,
+      "clients_to_cover_180_azn": 8,
+      "clients_to_cover_230_azn_with_50_azn_ads": 10,
+      "clients_per_month_to_cover_support_30_azn": 2,
+      "pitch": {
+        "az": "8 əlavə pasiyent ilk ayın 180 manatını çıxarır. Təkrar gəlişlər və daha bahalı müalicə bu hesaba daxil deyil.",
+        "ru": "8 дополнительных пациентов закрывают 180 манат первого месяца. Повторные визиты и дорогое лечение сюда не входят."
+      }
+    },
+    {
+      "id": "detailing",
+      "niche": {
+        "az": "Avto detailing",
+        "ru": "Детейлинг"
+      },
+      "inputs": {
+        "average_check_azn": 120,
+        "gross_margin": 0.55,
+        "check_source": "допущение",
+        "margin_status": "допущение, замените цифрой клиента"
+      },
+      "margin_per_client_azn": 66.0,
+      "clients_to_cover_180_azn": 3,
+      "clients_to_cover_230_azn_with_50_azn_ads": 4,
+      "clients_per_month_to_cover_support_30_azn": 1,
+      "pitch": {
+        "az": "3 əlavə maşın ilk ayın xərcini çıxarır. Müştəri xidməti və qiyməti əvvəlcədən görür, sizə hazır sualla yazır.",
+        "ru": "3 дополнительные машины закрывают расходы первого месяца. Клиент заранее видит услугу и цену и пишет уже с конкретным вопросом."
+      }
+    },
+    {
+      "id": "coffee",
+      "niche": {
+        "az": "Kofexana",
+        "ru": "Кофейня"
+      },
+      "inputs": {
+        "average_check_azn": 10,
+        "gross_margin": 0.65,
+        "check_source": "допущение",
+        "margin_status": "допущение, замените цифрой клиента"
+      },
+      "margin_per_client_azn": 6.5,
+      "clients_to_cover_180_azn": 28,
+      "clients_to_cover_230_azn_with_50_azn_ads": 36,
+      "clients_per_month_to_cover_support_30_azn": 5,
+      "pitch": {
+        "az": "Təkcə kofe ilə 28 əlavə çek lazımdır. Ona görə tort sifarişi, kiçik tədbir və keyterinq üçün WhatsApp düyməsinə vurğu edin.",
+        "ru": "Только на кофе нужно 28 дополнительных чеков. Поэтому делайте упор на заказ тортов, мини-мероприятия и кейтеринг через WhatsApp."
+      }
+    },
+    {
+      "id": "cosmetology",
+      "niche": {
+        "az": "Kosmetologiya",
+        "ru": "Косметология"
+      },
+      "inputs": {
+        "average_check_azn": 60,
+        "gross_margin": 0.6,
+        "check_source": "допущение",
+        "margin_status": "допущение, замените цифрой клиента"
+      },
+      "margin_per_client_azn": 36.0,
+      "clients_to_cover_180_azn": 5,
+      "clients_to_cover_230_azn_with_50_azn_ads": 7,
+      "clients_per_month_to_cover_support_30_azn": 1,
+      "pitch": {
+        "az": "5 əlavə müştəri ilk ayı çıxarır. Xidmət, qiymət və yazılış bir səhifədədir, Direct-də eyni suala cavab azalır.",
+        "ru": "5 дополнительных клиенток закрывают первый месяц. Услуги, цены и запись на одной странице, меньше одинаковых вопросов в Direct."
+      }
+    },
+    {
+      "id": "barbershop",
+      "niche": {
+        "az": "Barbershop",
+        "ru": "Барбершоп"
+      },
+      "inputs": {
+        "average_check_azn": 20,
+        "gross_margin": 0.5,
+        "check_source": "допущение",
+        "margin_status": "допущение, замените цифрой клиента"
+      },
+      "margin_per_client_azn": 10.0,
+      "clients_to_cover_180_azn": 18,
+      "clients_to_cover_230_azn_with_50_azn_ads": 23,
+      "clients_per_month_to_cover_support_30_azn": 3,
+      "pitch": {
+        "az": "18 əlavə gəliş lazımdır. Bir daimi müştəri ayda 2 dəfə gəlirsə, bu 9 yeni daimi müştəri deməkdir.",
+        "ru": "Нужно 18 дополнительных визитов. Если постоянный клиент ходит 2 раза в месяц, это 9 новых постоянных."
+      }
+    }
+  ],
+  "objection_replies": [
+    {
+      "question": {
+        "az": "Instagram var, sayt nəyimə lazımdır?",
+        "ru": "Зачем сайт, если есть Instagram?"
+      },
+      "answer": {
+        "az": "Instagram qalır. Sayt qiyməti, ünvanı və yazılışı axtarmadan göstərir və zamanla Google-dan da müştəri gətirə bilər.",
+        "ru": "Instagram остаётся. Сайт показывает цену, адрес и запись без поисков по постам и со временем может приводить людей из Google."
+      }
+    },
+    {
+      "question": {
+        "az": "Pulunu necə çıxaracaq?",
+        "ru": "Как это окупится?"
+      },
+      "answer": {
+        "az": "Gəlin sizin rəqəmlə sayaq. 180 manatı bir müştəridən qalan qazanca bölün. Alınan say ilk ayın həddidir.",
+        "ru": "Посчитаем на ваших цифрах. Делим 180 манат на то, что остаётся с одного клиента. Это порог первого месяца."
+      }
+    }
+  ],
+  "whatsapp_voice_scripts": [
+    {
+      "id": "perfume",
+      "trigger": "клиент открыл демо-ссылку",
+      "script": {
+        "az": "Salam, demoya baxdınız. Instagram qalır, o vitrindir. Sayt isə ətirləri, qiymətləri bir yerdə göstərir, müştəri birbaşa WhatsApp-a yazır. 150 manatdır, aylıq dəstək 30. Ayda təxminən 4 əlavə satış bunu çıxarır. Ödəniş hazır saytı yoxlayandan sonra. Ətirlərin siyahısını göndərin, başlayaq?",
+        "ru": "Салам, вы посмотрели демо. Instagram остаётся, это ваша витрина. А на сайте ароматы и цены в одном месте, и клиент сразу пишет в WhatsApp. Стоит 150, сопровождение 30 в месяц. Примерно 4 лишние продажи это закрывают. Оплата после проверки готового сайта. Скинете список ароматов, начнём?"
+      }
+    },
+    {
+      "id": "dentistry",
+      "trigger": "клиент открыл демо-ссылку",
+      "script": {
+        "az": "Salam doktor. Demo linkə baxdınız. Pasiyent axtaranda xidməti, ünvanı və qiyməti tez görmək istəyir. Saytda hamısı bir səhifədədir, yazılış WhatsApp-a gəlir. 150 manat, aylıq 30. Hazır olanda yoxlayırsınız, sonra ödəyirsiniz. Xidmət siyahısını göndərin, sizin adınıza yığaq?",
+        "ru": "Салам, доктор. Вы открывали демо. Пациент хочет быстро увидеть услугу, адрес и цену. На сайте всё на одной странице, а запись приходит в WhatsApp. 150 манат и 30 в месяц. Сначала проверяете готовое, потом платите. Пришлёте список услуг, соберём под вашу клинику?"
+      }
+    },
+    {
+      "id": "detailing",
+      "trigger": "клиент открыл демо-ссылку",
+      "script": {
+        "az": "Salam. Demonu gördünüz. Keramika, polirovka, kimyəvi təmizləmə, hər biri qiyməti və şəkli ilə. Müştəri Direct-də itmir, birbaşa WhatsApp-a yazır. Sayt 150, dəstək ayda 30. Təxminən 3 əlavə maşın ilk ayı çıxarır. 5, 6 yaxşı iş şəkli göndərin, hazır olanda baxıb ödəyərsiniz. Razısınız?",
+        "ru": "Салам. Вы видели демо. Керамика, полировка, химчистка, у каждой услуги цена и фото. Клиент не теряется в Direct и сразу пишет в WhatsApp. Сайт 150, сопровождение 30. Примерно 3 лишние машины закрывают первый месяц. Скиньте 5 или 6 фото работ, готовое посмотрите и оплатите. Договорились?"
+      }
+    },
+    {
+      "id": "coffee",
+      "trigger": "клиент открыл демо-ссылку",
+      "script": {
+        "az": "Salam. Demoya baxdınız. Açığı, təkcə fincan kofe üçün sayt tez çıxmır. Amma tort sifarişi, ad günü və ofisə keyterinq gətirirsə, hesab dəyişir. Menyu, ünvan, sifariş düyməsi bir yerdə olur. 150 manat, aylıq 30, ödəniş yoxlayandan sonra. Sifariş qəbul edirsinizsə, menyunu göndərin.",
+        "ru": "Салам. Вы посмотрели демо. Честно, только на чашке кофе сайт окупается медленно. А если через него идут торты, дни рождения и кейтеринг в офисы, счёт другой. Меню, адрес и кнопка заказа в одном месте. 150 манат, 30 в месяц, оплата после проверки. Если берёте заказы, пришлите меню."
+      }
+    },
+    {
+      "id": "cosmetology",
+      "trigger": "клиент открыл демо-ссылку",
+      "script": {
+        "az": "Salam. Demoya baxdınız. Müştəriləriniz yəqin eyni şeyi soruşur: neçəyədir, harada yerləşirsiniz. Saytda xidmət, qiymət və yazılış hazır durur. Instagram bio-ya linki qoyursunuz, vəssalam. 150 manat, dəstək 30. Yoxlayıb bəyənsəniz ödəyirsiniz. Qiymət siyahısını göndərərsiniz?",
+        "ru": "Салам. Вы посмотрели демо. У вас наверняка спрашивают одно и то же: сколько стоит и где вы. На сайте услуги, цены и запись уже лежат. Ссылку ставите в шапку Instagram, и всё. 150 манат, сопровождение 30. Оплата, если проверите и понравится. Пришлёте прайс?"
+      }
+    },
+    {
+      "id": "barbershop",
+      "trigger": "клиент открыл демо-ссылку",
+      "script": {
+        "az": "Salam qardaş. Demonu açdın. İnsta işləri göstərir, sayt isə qiyməti, ünvanı, yazılışı bir kliklə verir. Google-da hazır axtaran adam da zamanla səni tapa bilər. 150 manat, ayda 30. Əvvəl hazır variantı yoxlayırsan, sonra pul. Qiymətləri və 4 şəkil at, yığım?",
+        "ru": "Салам, брат. Ты открывал демо. Инста показывает работы, а сайт в один клик даёт цену, адрес и запись. Со временем тебя смогут находить и те, кто ищет в Google. 150 манат, 30 в месяц. Сначала проверяешь готовый вариант, потом деньги. Кинь прайс и 4 фото, собираю?"
+      }
+    }
+  ],
+  "upsell_30azn_monthly_scripts": [
+    {
+      "id": "prices",
+      "situation": "Цены меняются",
+      "script": {
+        "az": "Qiymət dəyişəndə sayt köhnə qalsa, müştəri ilə mübahisə olur. 30 manata qiyməti bizə yazırsınız, biz dəyişirik. Saytla birlikdə qoşaq?",
+        "ru": "Если цена изменилась, а на сайте старая, будет спор с клиентом. За 30 манат пишете нам новую цену, мы меняем. Подключаем вместе с сайтом?"
+      }
+    },
+    {
+      "id": "promos",
+      "situation": "Акции и праздники",
+      "script": {
+        "az": "Novruz, 8 Mart, yay endirimi. Aksiya saytda vaxtında görünməlidir. Mətni və şəkli göndərirsiniz, qalanı bizdədir. Gündə təxminən 1 manat. Aktiv edək?",
+        "ru": "Новруз, 8 Марта, летние скидки. Акция должна появиться на сайте вовремя. Присылаете текст и фото, остальное на нас. Это около 1 маната в день. Включаем?"
+      }
+    },
+    {
+      "id": "time",
+      "situation": "Нет времени разбираться",
+      "script": {
+        "az": "Sizin işiniz müştəridir, kod deyil. Nəsə açılmasa və ya düymə işləməsə, bizə yazırsınız, biz baxırıq. Ayda 30 manat. İlk aydan qoşaq?",
+        "ru": "Ваше дело клиенты, а не код. Что-то не открывается или кнопка не работает, пишете нам, мы разбираемся. 30 манат в месяц. Подключаем с первого месяца?"
+      }
+    },
+    {
+      "id": "choice",
+      "situation": "Два варианта при заказе",
+      "script": {
+        "az": "İki variant var. Birinci, 150 manat, saytı alırsınız. İkinci, 150 üstəgəl ayda 30, qiymət, aksiya və şəkilləri biz yeniləyirik. Çox dəyişiklik olursa, ikinci rahatdır. Hansını yazım?",
+        "ru": "Есть два варианта. Первый: 150 манат, получаете сайт. Второй: 150 плюс 30 в месяц, цены, акции и фото обновляем мы. Если изменения бывают часто, удобнее второй. Какой записать?"
+      }
+    }
+  ]
+}

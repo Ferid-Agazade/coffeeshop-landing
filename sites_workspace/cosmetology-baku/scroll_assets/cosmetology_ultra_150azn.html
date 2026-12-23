@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="az"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pure Skin · Bakı</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px Arial,sans-serif;--line:color-mix(in srgb,currentColor 20%,transparent);--pad:6vw}
+.bar{--bg:#151310;--ink:#fff3df;--tone:#e7b478;--panel:#201e19;--glow:#63432b}
+.skin{--bg:#eff6f3;--ink:#103d40;--tone:#226c70;--panel:#fff;--glow:#9ed3cb}
+header,footer,.row,.end,nav,.brand,.cta,.choice{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{position:fixed;inset:0 0 auto;z-index:3;height:80px;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px);padding:0 var(--pad);border-bottom:1px solid var(--line)}
+a,button,select{color:inherit;text-decoration:none;cursor:pointer;font:inherit}
+.brand{font: bold 24px Georgia;letter-spacing:-1px;gap:10px}
+.skin .brand{font-weight:400;letter-spacing:2px}
+.brand svg{width:36px;height:38px;fill:none;stroke:var(--tone);stroke-width:1.45}
+select{background:transparent;border:none;padding:10px 0;font-size:13px}
+option{background:var(--bg);color:var(--ink)}
+nav{gap:22px}nav a{font-size:13px;padding:12px 19px;border:1px solid var(--line);border-radius:40px}
+#story{height:300vh}
+.stage{height:100vh;height:100svh;position:sticky;top:0;overflow:hidden;background:radial-gradient(ellipse 47% 68% at 73% 49%,var(--glow),transparent)}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.copy{position:absolute;left:var(--pad);top:51%;transform:translateY(-50%);width:45%}
+small,.eyebrow,.end,footer{font:600 11px/1.45 Arial;letter-spacing:2px;text-transform:uppercase}
+.eyebrow,small,i{color:var(--tone)}
+.eyebrow:before{content:"";display:inline-block;width:36px;height:1px;vertical-align:middle;background:currentColor;margin-right:14px}
+h1,h2,strong{font:normal clamp(54px,7.45vw,135px)/.99 Georgia,serif;letter-spacing:-.056em;margin:28px 0}
+h1 i{display:block}
+p{line-height:1.55;opacity:.79;max-width:370px;margin:20px 0 29px}
+.cta{border:0;border-radius:60px;background:var(--tone);color:var(--bg);padding:18px 25px;width:fit-content;gap:30px;font-weight:bold;font-size:14px}
+.cta:after{content:"↗";font-size:20px;line-height:1}
+.cta:hover,nav a:hover{background:var(--ink);color:var(--bg)}
+.end{position:absolute;inset:auto var(--pad) 5%;font-size:10px}
+.track{display:flex;align-items:center;gap:15px}
+.line{width:12vw;background:var(--line);height:2px}
+#progress{height:100%;background:var(--tone)}
+#book{padding:110px var(--pad) 80px;display:grid;grid-template-columns:1.15fr 1fr;gap:7vw;border-top:1px solid var(--line)}
+h2{font-size:clamp(40px,5vw,82px)}
+.choice{cursor:pointer;border-top:1px solid var(--line);padding:23px 0}
+.choice span{flex:1}
+input{accent-color:var(--tone);width:21px;height:21px;cursor:pointer}
+aside{background:var(--panel);padding:clamp(22px,3.3vw,60px);border-radius:22px;align-self:start}
+aside select{width:100%;font-size:17px;border-bottom:1px solid var(--line);margin:12px 0 24px}
+strong{font-size:40px;display:block;margin:17px 0}
+aside p{font-size:14px;margin:14px 0}
+aside .cta{margin:25px 0 16px;width:100%}
+button:disabled{opacity:.45;cursor:default}
+textarea{width:100%;font:15px/1.5 Arial;padding:12px;border-radius:10px}
+footer{border-top:1px solid var(--line);padding:30px var(--pad)}
+@media(max-width:760px){
+header{height:60px}.brand{font-size:18px;gap:5px}.brand svg{width:25px}nav{gap:10px}nav a{display:none}
+.stage{background:radial-gradient(ellipse 66% 34% at 50% 70%,var(--glow),transparent)}
+.copy{top:calc(60px + 3svh);transform:none;width:90%}
+h1{font-size:min(13vw,7.2svh);margin:1.8svh 0}
+.copy p{font-size:14px;margin:1.5svh 0 2svh;line-height:1.3;max-width:88vw}
+.cta{padding:14px 19px;font-size:13px}
+.end{bottom:3%;font-size:9px;letter-spacing:1px}.eyebrow{font-size:9px}
+#book{display:block;padding-top:82px}aside{margin-top:25px}
+footer{letter-spacing:1px}
+}
+@media(max-height:690px){.copy p{display:none}.copy h1{margin:12px 0;font-size:min(10vh,11vw)}}
+@media(max-height:510px){.copy{width:48%;top:46%;transform:translateY(-30%)}.eyebrow{display:none}.copy h1{font-size:9vh}header{height:50px}.end{bottom:2%}}
+</style>
+<body class="skin">
+<header><a href="#" class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="20" rx="9" ry="18"/><ellipse cx="20" cy="20" rx="9" ry="18" transform="rotate(60 20 20)"/><ellipse cx="20" cy="20" rx="9" ry="18" transform="rotate(-60 20 20)"/></svg>Pure Skin</a>
+<nav><select id="lang" aria-label="Dil / Язык / Language"><option>AZ</option><option>RU</option><option>EN</option></select>
+<select id="currency" aria-label="Valyuta / Валюта / Currency"><option>AZN</option><option>USD</option><option>EUR</option></select><a href="#book" data-t="go"></a></nav></header>
+<main><section id="story"><div class="stage">
+<canvas aria-hidden="true"></canvas>
+<div class="copy"><div class="eyebrow" data-t="tag"></div><h1><span data-t="title"></span><i data-t="sub"></i></h1>
+<p data-t="intro"></p><a class="cta" href="#book" data-t="action"></a></div>
+<div class="end"><a href="#book">↓ &nbsp; <span data-t="down"></span></a><div class="track"><span id="caption"></span><div class="line"><div id="progress"></div></div><span id="count"></span> / 60</div></div>
+</div></section>
+<section id="book"><div><small data-t="list"></small><h2 data-t="calc"></h2><div id="services"></div></div>
+<aside><small data-t="total"></small><div aria-live="polite"><strong id="sum"></strong><p id="detail"></p></div>
+<button id="send" class="cta"></button><p data-t="note"></p><div id="preview" hidden><p data-t="demo"></p><textarea rows="7" readonly aria-label="WhatsApp"></textarea></div></aside></section></main>
+<footer>Pure Skin · BAKU<a href="#">↑ <span data-t="up"></span></a></footer>
+<script>
+'use strict';
+const phone='WHATSAPP_NUMBER', bar=false, rates={AZN:1,USD:1.70,EUR:1.95};
+const dict={"down":["Aşağı","Вниз","Scroll"],"up":["Yuxarı","Наверх","Back up"],"go":["Qeydiyyat","Записаться","Book a visit"],"total":["Təxmini məbləğ","Предварительная сумма","Estimated total"],"empty":["Xidmət seçin","Выберите услугу","Choose a service"],"when":["Hansı saatlar boşdur?","Какое время свободно?","What times are available?"],"note":["Demo qiymətlər və nümunə məzənnələr. Vaxtı WhatsApp-da təsdiqləyirik.","Цены и курсы для примера. Время подтвердим в WhatsApp.","Sample prices and exchange rates. We confirm times on WhatsApp."],"demo":["Demo rejimi. Nömrə qoşulmayıb. Mesajı kopyalaya bilərsiniz.","Демо. Номер не подключён. Текст заявки можно скопировать.","Demo mode. No number connected. You can copy the message below."],"tag":["Estetik kosmetologiya · Bakı","Косметология · Баку","Aesthetic clinic · Baku"],"title":["Dərinizə","Уход за","Care for"],"sub":["qulluq","кожей","your skin"],"intro":["Maraqlandığınız prosedurları seçin. Konsultasiyada kosmetoloqla qulluq planını müzakirə edin.","Выберите процедуры и обсудите план ухода с косметологом на консультации.","Select the treatments you’re interested in and discuss your routine at a consultation."],"action":["Prosedurları seçin","Выбрать процедуры","Explore treatments"],"list":["Prosedurlar","Процедуры","Treatments"],"calc":["Qulluq planı","План ухода","Your care plan"],"wa":["WhatsApp ilə konsultasiya","Консультация в WhatsApp","Request a visit via WhatsApp"],"hello":["Salam, Pure Skin! Konsultasiyaya yazılmaq istəyirəm. Məni bu xidmətlər maraqlandırır.","Здравствуйте, Pure Skin! Хочу записаться на консультацию. Меня интересуют следующие услуги.","Hello Pure Skin, I’d like to book a consultation to discuss these services."],"s0":["İlkin konsultasiya","Первичная консультация","Initial consultation"],"s1":["Nəmləndirici qulluq","Увлажняющий уход","Hydrating facial"],"s2":["Üz təmizlənməsi","Чистка лица","Cleansing facial"],"s3":["Üz masajı","Массаж лица","Facial massage"],"c0":["Serum","Сыворотка","Serum"],"c1":["Mikrosferlər","Микросферы","Microspheres"],"c2":["Hialuron turşusu","Гиалуроновая кислота","Hyaluronic acid"]}, prices=[25,65,75,40];
+const $=s=>document.querySelector(s), lang=$('#lang'),cur=$('#currency'),master=$('#master');
+let ix=0, message='',selected=new Set([0]),phase=0;
+const t=k=>dict[k][ix],money=n=>(n/rates[cur.value]).toFixed(cur.value==='AZN'?0:2)+' '+cur.value;
+function update(){
+ let ids=prices.map((_,i)=>i).filter(i=>selected.has(i)),discount=bar&&selected.has(0)&&selected.has(1)?5:0;
+ let fee=master?+master.value:0,total=ids.length?ids.reduce((s,i)=>s+prices[i],fee)-discount:0;
+ let labels=ids.map(i=>t('s'+i)).join(', ');
+ $('#sum').textContent=money(total);
+ $('#detail').textContent=[labels||t('empty'),discount?t('save')+' −'+money(discount):'',cur.value==='AZN'?'':total+' AZN'].filter(Boolean).join(' · ');
+ $('#send').disabled=!ids.length;
+ message=[t('hello'),labels,master?t('who')+': '+master.selectedOptions[0].text:'',t('total')+': '+money(total)+(cur.value==='AZN'?'':' ('+total+' AZN)'),t('when')].filter(Boolean).join('\n');
+ $('textarea').value=message;$('#preview').hidden=true;
+}
+function render(){
+ ix=lang.selectedIndex;document.documentElement.lang=lang.value.toLowerCase();
+ document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t(el.dataset.t));
+ $('#send').textContent=t('wa');
+ if(master){master.options[0].text=t('any');master.options[2].text='Rauf · +'+money(5)}
+ $('#services').replaceChildren();
+ prices.forEach((n,i)=>{
+ let row=document.createElement('label');row.className='choice';
+ row.innerHTML='<input type="checkbox"><span>'+t('s'+i)+'</span><b>'+money(n)+'</b>';
+ let box=row.firstChild;box.checked=selected.has(i);box.onchange=()=>{box.checked?selected.add(i):selected.delete(i);update()};
+ $('#services').append(row);
+ }); update();paint()
+}
+lang.onchange=cur.onchange=render;if(master)master.onchange=update;
+$('#send').onclick=()=>{
+ if(/^\d{7,15}$/.test(phone))window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');
+ else{$('#preview').hidden=false;$('textarea').select()}
+};
+const cv=$('canvas'),g=cv.getContext('2d'),frames=[],stage=$('.stage');
+let w,h,dpr,queued=false;
+function gradient(x,y,a,b,...colors){
+ const v=g.createLinearGradient(x,y,a,b);colors.forEach((c,i)=>v.addColorStop(i/(colors.length-1),c));return v
+}
+function path(d,fill,stroke,width=1){
+ const p=new Path2D(d);
+ if(fill){g.fillStyle=fill;g.fill(p)}
+ if(stroke){g.lineWidth=width;g.strokeStyle=stroke;g.stroke(p)}
+}
+function oval(x,y,r,s,fill,stroke,l=1){
+ g.beginPath();g.ellipse(x,y,r,s,0,0,Math.PI*2);
+ if(fill){g.fillStyle=fill;g.fill()}
+ if(stroke){g.strokeStyle=stroke;g.lineWidth=l;g.stroke()}
+}
+function box(x,y,a,b,r,c){g.beginPath();g.roundRect(x,y,a,b,r);g.fillStyle=c;g.fill()}
+function local(x,y,r,fn){g.save();g.translate(x,y);g.rotate(r);fn();g.restore()}
+function label(str,y,size,c){g.fillStyle=c;g.font=size+'px Georgia';g.textAlign='center';g.fillText(str,0,y)}
+function barber(p){
+ const gold=['#674427','#f5c38b','#fff1c0','#b8793c','#58351d','#f9ce91'],steel=['#373633','#ddd8c9','#77746c','#fff9e7','#615e5b'];
+ local(73-40*p,88-36*p,-.21+p*.45,()=>{
+ g.shadowColor='#0008';g.shadowBlur=24;g.shadowOffsetY=20;
+ oval(0,12,134,134,'#121211');g.shadowColor='transparent';
+ for(let k=0;k<3;k++)oval(0,9-k*5,133,133,gradient(-140,-80,122,60,...gold));
+ oval(0,0,127,127,gradient(-100,-100,80,90,'#474338','#151512','#312b24'),'#131212',5);
+ for(let r of [112,107,64])oval(0,0,r,r,null,'#cb9f68');
+ label('B A K U',-80,14,'#ebc992');label('N°7',16,54,'#f3d29e');label('M A T T E   C L A Y',88,12,'#ebc992')
+ });
+ local(-80+45*p,-52+65*p,-.55+p*.25,()=>{
+ g.shadowColor='#0008';g.shadowBlur=18;
+ for(let side of [-1,1])local(0,0,-side*(.2+.23*Math.sin(p*Math.PI*3)**2),()=>{
+ let m=gradient(-14,0,14,0,...gold);
+ path('M-12 6 Q-10 -180 3 -249 L11 -8 L7 12 Z',gradient(-12,0,11,0,...steel));
+ path('M-12 0 Q-10 -140 3 -249 L-4 -6Z','#fff9');
+ path('M0 0 Q0 92 '+side*21+' 130',null,m,13);
+ oval(29*side,159,29,37,null,gradient(-63,116,50,189,...gold),12)
+ });
+ oval(0,0,15,15,gradient(-15,0,15,0,...gold),'#432b13',2);oval(0,0,6,6,'#42301f');path('M-4 2 L4 -2',null,'#e7ca9e',2)
+ });
+ local(194-29*p,-77+50*p,.56-.29*p,()=>{
+ local(0,0,-1.43+1.18*p,()=>{
+ path('M-17 18 Q-23 -50 -23 -190 Q-24 -215 0 -219 L48 -218 Q36 -195 46 -38 Q14 -39 12 11Z',gradient(-24,0,47,0,...steel));
+ path('M44 -216 Q32 -180 44 -40',null,'#fffcea',3);
+ path('M-16 -194 L-10 -36',null,'#32312d',3)
+ });
+ path('M-19 0 Q-12 -28 15 -12 Q45 131 15 259 Q-4 292 -37 259 Q-3 154 -19 0Z',gradient(-32,0,33,0,'#100e0a','#784322','#29150f','#834c29','#190f0c'),'#daa561',3);
+ for(let i=0;i<11;i++)path('M'+(i*2-15)+' 24 q22 130 -8 223',null,'#efaf6a33');
+ for(let y of [0,246])oval(y?-6:0,y,9,9,gradient(-14,0,10,0,...gold))
+ })
+}
+function bubble(x,y,r){
+ let v=g.createRadialGradient(x-r*.36,y-r*.45,0,x,y,r);
+ ['#fff','#fbffff44','#7abfb922','#45989466','#f8ffffcc','#448f8988'].forEach((c,i)=>v.addColorStop([0,.19,.64,.86,.97,1][i],c));
+ oval(x,y,r,r,v);oval(x-r*.35,y-r*.46,r*.13,r*.09,'#fff')
+}
+function serum(p){
+ const glass=['#257772','#daf7f4','#fcffff','#80c8bf','#52a49f','#d0f9f3','#247571'],metal=['#526e71','#fff','#c4d2d0','#6f918e','#fff','#91aca8'];
+ for(let j=0;j<22;j++){
+ let a=j*2.4+p*2,r=178+76*Math.sin(j*7)**2;
+ bubble(Math.cos(a)*r,Math.sin(a)*r-20,7+29*Math.cos(j*4)**4)
+ }
+ local(0,20+p*30,-.21+.34*p,()=>{
+ local(0,-120*p,0,()=>{
+ box(-15,-105,30,169,15,gradient(-15,0,15,0,...glass));
+ box(-39,-275,78,128,38,gradient(-39,0,39,0,'#b1caca','#fff','#edf7f6','#9fbbbb'));
+ box(-75,-179,150,89,9,gradient(-75,0,75,0,...metal));
+ box(-75,-113,150,4,1,'#48696666')
+ });
+ box(-60,-92,120,45,8,gradient(-60,0,60,0,...glass));
+ for(let y=-86;y<-50;y+=10)box(-62,y,124,4,2,'#fff9');
+ path('M-58 -62 Q-126 -55 -126 2 L-126 216 Q-126 251 -93 251 H93 Q126 251 126 216 V2 Q126 -55 58 -62 Z',gradient(-126,0,126,0,...glass),'#ffffffaa',3);
+ box(-115,0,230,230,21,gradient(0,0,0,235,'#edffff44','#1d969065','#17696388','#ecffff99'));
+ oval(0,0,115,11,'#cafffa77','#ffffffaa');
+ box(-124,22,248,175,3,gradient(-124,0,124,0,'#b6cfcb','#fffffa','#f0f6f2','#b8d2ce'));
+ label('P U R E',79,32,'#164a48');label('S K I N',103,16,'#164a48');label('Hyaluronic Serum',152,18,'#164a48');label('30 mL',179,12,'#164a48');
+ box(-109,-14,8,230,4,'#ffffff66');
+ });
+ bubble(-149+24*Math.sin(p*6),112-86*p,43);bubble(148,55-180*p,27)
+}
+function paint(){
+ queued=false;
+ let raw=Math.min(1,Math.max(0,-$('#story').getBoundingClientRect().top/Math.max(1,$('#story').offsetHeight-h)));
+ phase=matchMedia('(prefers-reduced-motion: reduce)').matches?0:raw;
+ let k=Math.round(59*phase),im=frames[k];
+ $('#progress').style.width=(k+1)/.6+'%';$('#count').textContent=String(k+1).padStart(2,'0');$('#caption').textContent=t('c'+Math.floor(k/20));
+ g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,w,h);
+ let mobile=w<=760&&h>510,top=mobile?$('.copy').getBoundingClientRect().bottom-stage.getBoundingClientRect().top:65;
+ let area=h-top-48,scale=Math.min((mobile?w*.95:w*.54)/620,area/660);
+ let x=w*(mobile?.5:.727),y=top+area*.51;
+ if(im){
+ let z=Math.min((mobile?w:w*.55)/im.width,area/im.height);
+ g.drawImage(im,x-im.width*z/2,y-im.height*z/2,im.width*z,im.height*z);return
+ }
+ local(x,y,0,()=>{
+ g.scale(scale,scale);
+ for(let r of [248,290])oval(0,0,r,r,null,bar?'#f6d2a329':'#ffffff99',1.4);
+ for(let j=0;j<60;j++)local(0,0,j*Math.PI/30,()=>box(-1,280,2,j%5?4:10,1,bar?'#ffdcaa66':'#24686555'));
+ (bar?barber:serum)(phase)
+ })
+}
+function schedule(){if(!queued){queued=true;requestAnimationFrame(paint)}}
+function resize(){w=cv.clientWidth;h=cv.clientHeight;dpr=Math.min(devicePixelRatio,2);cv.width=w*dpr;cv.height=h*dpr;schedule()}
+addEventListener('scroll',schedule,{passive:true});addEventListener('resize',resize);
+resize();render();
+let next=1;
+function loadFrame(n){
+ const img=new Image();
+ img.onload=()=>{frames[n-1]=img;schedule();if(n===1){for(let i=0;i<4;i++)loadFrame(++next)}else if(next<60)loadFrame(++next)};
+ img.onerror=()=>{if(n!==1&&next<60)loadFrame(++next)};
+ img.src='frames/frame_'+String(n).padStart(4,'0')+'.webp'
+}
+loadFrame(1);
+</script></body></html>

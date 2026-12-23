@@ -1,0 +1,570 @@
+{
+  "reels_scripts": [
+    {
+      "niche": "coffee",
+      "duration_sec": 18,
+      "hook": {
+        "ru": "$2000 за сайт кофейни?",
+        "az": "Kafe saytı üçün $2000?"
+      },
+      "visual_prompt": "9:16. Стакан на стойке, крупно. Два фото рядом. Развести слои в Kling. Скролл назад на телефоне. Открыть меню и цену сайта. Кнопка WhatsApp",
+      "voiceover_az": "Kafe saytı üçün iki min dollar? Lattenin iki şəklini götürürük. Süd aşağı, buz yuxarı qalxır. Geri sürüşdürürük. Latte yenə stəkandadır. Bakıda saytı bir axşama 150 manata yığırıq",
+      "voiceover_ru": "Две тысячи долларов за сайт кофейни? Берём два фото латте. Молоко уходит вниз, лёд вверх. Листаем обратно. Латте снова в стакане. Баку. За вечер собираем сайт за 150 манатов",
+      "cta": {
+        "ru": "Напишите «Латте» в WhatsApp.",
+        "az": "WhatsApp-da «Latte» yazın."
+      },
+      "storyboard": [
+        {
+          "start_sec": 0,
+          "end_sec": 3,
+          "visual": {
+            "ru": "Стакан на стойке, крупно",
+            "az": "Bardaq piştaxtada, iri plan"
+          },
+          "voice": {
+            "ru": "$2000 за сайт кофейни?",
+            "az": "Kafe saytı üçün $2000?"
+          },
+          "caption": {
+            "ru": "$2000 за сайт кофейни?",
+            "az": "Kafe saytı üçün $2000?"
+          }
+        },
+        {
+          "start_sec": 3,
+          "end_sec": 6,
+          "visual": {
+            "ru": "Два фото рядом",
+            "az": "İki foto yanaşı"
+          },
+          "voice": {
+            "ru": "Берём два фото латте.",
+            "az": "Lattenin iki şəklini götürürük."
+          },
+          "caption": {
+            "ru": "Берём два фото латте.",
+            "az": "Lattenin iki şəklini götürürük."
+          }
+        },
+        {
+          "start_sec": 6,
+          "end_sec": 9,
+          "visual": {
+            "ru": "Развести слои в Kling",
+            "az": "Kling-də qatları ayır"
+          },
+          "voice": {
+            "ru": "Молоко уходит вниз, лёд вверх.",
+            "az": "Süd aşağı, buz yuxarı qalxır."
+          },
+          "caption": {
+            "ru": "Молоко уходит вниз, лёд вверх.",
+            "az": "Süd aşağı, buz yuxarı qalxır."
+          }
+        },
+        {
+          "start_sec": 9,
+          "end_sec": 12,
+          "visual": {
+            "ru": "Скролл назад на телефоне",
+            "az": "Telefonda geri sürüşdür"
+          },
+          "voice": {
+            "ru": "Листаем обратно. Латте снова в стакане.",
+            "az": "Geri sürüşdürürük. Latte yenə stəkandadır."
+          },
+          "caption": {
+            "ru": "Листаем обратно. Латте снова в стакане.",
+            "az": "Geri sürüşdürürük. Latte yenə stəkandadır."
+          }
+        },
+        {
+          "start_sec": 12,
+          "end_sec": 15,
+          "visual": {
+            "ru": "Открыть меню и цену сайта",
+            "az": "Menyunu və saytın qiymətini göstər"
+          },
+          "voice": {
+            "ru": "Баку. За вечер собираем сайт за 150 манатов.",
+            "az": "Bakıda saytı bir axşama 150 manata yığırıq."
+          },
+          "caption": {
+            "ru": "Баку · 1 вечер · 150 AZN",
+            "az": "Bakı · 1 axşam · 150 AZN"
+          }
+        },
+        {
+          "start_sec": 15,
+          "end_sec": 18,
+          "visual": {
+            "ru": "Кнопка WhatsApp",
+            "az": "WhatsApp düyməsi"
+          },
+          "voice": {
+            "ru": "Напишите «Латте» в WhatsApp.",
+            "az": "WhatsApp-da «Latte» yazın."
+          },
+          "caption": {
+            "ru": "Напишите «Латте» в WhatsApp.",
+            "az": "WhatsApp-da «Latte» yazın."
+          }
+        }
+      ]
+    },
+    {
+      "niche": "perfume",
+      "duration_sec": 18,
+      "hook": {
+        "ru": "Витрина за $2000?",
+        "az": "Vitrin saytı 2000 dollara?"
+      },
+      "visual_prompt": "9:16. Флакон на зелёном фоне. Показать две позиции крышки. Лента миниатюр WebP. Провести пальцем до половины. Сменить AZ на RU. Открыть чат с черновиком",
+      "voiceover_az": "Vitrin saytı 2000 dollara? İkinci şəkildə qapaq yuxarıdadır. Keçidi altmış kadra bölürük. Barmağı saxladıq. Qapaq da dayandı. Bakı üçün bir axşama sayt. 150 manat",
+      "voiceover_ru": "Витрина за две тысячи долларов? На втором фото крышка выше. Режем переход на шестьдесят кадров. Остановили палец. Крышка замерла. Сайт для Баку за вечер. 150 манатов",
+      "cta": {
+        "ru": "Пришлите фото флакона.",
+        "az": "Ətir şüşəsinin şəklini göndərin."
+      },
+      "storyboard": [
+        {
+          "start_sec": 0,
+          "end_sec": 3,
+          "visual": {
+            "ru": "Флакон на зелёном фоне",
+            "az": "Yaşıl fonda ətir şüşəsi"
+          },
+          "voice": {
+            "ru": "Витрина за $2000?",
+            "az": "Vitrin saytı 2000 dollara?"
+          },
+          "caption": {
+            "ru": "Витрина за $2000?",
+            "az": "Vitrin saytı 2000 dollara?"
+          }
+        },
+        {
+          "start_sec": 3,
+          "end_sec": 6,
+          "visual": {
+            "ru": "Показать две позиции крышки",
+            "az": "Qapağı iki vəziyyətdə göstər"
+          },
+          "voice": {
+            "ru": "На втором фото крышка выше.",
+            "az": "İkinci şəkildə qapaq yuxarıdadır."
+          },
+          "caption": {
+            "ru": "На втором фото крышка выше.",
+            "az": "İkinci şəkildə qapaq yuxarıdadır."
+          }
+        },
+        {
+          "start_sec": 6,
+          "end_sec": 9,
+          "visual": {
+            "ru": "Лента миниатюр WebP",
+            "az": "WebP kadrlarını göstər"
+          },
+          "voice": {
+            "ru": "Режем переход на шестьдесят кадров.",
+            "az": "Keçidi altmış kadra bölürük."
+          },
+          "caption": {
+            "ru": "Режем переход на шестьдесят кадров.",
+            "az": "Keçidi altmış kadra bölürük."
+          }
+        },
+        {
+          "start_sec": 9,
+          "end_sec": 12,
+          "visual": {
+            "ru": "Провести пальцем до половины",
+            "az": "Səhifəni yarıya qədər sürüşdür"
+          },
+          "voice": {
+            "ru": "Остановили палец. Крышка замерла.",
+            "az": "Barmağı saxladıq. Qapaq da dayandı."
+          },
+          "caption": {
+            "ru": "Остановили палец. Крышка замерла.",
+            "az": "Barmağı saxladıq. Qapaq da dayandı."
+          }
+        },
+        {
+          "start_sec": 12,
+          "end_sec": 15,
+          "visual": {
+            "ru": "Сменить AZ на RU",
+            "az": "AZ-dan RU-ya keç"
+          },
+          "voice": {
+            "ru": "Сайт для Баку за вечер. 150 манатов.",
+            "az": "Bakı üçün bir axşama sayt. 150 manat."
+          },
+          "caption": {
+            "ru": "Баку · 1 вечер · 150 AZN",
+            "az": "Bakı · 1 axşam · 150 AZN"
+          }
+        },
+        {
+          "start_sec": 15,
+          "end_sec": 18,
+          "visual": {
+            "ru": "Открыть чат с черновиком",
+            "az": "Hazır mesajı göstər"
+          },
+          "voice": {
+            "ru": "Пришлите фото флакона.",
+            "az": "Ətir şüşəsinin şəklini göndərin."
+          },
+          "caption": {
+            "ru": "Пришлите фото флакона.",
+            "az": "Ətir şüşəsinin şəklini göndərin."
+          }
+        }
+      ]
+    },
+    {
+      "niche": "detailing",
+      "duration_sec": 18,
+      "hook": {
+        "ru": "Детейлингу нужен сайт за $2000?",
+        "az": "Deteylinqə 2000 dollarlıq sayt lazımdır?"
+      },
+      "visual_prompt": "9:16. Блик на капоте. До и после с одной точки. Увеличить отражение лампы. Скролл туда и обратно. Зафиксировать цену сайта. Показать исходные снимки",
+      "voiceover_az": "Deteylinqə 2000 dollarlıq sayt lazımdır? Kapotu ciladan əvvəl və sonra çəkirik. Lampanın əksinə baxın. Müştəri fərqi özü görür. Bakıda bir axşama yığırıq. 150 manat",
+      "voiceover_ru": "Детейлингу нужен сайт за две тысячи долларов? Снимаем капот до полировки и после. Смотрите на отражение лампы. Клиент сам сравнивает результат. Баку. Вечер на сборку, 150 манатов",
+      "cta": {
+        "ru": "Пришлите два фото в WhatsApp.",
+        "az": "WhatsApp-a iki şəkil göndərin."
+      },
+      "storyboard": [
+        {
+          "start_sec": 0,
+          "end_sec": 3,
+          "visual": {
+            "ru": "Блик на капоте",
+            "az": "Kapotda işıq əksi"
+          },
+          "voice": {
+            "ru": "Детейлингу нужен сайт за $2000?",
+            "az": "Deteylinqə 2000 dollarlıq sayt lazımdır?"
+          },
+          "caption": {
+            "ru": "Детейлингу нужен сайт за $2000?",
+            "az": "Deteylinqə 2000 dollarlıq sayt lazımdır?"
+          }
+        },
+        {
+          "start_sec": 3,
+          "end_sec": 6,
+          "visual": {
+            "ru": "До и после с одной точки",
+            "az": "Eyni bucaqdan əvvəl və sonra"
+          },
+          "voice": {
+            "ru": "Снимаем капот до полировки и после.",
+            "az": "Kapotu ciladan əvvəl və sonra çəkirik."
+          },
+          "caption": {
+            "ru": "Снимаем капот до полировки и после.",
+            "az": "Kapotu ciladan əvvəl və sonra çəkirik."
+          }
+        },
+        {
+          "start_sec": 6,
+          "end_sec": 9,
+          "visual": {
+            "ru": "Увеличить отражение лампы",
+            "az": "Lampanın əksini böyüt"
+          },
+          "voice": {
+            "ru": "Смотрите на отражение лампы.",
+            "az": "Lampanın əksinə baxın."
+          },
+          "caption": {
+            "ru": "Смотрите на отражение лампы.",
+            "az": "Lampanın əksinə baxın."
+          }
+        },
+        {
+          "start_sec": 9,
+          "end_sec": 12,
+          "visual": {
+            "ru": "Скролл туда и обратно",
+            "az": "İrəli və geri sürüşdür"
+          },
+          "voice": {
+            "ru": "Клиент сам сравнивает результат.",
+            "az": "Müştəri fərqi özü görür."
+          },
+          "caption": {
+            "ru": "Клиент сам сравнивает результат.",
+            "az": "Müştəri fərqi özü görür."
+          }
+        },
+        {
+          "start_sec": 12,
+          "end_sec": 15,
+          "visual": {
+            "ru": "Зафиксировать цену сайта",
+            "az": "Saytın qiymətini göstər"
+          },
+          "voice": {
+            "ru": "Баку. Вечер на сборку, 150 манатов.",
+            "az": "Bakıda bir axşama yığırıq. 150 manat."
+          },
+          "caption": {
+            "ru": "Баку · 1 вечер · 150 AZN",
+            "az": "Bakı · 1 axşam · 150 AZN"
+          }
+        },
+        {
+          "start_sec": 15,
+          "end_sec": 18,
+          "visual": {
+            "ru": "Показать исходные снимки",
+            "az": "İlkin fotoları göstər"
+          },
+          "voice": {
+            "ru": "Пришлите два фото в WhatsApp.",
+            "az": "WhatsApp-a iki şəkil göndərin."
+          },
+          "caption": {
+            "ru": "Пришлите два фото в WhatsApp.",
+            "az": "WhatsApp-a iki şəkil göndərin."
+          }
+        }
+      ]
+    },
+    {
+      "niche": "barbershop",
+      "duration_sec": 18,
+      "hook": {
+        "ru": "Сайт барбершопа за $2000?",
+        "az": "Bərbər saytı 2000 dollara?"
+      },
+      "visual_prompt": "9:16. Машинка на графитовом фоне. Положить рядом три насадки. Развести насадки по высоте. Нажать на услугу. Запись экрана с тарифом. Показать заявку без номера",
+      "voiceover_az": "Bərbər saytı 2000 dollara? Saçqırxan və üç başlıq götürürük. Sürüşdürəndə başlıqlar yuxarı qalxır. Aşağıda saç kəsimini və vaxtı seçirik. Bakıda bir axşama hazırlayırıq. 150 manat",
+      "voiceover_ru": "Сайт барбершопа за две тысячи долларов? Берём машинку и три насадки. При прокрутке насадки поднимаются. Ниже выбираем стрижку и время. В Баку собираем за вечер. 150 манатов",
+      "cta": {
+        "ru": "Напишите «Барбер» в WhatsApp.",
+        "az": "WhatsApp-da «Bərbər» yazın."
+      },
+      "storyboard": [
+        {
+          "start_sec": 0,
+          "end_sec": 3,
+          "visual": {
+            "ru": "Машинка на графитовом фоне",
+            "az": "Tünd fonda saçqırxan"
+          },
+          "voice": {
+            "ru": "Сайт барбершопа за $2000?",
+            "az": "Bərbər saytı 2000 dollara?"
+          },
+          "caption": {
+            "ru": "Сайт барбершопа за $2000?",
+            "az": "Bərbər saytı 2000 dollara?"
+          }
+        },
+        {
+          "start_sec": 3,
+          "end_sec": 6,
+          "visual": {
+            "ru": "Положить рядом три насадки",
+            "az": "Üç başlığı yanaşı düz"
+          },
+          "voice": {
+            "ru": "Берём машинку и три насадки.",
+            "az": "Saçqırxan və üç başlıq götürürük."
+          },
+          "caption": {
+            "ru": "Берём машинку и три насадки.",
+            "az": "Saçqırxan və üç başlıq götürürük."
+          }
+        },
+        {
+          "start_sec": 6,
+          "end_sec": 9,
+          "visual": {
+            "ru": "Развести насадки по высоте",
+            "az": "Başlıqları yuxarı qaldır"
+          },
+          "voice": {
+            "ru": "При прокрутке насадки поднимаются.",
+            "az": "Sürüşdürəndə başlıqlar yuxarı qalxır."
+          },
+          "caption": {
+            "ru": "При прокрутке насадки поднимаются.",
+            "az": "Sürüşdürəndə başlıqlar yuxarı qalxır."
+          }
+        },
+        {
+          "start_sec": 9,
+          "end_sec": 12,
+          "visual": {
+            "ru": "Нажать на услугу",
+            "az": "Xidməti seç"
+          },
+          "voice": {
+            "ru": "Ниже выбираем стрижку и время.",
+            "az": "Aşağıda saç kəsimini və vaxtı seçirik."
+          },
+          "caption": {
+            "ru": "Ниже выбираем стрижку и время.",
+            "az": "Aşağıda saç kəsimini və vaxtı seçirik."
+          }
+        },
+        {
+          "start_sec": 12,
+          "end_sec": 15,
+          "visual": {
+            "ru": "Запись экрана с тарифом",
+            "az": "Tarifi ekranda göstər"
+          },
+          "voice": {
+            "ru": "В Баку собираем за вечер. 150 манатов.",
+            "az": "Bakıda bir axşama hazırlayırıq. 150 manat."
+          },
+          "caption": {
+            "ru": "Баку · 1 вечер · 150 AZN",
+            "az": "Bakı · 1 axşam · 150 AZN"
+          }
+        },
+        {
+          "start_sec": 15,
+          "end_sec": 18,
+          "visual": {
+            "ru": "Показать заявку без номера",
+            "az": "Nömrəsiz sorğunu göstər"
+          },
+          "voice": {
+            "ru": "Напишите «Барбер» в WhatsApp.",
+            "az": "WhatsApp-da «Bərbər» yazın."
+          },
+          "caption": {
+            "ru": "Напишите «Барбер» в WhatsApp.",
+            "az": "WhatsApp-da «Bərbər» yazın."
+          }
+        }
+      ]
+    },
+    {
+      "niche": "catering",
+      "duration_sec": 18,
+      "hook": {
+        "ru": "Сайт кейтеринга за $2000?",
+        "az": "Keyterinq saytı 2000 dollara?"
+      },
+      "visual_prompt": "9:16. Сэндвич в разрезе. Два кадра блюда. Плавно прокрутить страницу. Сменить число гостей. Подписать стоимость разработки. Свернуть меню в заявку",
+      "voiceover_az": "Keyterinq saytı 2000 dollara? İkinci şəkildə hər qat ayrıdır. Sürüşdürürük. İçlik tam görünür. Qonaq sayını dəyişirik. Məbləğ yenilənir. Bakıda bir axşama sayt 150 manata başa gəlir",
+      "voiceover_ru": "Сайт кейтеринга за две тысячи долларов? На втором снимке каждый слой отдельно. Листаем. Видно всю начинку. Меняем число гостей. Сумма обновляется. Баку. Сайт за вечер стоит 150 манатов",
+      "cta": {
+        "ru": "Пришлите меню в WhatsApp.",
+        "az": "Menyunu WhatsApp-a göndərin."
+      },
+      "storyboard": [
+        {
+          "start_sec": 0,
+          "end_sec": 3,
+          "visual": {
+            "ru": "Сэндвич в разрезе",
+            "az": "Sendviçi kəsikdə göstər"
+          },
+          "voice": {
+            "ru": "Сайт кейтеринга за $2000?",
+            "az": "Keyterinq saytı 2000 dollara?"
+          },
+          "caption": {
+            "ru": "Сайт кейтеринга за $2000?",
+            "az": "Keyterinq saytı 2000 dollara?"
+          }
+        },
+        {
+          "start_sec": 3,
+          "end_sec": 6,
+          "visual": {
+            "ru": "Два кадра блюда",
+            "az": "Yeməyin iki kadrını göstər"
+          },
+          "voice": {
+            "ru": "На втором снимке каждый слой отдельно.",
+            "az": "İkinci şəkildə hər qat ayrıdır."
+          },
+          "caption": {
+            "ru": "На втором снимке каждый слой отдельно.",
+            "az": "İkinci şəkildə hər qat ayrıdır."
+          }
+        },
+        {
+          "start_sec": 6,
+          "end_sec": 9,
+          "visual": {
+            "ru": "Плавно прокрутить страницу",
+            "az": "Səhifəni yavaş sürüşdür"
+          },
+          "voice": {
+            "ru": "Листаем. Видно всю начинку.",
+            "az": "Sürüşdürürük. İçlik tam görünür."
+          },
+          "caption": {
+            "ru": "Листаем. Видно всю начинку.",
+            "az": "Sürüşdürürük. İçlik tam görünür."
+          }
+        },
+        {
+          "start_sec": 9,
+          "end_sec": 12,
+          "visual": {
+            "ru": "Сменить число гостей",
+            "az": "Qonaq sayını dəyiş"
+          },
+          "voice": {
+            "ru": "Меняем число гостей. Сумма обновляется.",
+            "az": "Qonaq sayını dəyişirik. Məbləğ yenilənir."
+          },
+          "caption": {
+            "ru": "Меняем число гостей. Сумма обновляется.",
+            "az": "Qonaq sayını dəyişirik. Məbləğ yenilənir."
+          }
+        },
+        {
+          "start_sec": 12,
+          "end_sec": 15,
+          "visual": {
+            "ru": "Подписать стоимость разработки",
+            "az": "Saytın qiymətini ayrıca göstər"
+          },
+          "voice": {
+            "ru": "Баку. Сайт за вечер стоит 150 манатов.",
+            "az": "Bakıda bir axşama sayt 150 manata başa gəlir."
+          },
+          "caption": {
+            "ru": "Баку · 1 вечер · 150 AZN",
+            "az": "Bakı · 1 axşam · 150 AZN"
+          }
+        },
+        {
+          "start_sec": 15,
+          "end_sec": 18,
+          "visual": {
+            "ru": "Свернуть меню в заявку",
+            "az": "Menyudan sorğuya keç"
+          },
+          "voice": {
+            "ru": "Пришлите меню в WhatsApp.",
+            "az": "Menyunu WhatsApp-a göndərin."
+          },
+          "caption": {
+            "ru": "Пришлите меню в WhatsApp.",
+            "az": "Menyunu WhatsApp-a göndərin."
+          }
+        }
+      ]
+    }
+  ],
+  "integration": "Сохраните копию ready_to_post/baku_autopilot_pack.json. В reels_scripts замените объекты с совпадающим niche. Сохраните остальные разделы. Фабрика выбирает первое совпадение. Поле storyboard предназначено для монтажа. Для демонстрации нужны соответствующие нишевые экраны. Сравнение до и после показывайте по реальным снимкам без ретуши результата."
+}

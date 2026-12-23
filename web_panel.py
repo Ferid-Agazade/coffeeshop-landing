@@ -163,18 +163,15 @@ def run_agent_job(agent: str, custom_prompt: str = ""):
 
     env = os.environ.copy()
     env["PYTHONUTF8"] = "1"
+    env["PYTHONPATH"] = str(ROOT) + (os.pathsep + env["PYTHONPATH"] if env.get("PYTHONPATH") else "")
     if custom_prompt:
         env["CUSTOM_PROMPT"] = custom_prompt
 
     module_path = ARMY_DIR / f"{agent}.py"
     if module_path.exists():
         cmd = [sys.executable, "-X", "utf8", str(module_path)]
-        if custom_prompt:
-            cmd.extend(["--prompt", custom_prompt])
     else:
         cmd = [sys.executable, "-X", "utf8", "-m", "agent_army.orchestrator.run", "--agent", agent]
-        if custom_prompt:
-            cmd.extend(["--prompt", custom_prompt])
 
     try:
         res = subprocess.run(
@@ -627,12 +624,14 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         path = urllib.parse.urlparse(self.path).path
         if path == "/api/state":
-            with LOCK:
+            try:
                 payload = {
                     "agents": agent_status_list(),
                     "prompts": load_prompts(),
                     "logs": list(LOGS),
                 }
+            except Exception as e:
+                payload = {"ok": False, "error": "state error: " + str(e)[:160]}
             self._send_json(payload)
             return
 

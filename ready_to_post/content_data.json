@@ -1,0 +1,383 @@
+{
+  "brand": "AURA NICHE BAKU",
+  "currency": "AZN",
+  "demo_prices": true,
+  "ui": {
+    "az": {
+      "h1": "Niş ətirlər Bakının mərkəzində",
+      "subtitle": "5 ml-dən dekant, 50 və 100 ml tam flakon. Mərkəzə kuryer 60 dəqiqəyə, ödəniş təhvil alanda.",
+      "cta": "WhatsApp-da ətir seç",
+      "benefits": [
+        {
+          "title": "5 ml-dən başla",
+          "text": "5 və ya 10 ml dekantı bir neçə gün dərinizdə yoxlayın, flakonu sonra alın."
+        },
+        {
+          "title": "Kuryer 60 dəqiqəyə",
+          "text": "Bu müddət mərkəz üçündür. Uzaq rayonlar və Sumqayıt üçün vaxtı sifarişdən əvvəl yazırıq."
+        },
+        {
+          "title": "2 test blotteri hədiyyə",
+          "text": "Sifarişin yanında başqa iki ətirdən nümunə gəlir. Ödəniş təhvil alanda."
+        }
+      ],
+      "steps_title": "3 addımda sifariş",
+      "steps": [
+        "WhatsApp-a ətrin adını və ya sevdiyiniz qoxunu yazın.",
+        "Həcmi (5 ml, 10 ml, flakon), ünvanı və vaxtı təsdiq edin.",
+        "Kuryerdən təhvil alın, qablaşdırmanı yoxlayıb ödəyin."
+      ],
+      "faq": [
+        {
+          "q": "Ətir originaldır? Batç kodunu görmək olar?",
+          "a": "Dekantı original flakondan çəkirik. Sifarişdən əvvəl flakonun və batç kodunun fotosunu WhatsApp-da istəyin."
+        },
+        {
+          "q": "Qoxu neçə saat qalır?",
+          "a": "Kartlarda təxmini göstərici yazılıb: dəridə 5–10 saat, paltarda daha uzun. Dəri tipi və hava nəticəni dəyişir, ona görə əvvəl 5 ml götürün."
+        },
+        {
+          "q": "Dekant necə hazırlanır?",
+          "a": "Ətri sifarişdən sonra təmiz, yeni atomayzerə çəkirik və üzərinə adı, həcmi, tarixi yazırıq."
+        },
+        {
+          "q": "Rayonlara və Sumqayıta çatdırırsınız?",
+          "a": "Bəli. Bakının mərkəzinə 60 dəqiqəyə qədər. Digər rayonlar və Sumqayıt üçün qiymət və vaxtı əvvəlcədən razılaşdırırıq."
+        }
+      ],
+      "cta_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam%21%20%C6%8Ftir%20se%C3%A7m%C9%99y%C9%99%20k%C3%B6m%C9%99k%20edin."
+    },
+    "ru": {
+      "h1": "Нишевая парфюмерия в центре Баку",
+      "subtitle": "Распив от 5 мл, полные флаконы 50 и 100 мл. Курьер по центру за 60 минут, оплата при получении.",
+      "cta": "Подобрать аромат в WhatsApp",
+      "benefits": [
+        {
+          "title": "Начните с 5 мл",
+          "text": "Поносите распив 5 или 10 мл несколько дней и только потом берите флакон."
+        },
+        {
+          "title": "Курьер за 60 минут",
+          "text": "Этот срок действует по центру. Для дальних районов и Сумгаита называем время до заказа."
+        },
+        {
+          "title": "2 блоттера в подарок",
+          "text": "К заказу кладём пробы двух других ароматов. Платите при получении."
+        }
+      ],
+      "steps_title": "Как заказать в 3 шага",
+      "steps": [
+        "Напишите в WhatsApp название аромата или какой запах вам нравится.",
+        "Подтвердите объём (5 мл, 10 мл, флакон), адрес и время.",
+        "Примите у курьера, осмотрите упаковку и оплатите."
+      ],
+      "faq": [
+        {
+          "q": "Это оригинал? Можно увидеть батч-код?",
+          "a": "Распив делаем из оригинальных флаконов. До заказа попросите в WhatsApp фото флакона и батч-кода."
+        },
+        {
+          "q": "Сколько часов держится?",
+          "a": "В карточках указан ориентир: 5–10 часов на коже, на одежде дольше. Кожа и погода меняют результат, поэтому сначала берите 5 мл."
+        },
+        {
+          "q": "Как вы делаете распив в атомайзеры?",
+          "a": "Разливаем после заказа в чистый новый атомайзер и подписываем название, объём и дату."
+        },
+        {
+          "q": "Доставляете в районы и Сумгаит?",
+          "a": "Да. По центру Баку до 60 минут. Для других районов и Сумгаита цену и время согласуем заранее."
+        }
+      ],
+      "cta_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%BC%D0%BE%D0%B3%D0%B8%D1%82%D0%B5%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%B0%D1%80%D0%BE%D0%BC%D0%B0%D1%82."
+    },
+    "en": {
+      "h1": "Niche perfume in central Baku",
+      "subtitle": "Decants from 5 ml, full bottles in 50 and 100 ml. Central Baku courier in 60 minutes, pay on delivery.",
+      "cta": "Choose a scent on WhatsApp",
+      "benefits": [
+        {
+          "title": "Start with 5 ml",
+          "text": "Wear a 5 or 10 ml decant for a few days before buying the bottle."
+        },
+        {
+          "title": "60-minute courier",
+          "text": "This applies to the city centre. We confirm timing for outer districts and Sumgayit before you order."
+        },
+        {
+          "title": "2 free blotters",
+          "text": "Your order comes with samples of two other scents. Pay on delivery."
+        }
+      ],
+      "steps_title": "Order in 3 steps",
+      "steps": [
+        "Message us the scent name or describe what you like.",
+        "Confirm the size (5 ml, 10 ml, bottle), address and time.",
+        "Meet the courier, check the package and pay."
+      ],
+      "faq": [
+        {
+          "q": "Is it original? Can I see the batch code?",
+          "a": "We decant from original bottles. Ask for a photo of the bottle and batch code on WhatsApp before ordering."
+        },
+        {
+          "q": "How long does it last?",
+          "a": "Cards show an estimate: 5–10 hours on skin, longer on clothes. Skin and weather change it, so try 5 ml first."
+        },
+        {
+          "q": "How are decants made?",
+          "a": "We fill a clean new atomizer after you order and label it with the name, volume and date."
+        },
+        {
+          "q": "Do you deliver to outer districts and Sumgayit?",
+          "a": "Yes. Central Baku within 60 minutes. For other areas and Sumgayit we agree price and time in advance."
+        }
+      ],
+      "cta_url": "https://wa.me/WHATSAPP_NUMBER?text=Hello%21%20Please%20help%20me%20choose%20a%20scent."
+    }
+  },
+  "catalog": [
+    {
+      "id": "oud-saffron",
+      "image_slot": 1,
+      "longevity_hours": {
+        "skin": 10,
+        "clothes": 24,
+        "estimate": true
+      },
+      "price_azn": {
+        "5ml": 28,
+        "10ml": 50,
+        "full": {
+          "ml": 50,
+          "price": 210
+        }
+      },
+      "az": {
+        "name": "Ud və Zəfəran",
+        "top": "zəfəran, qızılgül",
+        "base": "ud, dəri",
+        "when": "Qış, axşam",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam%21%20Ud%20v%C9%99%20Z%C9%99f%C9%99ran%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20H%C9%99cm%3A%205%20ml%20%2828%20%E2%82%BC%29%2C%2010%20ml%20%2850%20%E2%82%BC%29%20v%C9%99%20ya%2050%20ml%20flakon%20%28210%20%E2%82%BC%29%3F%20%C3%9Cnvan%C4%B1m%3A%20"
+      },
+      "ru": {
+        "name": "Уд и шафран",
+        "top": "шафран, роза",
+        "base": "уд, кожа",
+        "when": "Зима, вечер",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%C2%AB%D0%A3%D0%B4%20%D0%B8%20%D1%88%D0%B0%D1%84%D1%80%D0%B0%D0%BD%C2%BB.%20%D0%9E%D0%B1%D1%8A%D1%91%D0%BC%3A%205%20%D0%BC%D0%BB%20%2828%20%E2%82%BC%29%2C%2010%20%D0%BC%D0%BB%20%2850%20%E2%82%BC%29%20%D0%B8%D0%BB%D0%B8%20%D1%84%D0%BB%D0%B0%D0%BA%D0%BE%D0%BD%2050%20%D0%BC%D0%BB%20%28210%20%E2%82%BC%29%3F%20%D0%9C%D0%BE%D0%B9%20%D0%B0%D0%B4%D1%80%D0%B5%D1%81%3A%20"
+      },
+      "en": {
+        "name": "Oud & Saffron",
+        "top": "saffron, rose",
+        "base": "oud, leather",
+        "when": "Winter, evening",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hello%21%20I%20want%20to%20order%20Oud%20%26%20Saffron.%20Size%3A%205%20ml%20%2828%20%E2%82%BC%29%2C%2010%20ml%20%2850%20%E2%82%BC%29%20or%20the%2050%20ml%20bottle%20%28210%20%E2%82%BC%29%3F%20My%20address%3A%20"
+      }
+    },
+    {
+      "id": "tobacco-vanilla",
+      "image_slot": 2,
+      "longevity_hours": {
+        "skin": 9,
+        "clothes": 24,
+        "estimate": true
+      },
+      "price_azn": {
+        "5ml": 24,
+        "10ml": 44,
+        "full": {
+          "ml": 100,
+          "price": 310
+        }
+      },
+      "az": {
+        "name": "Tütün və Vanil",
+        "top": "tütün yarpağı, ədviyyat",
+        "base": "vanil, quru meyvə",
+        "when": "Payız və qış, axşam",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam%21%20T%C3%BCt%C3%BCn%20v%C9%99%20Vanil%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20H%C9%99cm%3A%205%20ml%20%2824%20%E2%82%BC%29%2C%2010%20ml%20%2844%20%E2%82%BC%29%20v%C9%99%20ya%20100%20ml%20flakon%20%28310%20%E2%82%BC%29%3F%20%C3%9Cnvan%C4%B1m%3A%20"
+      },
+      "ru": {
+        "name": "Табак и ваниль",
+        "top": "табачный лист, специи",
+        "base": "ваниль, сухофрукты",
+        "when": "Осень и зима, вечер",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%C2%AB%D0%A2%D0%B0%D0%B1%D0%B0%D0%BA%20%D0%B8%20%D0%B2%D0%B0%D0%BD%D0%B8%D0%BB%D1%8C%C2%BB.%20%D0%9E%D0%B1%D1%8A%D1%91%D0%BC%3A%205%20%D0%BC%D0%BB%20%2824%20%E2%82%BC%29%2C%2010%20%D0%BC%D0%BB%20%2844%20%E2%82%BC%29%20%D0%B8%D0%BB%D0%B8%20%D1%84%D0%BB%D0%B0%D0%BA%D0%BE%D0%BD%20100%20%D0%BC%D0%BB%20%28310%20%E2%82%BC%29%3F%20%D0%9C%D0%BE%D0%B9%20%D0%B0%D0%B4%D1%80%D0%B5%D1%81%3A%20"
+      },
+      "en": {
+        "name": "Tobacco & Vanilla",
+        "top": "tobacco leaf, spices",
+        "base": "vanilla, dried fruit",
+        "when": "Autumn and winter, evening",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hello%21%20I%20want%20to%20order%20Tobacco%20%26%20Vanilla.%20Size%3A%205%20ml%20%2824%20%E2%82%BC%29%2C%2010%20ml%20%2844%20%E2%82%BC%29%20or%20the%20100%20ml%20bottle%20%28310%20%E2%82%BC%29%3F%20My%20address%3A%20"
+      }
+    },
+    {
+      "id": "citrus-vetiver",
+      "image_slot": 3,
+      "longevity_hours": {
+        "skin": 6,
+        "clothes": 12,
+        "estimate": true
+      },
+      "price_azn": {
+        "5ml": 18,
+        "10ml": 32,
+        "full": {
+          "ml": 100,
+          "price": 230
+        }
+      },
+      "az": {
+        "name": "Sitrus və Vetiver",
+        "top": "berqamot, qreypfrut",
+        "base": "vetiver, sidr ağacı",
+        "when": "Yay, gündüz, ofis",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam%21%20Sitrus%20v%C9%99%20Vetiver%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20H%C9%99cm%3A%205%20ml%20%2818%20%E2%82%BC%29%2C%2010%20ml%20%2832%20%E2%82%BC%29%20v%C9%99%20ya%20100%20ml%20flakon%20%28230%20%E2%82%BC%29%3F%20%C3%9Cnvan%C4%B1m%3A%20"
+      },
+      "ru": {
+        "name": "Цитрус и ветивер",
+        "top": "бергамот, грейпфрут",
+        "base": "ветивер, кедр",
+        "when": "Лето, день, офис",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%C2%AB%D0%A6%D0%B8%D1%82%D1%80%D1%83%D1%81%20%D0%B8%20%D0%B2%D0%B5%D1%82%D0%B8%D0%B2%D0%B5%D1%80%C2%BB.%20%D0%9E%D0%B1%D1%8A%D1%91%D0%BC%3A%205%20%D0%BC%D0%BB%20%2818%20%E2%82%BC%29%2C%2010%20%D0%BC%D0%BB%20%2832%20%E2%82%BC%29%20%D0%B8%D0%BB%D0%B8%20%D1%84%D0%BB%D0%B0%D0%BA%D0%BE%D0%BD%20100%20%D0%BC%D0%BB%20%28230%20%E2%82%BC%29%3F%20%D0%9C%D0%BE%D0%B9%20%D0%B0%D0%B4%D1%80%D0%B5%D1%81%3A%20"
+      },
+      "en": {
+        "name": "Citrus & Vetiver",
+        "top": "bergamot, grapefruit",
+        "base": "vetiver, cedar",
+        "when": "Summer, daytime, office",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hello%21%20I%20want%20to%20order%20Citrus%20%26%20Vetiver.%20Size%3A%205%20ml%20%2818%20%E2%82%BC%29%2C%2010%20ml%20%2832%20%E2%82%BC%29%20or%20the%20100%20ml%20bottle%20%28230%20%E2%82%BC%29%3F%20My%20address%3A%20"
+      }
+    },
+    {
+      "id": "rose-raspberry",
+      "image_slot": 4,
+      "longevity_hours": {
+        "skin": 8,
+        "clothes": 18,
+        "estimate": true
+      },
+      "price_azn": {
+        "5ml": 22,
+        "10ml": 40,
+        "full": {
+          "ml": 50,
+          "price": 170
+        }
+      },
+      "az": {
+        "name": "Qızılgül və Moruq",
+        "top": "moruq, çəhrayı istiot",
+        "base": "qızılgül, paçuli",
+        "when": "Yaz və payız, görüş",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam%21%20Q%C4%B1z%C4%B1lg%C3%BCl%20v%C9%99%20Moruq%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20H%C9%99cm%3A%205%20ml%20%2822%20%E2%82%BC%29%2C%2010%20ml%20%2840%20%E2%82%BC%29%20v%C9%99%20ya%2050%20ml%20flakon%20%28170%20%E2%82%BC%29%3F%20%C3%9Cnvan%C4%B1m%3A%20"
+      },
+      "ru": {
+        "name": "Роза и малина",
+        "top": "малина, розовый перец",
+        "base": "роза, пачули",
+        "when": "Весна и осень, свидание",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%C2%AB%D0%A0%D0%BE%D0%B7%D0%B0%20%D0%B8%20%D0%BC%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0%C2%BB.%20%D0%9E%D0%B1%D1%8A%D1%91%D0%BC%3A%205%20%D0%BC%D0%BB%20%2822%20%E2%82%BC%29%2C%2010%20%D0%BC%D0%BB%20%2840%20%E2%82%BC%29%20%D0%B8%D0%BB%D0%B8%20%D1%84%D0%BB%D0%B0%D0%BA%D0%BE%D0%BD%2050%20%D0%BC%D0%BB%20%28170%20%E2%82%BC%29%3F%20%D0%9C%D0%BE%D0%B9%20%D0%B0%D0%B4%D1%80%D0%B5%D1%81%3A%20"
+      },
+      "en": {
+        "name": "Rose & Raspberry",
+        "top": "raspberry, pink pepper",
+        "base": "rose, patchouli",
+        "when": "Spring and autumn, date",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hello%21%20I%20want%20to%20order%20Rose%20%26%20Raspberry.%20Size%3A%205%20ml%20%2822%20%E2%82%BC%29%2C%2010%20ml%20%2840%20%E2%82%BC%29%20or%20the%2050%20ml%20bottle%20%28170%20%E2%82%BC%29%3F%20My%20address%3A%20"
+      }
+    },
+    {
+      "id": "musk-iris",
+      "image_slot": 5,
+      "longevity_hours": {
+        "skin": 7,
+        "clothes": 16,
+        "estimate": true
+      },
+      "price_azn": {
+        "5ml": 20,
+        "10ml": 36,
+        "full": {
+          "ml": 50,
+          "price": 160
+        }
+      },
+      "az": {
+        "name": "Ağ Muskus və İris",
+        "top": "armud, iris",
+        "base": "ağ muskus, ambroksan",
+        "when": "Bütün il, gündüz",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam%21%20A%C4%9F%20Muskus%20v%C9%99%20%C4%B0ris%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20H%C9%99cm%3A%205%20ml%20%2820%20%E2%82%BC%29%2C%2010%20ml%20%2836%20%E2%82%BC%29%20v%C9%99%20ya%2050%20ml%20flakon%20%28160%20%E2%82%BC%29%3F%20%C3%9Cnvan%C4%B1m%3A%20"
+      },
+      "ru": {
+        "name": "Белый мускус и ирис",
+        "top": "груша, ирис",
+        "base": "белый мускус, амброксан",
+        "when": "Круглый год, день",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%C2%AB%D0%91%D0%B5%D0%BB%D1%8B%D0%B9%20%D0%BC%D1%83%D1%81%D0%BA%D1%83%D1%81%20%D0%B8%20%D0%B8%D1%80%D0%B8%D1%81%C2%BB.%20%D0%9E%D0%B1%D1%8A%D1%91%D0%BC%3A%205%20%D0%BC%D0%BB%20%2820%20%E2%82%BC%29%2C%2010%20%D0%BC%D0%BB%20%2836%20%E2%82%BC%29%20%D0%B8%D0%BB%D0%B8%20%D1%84%D0%BB%D0%B0%D0%BA%D0%BE%D0%BD%2050%20%D0%BC%D0%BB%20%28160%20%E2%82%BC%29%3F%20%D0%9C%D0%BE%D0%B9%20%D0%B0%D0%B4%D1%80%D0%B5%D1%81%3A%20"
+      },
+      "en": {
+        "name": "White Musk & Iris",
+        "top": "pear, iris",
+        "base": "white musk, ambroxan",
+        "when": "All year, daytime",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hello%21%20I%20want%20to%20order%20White%20Musk%20%26%20Iris.%20Size%3A%205%20ml%20%2820%20%E2%82%BC%29%2C%2010%20ml%20%2836%20%E2%82%BC%29%20or%20the%2050%20ml%20bottle%20%28160%20%E2%82%BC%29%3F%20My%20address%3A%20"
+      }
+    },
+    {
+      "id": "sea-salt-sage",
+      "image_slot": 6,
+      "longevity_hours": {
+        "skin": 5,
+        "clothes": 10,
+        "estimate": true
+      },
+      "price_azn": {
+        "5ml": 16,
+        "10ml": 29,
+        "full": {
+          "ml": 100,
+          "price": 200
+        }
+      },
+      "az": {
+        "name": "Dəniz Duzu və Adaçayı",
+        "top": "dəniz duzu, limon",
+        "base": "adaçayı, quru odun",
+        "when": "Yay, gündüz, sahil",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Salam%21%20D%C9%99niz%20Duzu%20v%C9%99%20Ada%C3%A7ay%C4%B1%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20H%C9%99cm%3A%205%20ml%20%2816%20%E2%82%BC%29%2C%2010%20ml%20%2829%20%E2%82%BC%29%20v%C9%99%20ya%20100%20ml%20flakon%20%28200%20%E2%82%BC%29%3F%20%C3%9Cnvan%C4%B1m%3A%20"
+      },
+      "ru": {
+        "name": "Морская соль и шалфей",
+        "top": "морская соль, лимон",
+        "base": "шалфей, сухое дерево",
+        "when": "Лето, день, у моря",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%C2%AB%D0%9C%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D1%81%D0%BE%D0%BB%D1%8C%20%D0%B8%20%D1%88%D0%B0%D0%BB%D1%84%D0%B5%D0%B9%C2%BB.%20%D0%9E%D0%B1%D1%8A%D1%91%D0%BC%3A%205%20%D0%BC%D0%BB%20%2816%20%E2%82%BC%29%2C%2010%20%D0%BC%D0%BB%20%2829%20%E2%82%BC%29%20%D0%B8%D0%BB%D0%B8%20%D1%84%D0%BB%D0%B0%D0%BA%D0%BE%D0%BD%20100%20%D0%BC%D0%BB%20%28200%20%E2%82%BC%29%3F%20%D0%9C%D0%BE%D0%B9%20%D0%B0%D0%B4%D1%80%D0%B5%D1%81%3A%20"
+      },
+      "en": {
+        "name": "Sea Salt & Sage",
+        "top": "sea salt, lemon",
+        "base": "sage, dry wood",
+        "when": "Summer, daytime, seaside",
+        "whatsapp_url": "https://wa.me/WHATSAPP_NUMBER?text=Hello%21%20I%20want%20to%20order%20Sea%20Salt%20%26%20Sage.%20Size%3A%205%20ml%20%2816%20%E2%82%BC%29%2C%2010%20ml%20%2829%20%E2%82%BC%29%20or%20the%20100%20ml%20bottle%20%28200%20%E2%82%BC%29%3F%20My%20address%3A%20"
+      }
+    }
+  ],
+  "meta": {
+    "az": {
+      "title": "Niş ətirlər Bakıda, 5 ml-dən | AURA NICHE BAKU",
+      "description": "Niş ətir dekantı 5 və 10 ml, flakon 50 və 100 ml. Bakının mərkəzinə 60 dəqiqəyə kuryer, ödəniş təhvil alanda. WhatsApp-da yazın.",
+      "og:title": "AURA NICHE BAKU: niş ətirlər 5 ml-dən",
+      "og:description": "Flakondan əvvəl 5 ml yoxlayın. Mərkəzə kuryer 60 dəqiqəyə, 2 blotter hədiyyə."
+    },
+    "ru": {
+      "title": "Нишевая парфюмерия в Баку от 5 мл | AURA NICHE BAKU",
+      "description": "Распив 5 и 10 мл, флаконы 50 и 100 мл. Курьер по центру Баку за 60 минут, оплата при получении. Подберём аромат в WhatsApp.",
+      "og:title": "AURA NICHE BAKU: нишевые ароматы от 5 мл",
+      "og:description": "Сначала 5 мл на коже, потом флакон. Курьер по центру за 60 минут, 2 блоттера в подарок."
+    }
+  }
+}
