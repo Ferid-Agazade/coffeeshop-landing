@@ -1,0 +1,47 @@
+[
+  {
+    "id": "coffee",
+    "az": "Salam! Kafeniz üçün mobil menyu hazırlamışıq. Müştəri sifarişi əvvəlcədən verib kafedən götürə bilər.\nPrototipi görmək üçün WhatsApp-a «menyu» yazın WHATSAPP_NUMBER",
+    "ru": "Здравствуйте! Подготовили для вашей кофейни мобильное меню с заказом навынос.\nПоказать прототип? Напишите «меню» в WhatsApp WHATSAPP_NUMBER"
+  },
+  {
+    "id": "perfume",
+    "az": "Salam! Mağazanız üçün hazırladığımız saytda eyni ətrin 5 və 10 ml-lik variantlarının qiymətini müqayisə etmək olur.\nLinki göndərim? WhatsApp-a «ətir» yazın WHATSAPP_NUMBER",
+    "ru": "Здравствуйте! В прототипе вашей витрины можно сравнить цены на 5 и 10 мл одного аромата.\nОтправить ссылку? Напишите «аромат» в WhatsApp WHATSAPP_NUMBER"
+  },
+  {
+    "id": "dental",
+    "az": "Salam! Klinikanız üçün qəbul forması hazırlamışıq. Pasiyent xidməti və uyğun vaxtı seçir.\nFormanı göstərim? WhatsApp-a «qəbul» yazın WHATSAPP_NUMBER",
+    "ru": "Здравствуйте! Подготовили для вашей клиники форму, где пациент выбирает услугу и удобное время.\nПоказать, как выглядит заявка? Напишите «приём» в WhatsApp WHATSAPP_NUMBER"
+  },
+  {
+    "id": "detailing",
+    "az": "Salam! Sizin üçün cilalama qiymətini avtomobilin sinfinə görə hesablayan səhifə hazırlamışıq.\nÖz maşınınız üçün yoxlamaq istəyirsiniz? WhatsApp-a «cilalama» yazın WHATSAPP_NUMBER",
+    "ru": "Здравствуйте! Собрали для вас прототип с расчётом цены полировки по классу авто.\nХотите проверить на своей машине? Напишите «полировка» в WhatsApp WHATSAPP_NUMBER"
+  },
+  {
+    "id": "barbershop",
+    "az": "Salam! Bərbərxananız üçün hazırladığımız demoda müştəri usta seçib saç kəsimi üçün boş vaxt soruşa bilir.\nLinki göndərim? WhatsApp-a «saç» yazın WHATSAPP_NUMBER",
+    "ru": "Здравствуйте! В демо вашего барбершопа можно выбрать мастера и запросить время на стрижку.\nСкинуть ссылку? Напишите «стрижка» в WhatsApp WHATSAPP_NUMBER"
+  },
+  {
+    "id": "pilates",
+    "az": "Salam! Studiyanız üçün abonement qiymətləri və sınaq dərsinə qeydiyyat forması olan səhifə hazırlamışıq.\nDemonu göndərim? WhatsApp-a «pilates» yazın WHATSAPP_NUMBER",
+    "ru": "Здравствуйте! Подготовили страницу вашей студии с ценами на абонементы и записью на пробное занятие.\nПоказать демо? Напишите «пилатес» в WhatsApp WHATSAPP_NUMBER"
+  },
+  {
+    "id": "cosmetology",
+    "az": "Salam! Sizin üçün hazırladığımız səhifədə hər prosedurun yanında qiyməti və müddəti görünür.\nMüştərinin proseduru necə seçdiyini göstərim? WhatsApp-a «qulluq» yazın WHATSAPP_NUMBER",
+    "ru": "Здравствуйте! В прототипе вашей страницы рядом с каждой процедурой указаны цена и длительность.\nПоказать, как клиент выбирает процедуру? Напишите «уход» в WhatsApp WHATSAPP_NUMBER"
+  },
+  {
+    "id": "catering",
+    "az": "Salam! Sizin üçün demo hazırlamışıq. Müştəri qonaq sayını yazıb furşetin qiymətini görür.\nKalkulyatoru göndərim? WhatsApp-a «furşet» yazın WHATSAPP_NUMBER",
+    "ru": "Здравствуйте! Сделали для вас демо, где заказчик вводит число гостей и видит стоимость фуршета.\nОтправить калькулятор? Напишите «фуршет» в WhatsApp WHATSAPP_NUMBER"
+  },
+  {
+    "id": "tuning",
+    "az": "Salam! Emalatxananız üçün hazırladığımız demoda müştəri kuzov dəsti seçir və qiymət almaq üçün maşının modelini yazır.\nPrototipi göndərim? WhatsApp-a «tüninq» yazın WHATSAPP_NUMBER",
+    "ru": "Здравствуйте! В демо вашей мастерской клиент выбирает обвес и указывает модель машины для расчёта цены.\nПоказать прототип? Напишите «тюнинг» в WhatsApp WHATSAPP_NUMBER"
+  }
+]

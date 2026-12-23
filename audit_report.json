@@ -3,8 +3,8 @@
     "niche": "niche-perfume-baku",
     "file": "niche-perfume-baku\\index.html",
     "issues": [
-      "❌ Нет блока «База потенциальных клиентов»",
-      "⚠️ wa.me ссылка неполная: wa.me/?text=Salam%2C%20Baku%20-%20parfum%20sifari%C5%9Fi",
+      "✅ Есть блок «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me/994501234567?text=Salam%21%20Niche%20Perfume%20Baku%20sifaris%20etmek%20isteyirem.",
       "✅ Есть мета-тег viewport",
       "✅ Title OK: 'ÉMERAUDE PRIVÉ BAKU'",
       "⚠️ Возможные битые относительные пути к картинкам: ['assets/perfume-1.png', 'assets/perfume-2.png', 'assets/perfume-3.png', 'assets/perfume-4.png', 'assets/perfume-5.png']"
@@ -58,9 +58,8 @@
     "niche": "dental-baku",
     "file": "dental-baku\\index.html",
     "issues": [
-      "❌ Нет блока «База потенциальных клиентов»",
-      "⚠️ wa.me ссылка неполная: wa.me",
-      "⚠️ wa.me ссылка неполная: wa.me/'",
+      "✅ Есть блок «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me/994501234567?text=Salam%21%20Dental%20Baku%20kabuluna%20yazilmaq%20isteyirem.",
       "✅ Есть мета-тег viewport",
       "✅ Title OK: 'Стоматология в Баку | Forma Dental'",
       "✅ Картинки: нет явных битых путей"
@@ -70,9 +69,8 @@
     "niche": "barbershop-baku",
     "file": "barbershop-baku\\index.html",
     "issues": [
-      "❌ Нет блока «База потенциальных клиентов»",
-      "⚠️ wa.me ссылка неполная: wa.me",
-      "⚠️ wa.me ссылка неполная: wa.me/'",
+      "✅ Есть блок «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me/994501234567?text=Salam%21%20Barbershop%20Baku%20xidmetlerine%20yazilmaq%20isteyirem.",
       "✅ Есть мета-тег viewport",
       "✅ Title OK: 'Мужские стрижки в Баку | N°7 Barber'",
       "✅ Картинки: нет явных битых путей"
@@ -82,9 +80,8 @@
     "niche": "pilates-baku",
     "file": "pilates-baku\\index.html",
     "issues": [
-      "❌ Нет блока «База потенциальных клиентов»",
-      "⚠️ wa.me ссылка неполная: wa.me",
-      "⚠️ wa.me ссылка неполная: wa.me/'",
+      "✅ Есть блок «База потенциальных клиентов»",
+      "⚠️ wa.me ссылка неполная: wa.me/994501234567?text=Salam%21%20Pilates%20Baku%20derslerine%20yazilmaq%20isteyirem.",
       "✅ Есть мета-тег viewport",
       "✅ Title OK: 'Пилатес на реформере в Баку | Luma Pilates'",
       "✅ Картинки: нет явных битых путей"
@@ -95,9 +92,10 @@
     "file": "tuning-baku\\index.html",
     "issues": [
       "❌ Нет блока «База потенциальных клиентов»",
-      "⚠️ wa.me ссылка неполная: wa.me/994501234567?text=Salam!",
+      "⚠️ wa.me ссылка неполная: wa.me/'+PHONE+'?text='+msg;",
+      "⚠️ wa.me ссылка неполная: wa.me/'+PHONE+'?text='+msg;",
       "✅ Есть мета-тег viewport",
-      "✅ Title OK: 'Tuning Baku - Professional Car Detailing Services'",
+      "✅ Title OK: 'Tuning Baku — avto xidmətləri, keramik qanlama, PPF'",
       "✅ Картинки: нет явных битых путей"
     ]
   },
@@ -106,9 +104,10 @@
     "file": "cosmetology-baku\\index.html",
     "issues": [
       "❌ Нет блока «База потенциальных клиентов»",
-      "⚠️ wa.me ссылка неполная: wa.me/994501234567?text=Salam!",
+      "⚠️ wa.me ссылка неполная: wa.me/'+PHONE+'?text='+msg;",
+      "⚠️ wa.me ссылка неполная: wa.me/'+PHONE+'?text='+msg;",
       "✅ Есть мета-тег viewport",
-      "✅ Title OK: 'Cosmetology Baku - Beauty Services in Baku'",
+      "✅ Title OK: 'Cosmetology Baku — salon xidmətləri, masaj, Gesicht'",
       "✅ Картинки: нет явных битых путей"
     ]
   },
@@ -117,9 +116,10 @@
     "file": "catering-baku\\index.html",
     "issues": [
       "❌ Нет блока «База потенциальных клиентов»",
-      "⚠️ wa.me ссылка неполная: wa.me/994501234567?text=Salam!",
+      "⚠️ wa.me ссылка неполная: wa.me/'+PHONE+'?text='+msg;",
+      "⚠️ wa.me ссылка неполная: wa.me/'+PHONE+'?text='+msg;",
       "✅ Есть мета-тег viewport",
-      "✅ Title OK: 'Catering Baku - Gourmet Food Services'",
+      "✅ Title OK: 'Catering Baku — restoran xidməti, catering, dəniz məhsulları'",
       "✅ Картинки: нет явных битых путей"
     ]
   },

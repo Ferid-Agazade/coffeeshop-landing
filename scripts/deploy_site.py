@@ -40,6 +40,31 @@ def _ascii_token(val: str) -> str:
     return ''.join(ch for ch in val if 32 <= ord(ch) < 127 and not ch.isspace())
 
 
+def find_env_file(start_path: Path) -> Optional[Path]:
+    """Find .env file starting from path, searching up."""
+    p = start_path
+    while p.parent != p:
+        if (p / ".env").exists():
+            return p / ".env"
+        p = p.parent
+    return None
+
+
+def _load_env():
+    env_path = find_env_file(Path(__file__).resolve().parent)
+    if not env_path or not env_path.exists():
+        return
+    for raw in env_path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        k = k.strip()
+        v = v.strip().strip('"').strip("'")
+        if k and k not in os.environ:
+            os.environ[k] = v
+
+
 class GitHubDeployer:
     def __init__(self, github_token: str, github_username: str):
         self.github_token = _sanitize_ascii_token(github_token)
@@ -329,6 +354,7 @@ def deploy_perfume_links():
         git('rev-parse','HEAD')
 def main():
     import sys
+    _load_env()
     if sys.argv[1:] == ['niche-perfume-baku','--links-only']:
         return deploy_perfume_links()
 
@@ -373,10 +399,10 @@ def main():
             description=args.description,
             private=args.private
         )
-        print(f"\n✅ Deployment successful!")
+        print(f"\n[OK] Deployment successful!")
         print(f"URL: {url}")
     except Exception as e:
-        print(f"\n❌ Deployment failed: {e}")
+        print(f"\n[FAIL] Deployment failed: {e}")
         sys.exit(1)
 
 

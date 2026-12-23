@@ -1,88 +1,124 @@
 <!doctype html>
-<html lang="az"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cosmetology Baku - Beauty Services in Baku</title>
-<meta name="description" content="Beauty salon services in Baku. Facial care, massage, body treatments starting from 20 AZN. Azerbaijani language support included.">
-<meta name="theme-color" content="#101015">
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cosmetology Baku: salon xidmətləri, masaj, Уход за лицом</title>
+<meta name="description" content="Kozmetika salonu Bakıda. Yüz xidməti, masaj və gövbə procedurələri 20 AZN-dən başlayır. WhatsApp ile qeydiyyat.">
 <link rel="icon" href="data:,">
 <style>
-:root{--bg:#faf9f6;--text:#202D29;--accent:#ff938b;--surface:#ffffff;--line:#eee;--radius:12px}
-* {box-sizing:border-box}
+:root{--bg:#fdfaf8;--text:#202D29;--accent:#d97a7a;--surface:#ffffff;--line:#eee;--radius:12px}
+*{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font:16px/1.5 'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--text)}
 .container{max-width:1200px;margin:0 auto;padding:20px}
-header{border-bottom:1px solid var(--line);padding:20px 0}
+header{border-bottom:1px solid var(--line);padding:20px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .brand{font-size:1.5rem;font-weight:700;letter-spacing:-0.05em}
+nav a{margin-left:14px;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px;color:inherit}
 .hero{padding:60px 0;display:flex;flex-wrap:wrap;gap:40px;align-items:center}
 .hero-text{flex:1;min-width:300px}
 h1{font-size:clamp(2rem,5vw,3.5rem);margin:0 0 1rem}
 p.lead{font-size:1.1rem;color:#555;max-width:50ch}
 .btn{display:inline-block;padding:12px 24px;background:var(--accent);color:#000;border-radius:8px;text-decoration:none;font-weight:600;margin-top:1rem}
 .btn:hover{opacity:0.9}
+.btn.wa{background:#25d366;color:#fff}
 .pricing-grid{display:flex;gap:20px;flex-wrap:wrap;margin-top:40px}
 .price-card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px;min-width:200px}
 .price-card h3{font-size:1.2rem;margin-top:0}
 .price{font-size:1.5rem;font-weight:bold;color:var(--accent)}
+.lang{margin-top:12px;display:flex;gap:8px}
+.lang button{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:4px 10px;cursor:pointer;font:inherit}
+.lang button.active{background:var(--accent);color:#000;border-color:var(--accent)}
 footer{margin-top:60px;padding:40px 0;border-top:1px solid var(--line);font-size:0.9rem;color:#666}
-.facts{margin-top:30px;display:flex;gap:20px}
-.fact{background:var(--surface);padding:15px;border-radius:8px;border:1px solid var(--line);flex:1}
+.facts{margin-top:30px;display:flex;gap:20px;flex-wrap:wrap}
+.fact{background:var(--surface);padding:15px;border-radius:8px;border:1px solid var(--line);flex:1;min-width:160px}
 </style>
-</head>
+<meta property="og:title" content="Cosmetology Baku: salon xidmətləri, masaj, Уход за лицом"></head>
 <body>
 <div class="container">
-<header><span class="brand">Cosmetology Baku</span></div>
+<header>
+<span class="brand">Cosmetology Baku</span>
+<nav id="langNav"></nav>
+</header>
 
 <section class="hero">
 <div class="hero-text">
-<h1>Gözəl ol xidmətlər</h1>
-<p class="lead">Beauty salon services in Baku. Facial care, massage, body treatments starting from 20 AZN. Azerbaijani language support included.</p>
+<h1 id="h1">Gözəl ol xidmətimiz</h1>
+<p class="lead" id="lead">Bakının kozmetika salonu. Yüz xidməti, masaj və gövbə procedurələri 20 AZN-dən başlayır. WhatsApp ilə qeydiyyat edin.</p>
+<a class="btn wa" href="#" id="waBtn" target="_blank" rel="noopener noreferrer">WhatsApp-da yaz</a>
 <a class="btn" href="#services">Xidmətlərə bax</a>
+<div class="lang" id="langSwitcher"></div>
 </div>
 </section>
 
 <section id="services" style="margin-top:60px">
-<h2>Xidmətlər</h2>
+<h2 id="servicesTitle">Xidmətlər</h2>
 <div class="pricing-grid">
 <div class="price-card">
-<h3>Yüz xidməti</h3>
-<div class="price">20 AZN</div>
-<p>Facial cleaning and skincare treatment.</p>
+<h3 id="p1h">Yüz xidməti</h3>
+<div class="price" id="p1p">20 AZN</div>
+<p id="p1d">Facial cleaning and skincare treatment.</p>
 </div>
 <div class="price-card">
-<h3>Masazh</h3>
-<div class="price">50 AZN</div>
-<p>Professional massage for relaxation and wellness.</p>
+<h3 id="p2h">Masazh</h3>
+<div class="price" id="p2p">50 AZN</div>
+<p id="p2d">Professional massage for relaxation and wellness.</p>
 </div>
 <div class="price-card">
-<h3>Gövbə quruşluğu</h3>
-<div class="price">80 AZN</div>
-<p>Body wrapping and slimming treatment.</p>
+<h3 id="p3h">Gövbə quruşluğu</h3>
+<div class="price" id="p3p">80 AZN</div>
+<p id="p3d">Body wrapping and slimming treatment.</p>
 </div>
 </div>
 </section>
 
 <section id="contact" style="margin-top:60px">
-<h2>Əlaqə</h2>
+<h2 id="contactTitle">Əlaqə</h2>
 <div class="facts">
-<div class="fact">
-<strong>WhatsApp:</strong> +994 50 123 45 67
+<div class="fact"><strong>WhatsApp:</strong> +994 50 123 45 67</div>
+<div class="fact"><strong>Unvan:</strong> Bakı şəhəri, Azərbaycan</div>
+<div class="fact"><strong>Saat:</strong> 10:00 - 19:00 (Bakı vaxtı)</div>
 </div>
-<div class="fact">
-<strong>Unvan:</strong> Bakı şəhəri, Azərbaycan
-</div>
-<div class="fact">
-<strong>İş saatları:</strong> 10:00 - 19:00 (Bakı vaxtı)
-</div>
-</div>
-<a class="btn" href="https://wa.me/994501234567?text=Salam!wa.me/994501234574?text=Salam%20Baku%20-%20Косметология target="_blank" rel="noopener noreferrer" Mən Cosmetology Baku ilə əlaqə saxlamaq istəyirəm." target="_blank" rel="noopener noreferrer">WhatsApp-da yaz</a>
+<a class="btn wa" href="#" id="waBtn2" target="_blank" rel="noopener noreferrer">WhatsApp-da yaz</a>
 </section>
 
 <div class="facts" style="margin-top:30px">
 <div class="fact">Xidmətlər: Yüz xidməti, massage, gövbə quruşluğu</div>
 <div class="fact">Müvaqqəti qiymət aralığı: 20 - 150 AZN</div>
-<div class="fact">Bakı Azərbaycan şəhəri təcrübə: 3 il</div>
+<div class="fact">Bakı üzrə təcrübə: 3 il</div>
 </div>
 
-<footer>© 2026 Cosmetology Baku. Bakı Azərbaycan xidmətləri. All rights reserved.</footer>
+<footer>© 2026 Cosmetology Baku. Bakı xidmətləri. All rights reserved.</footer>
 </div>
-\n    <!-- База потенциальных клиентов -->\n    <div class="client-base-block">\n        <h3>База потенциальных клиентов</h3>\n        <ul>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Нарынджа (парфюмерия)</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Эмбер-Блум (косметика)</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Стоматология</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Детейлинг</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Барбершоп</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Пилатес</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Тунинг</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Косметология</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Питание</a></li>\n        </ul>\n        <p><small>Перейти на панель управления: <a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">http://127.0.0.1:8787</a></small></p>\n    </div>\n</body>
+<script>
+const LANG = {
+ az: { h1:'Gözəl ol xidmətimiz', lead:'Bakının kozmetika salonu. Yüz xidməti, masaj və gövbə procedurələri 20 AZN-dən başlayır. WhatsApp ilə qeydiyyat edin.', servicesTitle:'Xidmətlər', p1h:'Yüz xidməti', p1p:'20 AZN', p1d:'Facial cleaning and skincare treatment.', p2h:'Masazh', p2p:'50 AZN', p2d:'Professional massage for relaxation and wellness.', p3h:'Gövbə quruşluğu', p3p:'80 AZN', p3d:'Body wrapping and slimming treatment.', contactTitle:'Əlaqə', wa:'WhatsApp-da yaz', btn:'Xidmətlərə bax' },
+ ru: { h1:'Косметология в Баку', lead:'Косметологический салон в Баку. Уход за лицом, массаж и обёртки от 20 AZN. Запись через WhatsApp.', servicesTitle:'Услуги', p1h:'Уход за лицом', p1p:'20 AZN', p1d:'Очистка лица и уход за кожей.', p2h:'Массаж', p2p:'50 AZN', p2d:'Профессиональный массаж для релаксации.', p3h:'Обёртки тела', p3p:'80 AZN', p3d:'Обёртки и моделирование фигуры.', contactTitle:'Контакты', wa:'Написать в WhatsApp', btn:'Услуги' },
+ en: { h1:'Beauty services in Baku', lead:'Cosmetology salon in Baku. Facial care, massage and body treatments from 20 AZN. Book via WhatsApp.', servicesTitle:'Services', p1h:'Facial care', p1p:'20 AZN', p1d:'Facial cleaning and skincare.', p2h:'Massage', p2p:'50 AZN', p2d:'Professional massage for relaxation.', p3h:'Body wrap', p3p:'80 AZN', p3d:'Body wrapping and slimming.', contactTitle:'Contact', wa:'WhatsApp message', btn:'Services' },
+};
+const PHONE='{{WA_PHONE}}';
+function setLang(lang){
+ const d=LANG[lang];
+ document.getElementById('h1').textContent=d.h1;
+ document.getElementById('lead').textContent=d.lead;
+ document.getElementById('servicesTitle').textContent=d.servicesTitle;
+ document.getElementById('p1h').textContent=d.p1h; document.getElementById('p1p').textContent=d.p1p; document.getElementById('p1d').textContent=d.p1d;
+ document.getElementById('p2h').textContent=d.p2h; document.getElementById('p2p').textContent=d.p2p; document.getElementById('p2d').textContent=d.p2d;
+ document.getElementById('p3h').textContent=d.p3h; document.getElementById('p3p').textContent=d.p3p; document.getElementById('p3d').textContent=d.p3d;
+ document.getElementById('contactTitle').textContent=d.contactTitle;
+ const msg=encodeURIComponent('Salam! Cosmetology Baku prosedurlerine yazilmaq isteyirem.');
+ document.getElementById('waBtn').href='https://wa.me/'+PHONE+'?text='+msg;
+ document.getElementById('waBtn2').href='https://wa.me/'+PHONE+'?text='+msg;
+ document.querySelectorAll('#langSwitcher button').forEach(b=>{b.classList.toggle('active', b.dataset.lang===lang);});
+ document.documentElement.lang=lang;
+}
+const sw=document.getElementById('langSwitcher');
+['az','ru','en'].forEach(l=>{const b=document.createElement('button');b.dataset.lang=l;b.textContent=l.toUpperCase();b.onclick=()=>setLang(l);sw.appendChild(b);});
+setLang('az');
+</script>
+\�        <div id="currencySwitcher" style="margin-top:1rem;">
+            <button onclick="setCurr('AZN)'">AZN ₼</button>
+            <button onclick="setCurr('EUR)'">EUR</button>
+            <button onclick="setCurr('USD)'">USD</button>
+        </div></body>
 </html>

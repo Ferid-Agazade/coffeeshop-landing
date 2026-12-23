@@ -1,88 +1,124 @@
 <!doctype html>
-<html lang="az"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tuning Baku - Professional Car Detailing Services</title>
-<meta name="description" content="Professional car detailing and protection services in Baku. Car wash, ceramic coating, PPF protection starting from 30 AZN. Azerbaijani language support included.">
-<meta name="theme-color" content="#101015">
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tuning Baku: avto xidmətləri, keramik qanlama, PPF</title>
+<meta name="description" content="Avtomobil tuning və xidmətləri Bakıda. Avto yıxma, keramik kontsipirayə və PPF qorunma. Qiymətlər 30 AZN-dən başlayır. WhatsApp ilə əlaqə.">
 <link rel="icon" href="data:,">
 <style>
 :root{--bg:#faf9f6;--text:#202D29;--accent:#ff938b;--surface:#ffffff;--line:#eee;--radius:12px}
-* {box-sizing:border-box}
+*{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font:16px/1.5 'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--text)}
 .container{max-width:1200px;margin:0 auto;padding:20px}
-header{border-bottom:1px solid var(--line);padding:20px 0}
+header{border-bottom:1px solid var(--line);padding:20px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .brand{font-size:1.5rem;font-weight:700;letter-spacing:-0.05em}
+nav a{margin-left:14px;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px;color:inherit}
 .hero{padding:60px 0;display:flex;flex-wrap:wrap;gap:40px;align-items:center}
 .hero-text{flex:1;min-width:300px}
 h1{font-size:clamp(2rem,5vw,3.5rem);margin:0 0 1rem}
 p.lead{font-size:1.1rem;color:#555;max-width:50ch}
 .btn{display:inline-block;padding:12px 24px;background:var(--accent);color:#000;border-radius:8px;text-decoration:none;font-weight:600;margin-top:1rem}
 .btn:hover{opacity:0.9}
+.btn.wa{background:#25d366;color:#fff}
 .pricing-grid{display:flex;gap:20px;flex-wrap:wrap;margin-top:40px}
 .price-card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px;min-width:200px}
 .price-card h3{font-size:1.2rem;margin-top:0}
 .price{font-size:1.5rem;font-weight:bold;color:var(--accent)}
+.lang{margin-top:12px;display:flex;gap:8px}
+.lang button{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:4px 10px;cursor:pointer;font:inherit}
+.lang button.active{background:var(--accent);color:#000;border-color:var(--accent)}
 footer{margin-top:60px;padding:40px 0;border-top:1px solid var(--line);font-size:0.9rem;color:#666}
-.facts{margin-top:30px;display:flex;gap:20px}
-.fact{background:var(--surface);padding:15px;border-radius:8px;border:1px solid var(--line);flex:1}
+.facts{margin-top:30px;display:flex;gap:20px;flex-wrap:wrap}
+.fact{background:var(--surface);padding:15px;border-radius:8px;border:1px solid var(--line);flex:1;min-width:160px}
 </style>
-</head>
+<meta property="og:title" content="Tuning Baku: avto xidmətləri, keramik qanlama, PPF"></head>
 <body>
 <div class="container">
-<header><span class="brand">Tuning Baku</span></div>
+<header>
+<span class="brand">Tuning Baku</span>
+<nav id="langNav"></nav>
+</header>
 
 <section class="hero">
 <div class="hero-text">
-<h1>Avtomobil tuning xidmətlərimiz</h1>
-<p class="lead">Professional car detailing and protection services in Baku. Car wash starting from 30 AZN, ceramic coating and PPF protection with Azerbaijani language support.</p>
+<h1 id="h1">Avtomobil tuning xidmətimiz</h1>
+<p class="lead" id="lead">Bakının ən yaxşı avto detailing xidmətləri. Avto yıxma 30 AZN-dən başlayır, keramik kontsipirayə və PPF qorunma Azeri dilində təqdim edilir.</p>
+<a class="btn wa" href="#" id="waBtn" target="_blank" rel="noopener noreferrer">WhatsApp-da yaz</a>
 <a class="btn" href="#services">Xidmətlərə bax</a>
+<div class="lang" id="langSwitcher"></div>
 </div>
 </section>
 
 <section id="services" style="margin-top:60px">
-<h2>Xidmətlər</h2>
+<h2 id="servicesTitle">Xidmətlər</h2>
 <div class="pricing-grid">
 <div class="price-card">
-<h3>Ara xışmaq</h3>
-<div class="price">30 AZN</div>
-<p>Başlanğıc xidmət, avto yıxma və təmizləmə.</p>
+<h3 id="p1h">Ara yıxmaq</h3>
+<div class="price" id="p1p">30 AZN</div>
+<p id="p1d">Başlanğıc xidmət, avto yıxma və təmizləmə.</p>
 </div>
 <div class="price-card">
-<h3>Qeramik kontsiperi</h3>
-<div class="price">300 AZN</div>
-<p>Premium keramiq kattaLayers, 2 il garantiya.</p>
+<h3 id="p2h">Keramik kontsipirayə</h3>
+<div class="price" id="p2p">300 AZN</div>
+<p id="p2d">Premium keramik qatlama, 2 il garantiya.</p>
 </div>
 <div class="price-card">
-<h3>PPF zaštita</h3>
-<div class="price">600 AZN</div>
-<p>Paint Protection Film, avto rəngini təhlükədən qoruma.</p>
+<h3 id="p3h">PPF qorunma</h3>
+<div class="price" id="p3p">600 AZN</div>
+<p id="p3d">Paint Protection Film, rəngi təhlükədən qoruma.</p>
 </div>
 </div>
 </section>
 
 <section id="contact" style="margin-top:60px">
-<h2>Əlaqə</h2>
+<h2 id="contactTitle">Əlaqə</h2>
 <div class="facts">
-<div class="fact">
-<strong>WhatsApp:</strong> +994 50 123 45 67
+<div class="fact"><strong>WhatsApp:</strong> +994 50 123 45 67</div>
+<div class="fact"><strong>Unvan:</strong> Bakı şəhəri, Azərbaycan</div>
+<div class="fact"><strong>Saat:</strong> 9:00 - 18:00 (Bakı vaxtı)</div>
 </div>
-<div class="fact">
-<strong>Unvan:</strong> Bakı şəhəri, Azərbaycan
-</div>
-<div class="fact">
-<strong>İş saatları:</strong> 9:00 - 18:00 (Bakı vaxtı)
-</div>
-</div>
-<a class="btn" href="https://wa.me/994501234567?text=Salam!wa.me/994501234573?text=Salam%20Baku%20-%20Тунинг target="_blank" rel="noopener noreferrer" Mən Tuning Baku ilə əlaqə saxlamaq istəyirəm.">WhatsApp-da yaz</a>
+<a class="btn wa" href="#" id="waBtn2" target="_blank" rel="noopener noreferrer">WhatsApp-da yaz</a>
 </section>
 
 <div class="facts" style="margin-top:30px">
-<div class="fact">Tətbiqi xidmətlər: Ara yıxma, ceramiq coating, PPF защита</div>
+<div class="fact">Tətbiqi xidmətlər: Ara yıxma, keramik coating, PPF qorunma</div>
 <div class="fact">Müvaqqəti qiymət aralığı: 30 - 600 AZN</div>
-<div class="fact">Bakı Azərbaycan şəhəri təcrübə: 5 il</div>
+<div class="fact">Bakı üzrə təcrübə: 5 il</div>
 </div>
 
-<footer>© 2026 Tuning Baku. Bakı Azərbaycan xidmətlər. All rights reserved.</footer>
+<footer>© 2026 Tuning Baku. Bakı Azərbaycan xidməti. All rights reserved.</footer>
 </div>
-\n    <!-- База потенциальных клиентов -->\n    <div class="client-base-block">\n        <h3>База потенциальных клиентов</h3>\n        <ul>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Нарынджа (парфюмерия)</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Эмбер-Блум (косметика)</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Стоматология</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Детейлинг</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Барбершоп</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Пилатес</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Тунинг</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Косметология</a></li>\n            <li><a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">Питание</a></li>\n        </ul>\n        <p><small>Перейти на панель управления: <a href="http://127.0.0.1:8787" target="_blank" rel="noopener noreferrer">http://127.0.0.1:8787</a></small></p>\n    </div>\n</body>
+<script>
+const LANG = {
+ az: { h1:'Avtomobil tuning xidmətimiz', lead:'Bakının ən yaxşı avto detailing xidmətləri. Avto yıxma 30 AZN-dən başlayır, keramik kontsipirayə və PPF qorunma Azeri dilində təqdim edilir.', servicesTitle:'Xidmətlər', p1h:'Ara yıxmaq', p1p:'30 AZN', p1d:'Başlanğıc xidmət, avto yıxma və təmizləmə.', p2h:'Keramik kontsipirayə', p2p:'300 AZN', p2d:'Premium keramik qatlama, 2 il garantiya.', p3h:'PPF qorunma', p3p:'600 AZN', p3d:'Paint Protection Film, rəngi təhlükədən qoruma.', contactTitle:'Əlaqə', wa:'WhatsApp-da yaz', btn:'Xidmətlərə bax' },
+ ru: { h1:'Автотюнинг и уход в Баку', lead:'Лучший автодеталинг в Баку. Мойка от 30 AZN, керамическое покрытие и PPF-защита на русском языке.', servicesTitle:'Услуги', p1h:'Мойка автомобиля', p1p:'30 AZN', p1d:'Базовая услуга, мойка и чистка.', p2h:'Керамическое покрытие', p2p:'300 AZN', p2d:'Премиум керамика, гарантия 2 года.', p3h:'PPF-защита', p3p:'600 AZN', p3d:'Защитная пленка PPF.', contactTitle:'Контакты', wa:'Написать в WhatsApp', btn:'Услуги' },
+ en: { h1:'Car tuning services in Baku', lead:'Best auto detailing in Baku. Car wash from 30 AZN, ceramic coating and PPF protection.', servicesTitle:'Services', p1h:'Car wash', p1p:'30 AZN', p1d:'Basic service, wash and cleaning.', p2h:'Ceramic coating', p2p:'300 AZN', p2d:'Premium ceramic, 2-year warranty.', p3h:'PPF protection', p3p:'600 AZN', p3d:'Paint Protection Film.', contactTitle:'Contact', wa:'WhatsApp message', btn:'Services' },
+};
+const PHONE='{{WA_PHONE}}';
+function setLang(lang){
+ const d=LANG[lang];
+ document.getElementById('h1').textContent=d.h1;
+ document.getElementById('lead').textContent=d.lead;
+ document.getElementById('servicesTitle').textContent=d.servicesTitle;
+ document.getElementById('p1h').textContent=d.p1h; document.getElementById('p1p').textContent=d.p1p; document.getElementById('p1d').textContent=d.p1d;
+ document.getElementById('p2h').textContent=d.p2h; document.getElementById('p2p').textContent=d.p2p; document.getElementById('p2d').textContent=d.p2d;
+ document.getElementById('p3h').textContent=d.p3h; document.getElementById('p3p').textContent=d.p3p; document.getElementById('p3d').textContent=d.p3d;
+ document.getElementById('contactTitle').textContent=d.contactTitle;
+ const msg=encodeURIComponent('Salam! Tuning Baku xidmetleri barde melumat almaq isteyirem.');
+ document.getElementById('waBtn').href='https://wa.me/'+PHONE+'?text='+msg;
+ document.getElementById('waBtn2').href='https://wa.me/'+PHONE+'?text='+msg;
+ document.querySelectorAll('#langSwitcher button').forEach(b=>{b.classList.toggle('active', b.dataset.lang===lang);});
+ document.documentElement.lang=lang;
+}
+const sw=document.getElementById('langSwitcher');
+['az','ru','en'].forEach(l=>{const b=document.createElement('button');b.dataset.lang=l;b.textContent=l.toUpperCase();b.onclick=()=>setLang(l);sw.appendChild(b);});
+setLang('az');
+</script>
+\�        <div id="currencySwitcher" style="margin-top:1rem;">
+            <button onclick="setCurr('AZN)'">AZN ₼</button>
+            <button onclick="setCurr('EUR)'">EUR</button>
+            <button onclick="setCurr('USD)'">USD</button>
+        </div></body>
 </html>

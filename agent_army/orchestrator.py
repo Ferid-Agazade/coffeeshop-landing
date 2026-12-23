@@ -1,6 +1,7 @@
 """Run a numbered check or explicitly apply one repair."""
 import argparse
 import sys
+if not __package__: raise SystemExit("Run from project root: python -m agent_army.orchestrator")
 from .specialists import AGENTS
 
 
@@ -10,7 +11,7 @@ def main(argv=None):
         from .legacy_orchestrator import main as legacy
         return legacy(args)
     parser = argparse.ArgumentParser()
-    parser.add_argument('action', choices=('list','run','fix','all'))
+    parser.add_argument('action', choices=('list','run','fix','all'), nargs='?', default='list')
     parser.add_argument('number', nargs='?')
     opts = parser.parse_args(args)
     if opts.action == 'list':

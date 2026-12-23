@@ -1,0 +1,190 @@
+{
+  "objection_handlers": [
+    {
+      "id": 1,
+      "objection": "У нас есть Instagram, нам сайт не нужен",
+      "az": "Instagram qalsın, ona toxunmuruq.\nSaytda qiymət, xəritə və WhatsApp düyməsi bir səhifədə olur, müştəri Direct-də cavab gözləmir.\nSizin üçün nümunə hazırlayım, baxıb qərar verərsiniz?",
+      "ru": "Инстаграм оставляйте, его не трогаем.\nНа сайте цена, карта и кнопка WhatsApp на одной странице, клиенту не надо ждать ответа в директе.\nСделаю пример под вас, посмотрите и решите?"
+    },
+    {
+      "id": 2,
+      "objection": "Сейчас нет бюджета / дорого",
+      "az": "Başa düşürəm. Ən sadə variant 30 AZN-dir, bir dəfəlik.\nPulu nümunəni görəndən sonra ödəyirsiniz.\nBəyənməsəz, heç nə ödəmirsiniz.",
+      "ru": "Понимаю. Самый простой вариант 30 AZN, разово.\nПлатите после того, как увидите пример.\nНе понравится, ничего не платите."
+    },
+    {
+      "id": 3,
+      "objection": "Я подумаю / посоветуюсь с партнёром",
+      "az": "Əlbəttə. Ortağınıza göstərmək üçün hazır link göndərim, danışmaq asan olar.\nSabah axşam yazım, nə dediyini soruşum?",
+      "ru": "Конечно. Скину готовую ссылку, чтобы показать партнёру, так обсуждать проще.\nНаписать завтра вечером, узнать что он сказал?"
+    },
+    {
+      "id": 4,
+      "objection": "Пришлите сначала прайс и условия",
+      "az": "30 AZN vizit səhifəsi. 60 AZN foto, qiymət, rəylər, xəritə.\n90 AZN kalkulyator və onlayn yazılış. 150 AZN 3 dil və SEO.\nDəstək 30 AZN/ay. Ödəniş nümunəyə baxandan sonra.",
+      "ru": "30 AZN визитка. 60 AZN фото, прайс, отзывы, карта.\n90 AZN калькулятор и онлайн-запись. 150 AZN 3 языка и SEO.\nСопровождение 30 AZN/мес. Оплата после просмотра примера."
+    },
+    {
+      "id": 5,
+      "objection": "У нас уже есть старый сайт",
+      "az": "Onu silmək lazım deyil.\nYeni mobil variantı ayrıca hazırlayım, telefonda ikisini yanaşı açıb müqayisə edin.\nKöhnə saytın linkini atarsız?",
+      "ru": "Удалять его не надо.\nСделаю отдельный мобильный вариант, откроете оба на телефоне и сравните.\nСкинете ссылку на старый?"
+    },
+    {
+      "id": 6,
+      "objection": "Нам не нужны новые клиенты, и так полная запись",
+      "az": "Çox yaxşı. Onda sayt vaxtınıza qənaət üçün lazım ola bilər.\nQiymət və ünvan saytda olur, eyni sualları az yazırlar.\nGündə WhatsApp-da ən çox nə soruşurlar?",
+      "ru": "Отлично. Тогда сайт может пригодиться, чтобы экономить ваше время.\nЦены и адрес на странице, одинаковых вопросов меньше.\nЧто у вас чаще всего спрашивают в WhatsApp?"
+    },
+    {
+      "id": 7,
+      "objection": "А вдруг после оплаты вы пропадёте?",
+      "az": "Haqlı sualdır. Əvvəlcə işləyən saytı görürsünüz, ödəniş sonra olur.\nÖdəyəndə saytın fayllarını da istəyə bilərsiniz, sizdə qalar.",
+      "ru": "Вопрос правильный. Сначала видите рабочий сайт, оплата потом.\nПри оплате можете забрать и файлы сайта, они останутся у вас."
+    },
+    {
+      "id": 8,
+      "objection": "У нас нет хороших фото и текстов",
+      "az": "Problem deyil. Telefonla işıqlı yerdə 5-6 şəkil çəkin, qiymət siyahısını da atın.\nMətni mən yazacam, siz yoxlayacaqsız.",
+      "ru": "Не проблема. Снимите на телефон 5-6 фото при хорошем свете и скиньте прайс.\nТекст напишу я, вы проверите."
+    },
+    {
+      "id": 9,
+      "objection": "Сколько стоит продвижение / реклама?",
+      "az": "Reklam bu qiymətlərə daxil deyil, onun büdcəsi ayrıca platformaya ödənilir.\nBiz saytı və WhatsApp müraciətini qururuq.\nƏvvəl səhifəni hazır edək, sonra reklamı ora yönəldərsiniz.",
+      "ru": "Реклама в эти цены не входит, её бюджет отдельно платится площадке.\nМы делаем сайт и заявку в WhatsApp.\nСначала готовим страницу, потом ведёте на неё рекламу."
+    },
+    {
+      "id": 10,
+      "objection": "А можно без ежемесячных 30 AZN?",
+      "az": "Olar. Saytı bir dəfə ödəyirsiniz, aylıq dəstək könüllüdür.\nDəstəkdə qiymət, foto və mətn dəyişikliklərini biz edirik.\nTez-tez dəyişiklik olmursa, hələlik götürməyin.",
+      "ru": "Можно. Сайт оплачиваете один раз, сопровождение по желанию.\nВ нём мы меняем цены, фото и тексты.\nЕсли меняете редко, пока не берите."
+    },
+    {
+      "id": 11,
+      "objection": "У конкурентов дешевле / дороже",
+      "az": "Ola bilər. Müqayisə edəndə qiymətə nə daxil olduğuna baxın: mobil versiya, WhatsApp düyməsi, müddət.\nBizdə əvvəl hazır nümunəni görürsünüz, sonra ödəyirsiniz.",
+      "ru": "Может быть. Сравнивайте, что входит в цену: мобильная версия, кнопка WhatsApp, срок.\nУ нас сначала видите готовый пример, потом платите."
+    },
+    {
+      "id": 12,
+      "objection": "Скиньте примеры работ в нашей нише",
+      "az": "Başqasının saytındansa, sizin biznes üçün nümunə hazırlayım.\nAd, loqo, 3-4 şəkil və qiymətləri atın.\n24 saata linki göndərəcəm, baxmaq pulsuzdur.",
+      "ru": "Вместо чужого сайта сделаю пример под ваш бизнес.\nСкиньте название, лого, 3-4 фото и цены.\nЗа 24 часа пришлю ссылку, посмотреть бесплатно."
+    }
+  ],
+  "upsell_scripts": [
+    {
+      "id": 1,
+      "path": "30 -> 60",
+      "when": "Клиент смотрит визитку и хочет показать услуги",
+      "az": "Bu 30 AZN-lik variantdır: ad, ünvan, WhatsApp.\n60 AZN-də foto, qiymət siyahısı, rəylər və xəritə də olur.\nMüştəri qiyməti soruşmadan görür. Onu da açım?",
+      "ru": "Это вариант за 30 AZN: название, адрес, WhatsApp.\nЗа 60 AZN добавляются фото, прайс, отзывы и карта.\nКлиент видит цену без вопросов. Показать такой?"
+    },
+    {
+      "id": 2,
+      "path": "30 -> 90",
+      "when": "Бизнес работает по записи",
+      "az": "Sizdə iş yazılışla gedir. 90 AZN-də müştəri xidməti və vaxtı saytda seçir.\nSizə WhatsApp-da hazır müraciət gəlir.\nFərq 60 AZN-dir. Formanı göstərim?",
+      "ru": "У вас работа по записи. За 90 AZN клиент сам выбирает услугу и время.\nВам в WhatsApp приходит готовая заявка.\nРазница 60 AZN. Показать форму?"
+    },
+    {
+      "id": 3,
+      "path": "30 -> 150",
+      "when": "Среди клиентов есть русскоязычные и иностранцы",
+      "az": "Müştərilər arasında rus və ingilis dilində danışanlar var?\n150 AZN-də sayt AZ/RU/EN olur və Google üçün əsas SEO edilir.\nAxtarışda yer vəd etmirəm, amma sayt buna hazır olur.",
+      "ru": "Есть клиенты на русском и английском?\nЗа 150 AZN сайт на AZ/RU/EN с базовым SEO под Google.\nМесто в поиске не обещаю, но сайт будет к нему подготовлен."
+    },
+    {
+      "id": 4,
+      "path": "60 -> 90",
+      "when": "Много вопросов о стоимости конкретной услуги",
+      "az": "Qiymət xidmətdən asılıdırsa, kalkulyator rahatdır.\nMüştəri seçir, təxmini məbləği görür və WhatsApp-a yazır.\n90 AZN, yəni 30 AZN əlavə. Qoşaq?",
+      "ru": "Если цена зависит от услуги, удобен калькулятор.\nКлиент выбирает, видит примерную сумму и пишет в WhatsApp.\n90 AZN, то есть плюс 30 AZN. Добавить?"
+    },
+    {
+      "id": 5,
+      "path": "Сопровождение 30 AZN/мес",
+      "when": "Клиент одобрил демо",
+      "az": "Qiymətləriniz və aksiyalarınız dəyişirsə, 30 AZN/ay dəstək var.\nWhatsApp-da yazırsız, saytda biz dəyişirik.\nİlk aydan qoşaq, yoxsa hələlik lazım deyil?",
+      "ru": "Если цены и акции меняются, есть сопровождение 30 AZN/мес.\nПишете в WhatsApp, мы меняем на сайте.\nПодключить с первого месяца или пока не надо?"
+    },
+    {
+      "id": 6,
+      "path": "60 или 90 -> 150 + сопровождение",
+      "when": "Клиенту нравится демо, хочет расширить аудиторию",
+      "az": "Bu variantı saxlayıb 3 dildə də edə bilərik: 150 AZN, SEO daxil.\nSonradan dəyişiklik üçün 30 AZN/ay, istəyə görə.\nHansını seçirsiz: indiki, yoxsa 3 dilli?",
+      "ru": "Этот вариант можно сделать на 3 языках: 150 AZN вместе с SEO.\nПравки потом за 30 AZN/мес, по желанию.\nЧто берёте: текущий или на трёх языках?"
+    }
+  ],
+  "follow_up_sequence": {
+    "stop_rule": "Остановить цепочку после любого ответа или отказа",
+    "messages": [
+      {
+        "day": 1,
+        "goal": "Мягкая проверка",
+        "az": "Salam. Dünən saytın nümunəsini göndərmişdim.\nTelefonda açıldı? Nəyi dəyişək?",
+        "ru": "Здравствуйте. Вчера отправил пример сайта.\nОткрылся на телефоне? Что поменять?"
+      },
+      {
+        "day": 2,
+        "goal": "Конкретное действие",
+        "az": "WhatsApp düyməsini yoxlayın, müştəri sizə belə yazacaq.\nQiymət və ya şəkil səhvdirsə, atın, düzəldim.",
+        "ru": "Нажмите кнопку WhatsApp, так клиент и будет вам писать.\nЕсли цена или фото не те, скиньте, исправлю."
+      },
+      {
+        "day": 4,
+        "goal": "Снять барьер",
+        "az": "Sizi nə saxlayır: qiymət, dizayn, yoxsa vaxt?\nQiymətdirsə, 30 AZN-lik sadə variant da var.",
+        "ru": "Что останавливает: цена, дизайн или время?\nЕсли цена, есть простой вариант за 30 AZN."
+      },
+      {
+        "day": 7,
+        "goal": "Закрытие без давления",
+        "az": "Narahat etmək istəmirəm, bu son mesajımdır.\nSayt lazım olsa, bura “hə” yazın, davam edək.\nUğurlar.",
+        "ru": "Не хочу надоедать, это последнее сообщение.\nЕсли сайт нужен, напишите сюда «да», продолжим.\nУдачи."
+      }
+    ]
+  },
+  "b2b_partner_offers": {
+    "commission_rule": "20% с тарифов 30/60 AZN, 30% с тарифов 90/150 AZN. Разово, после оплаты клиентом. Сопровождение не входит.",
+    "commission_azn": {
+      "30": 6,
+      "60": 12,
+      "90": 27,
+      "150": 45
+    },
+    "offers": [
+      {
+        "id": 1,
+        "partner": "Таргетологи",
+        "az": "Salam. Reklamdan gələn müştəriyə sayt lazım olanda bizə yönləndirin.\n24 saata nümunə hazır edirik.\nÖdəyən hər müştəriyə görə 20-30% sizindir. Sınayaq?",
+        "ru": "Привет. Если клиенту под рекламу нужен сайт, передавайте нам.\nПример готовим за 24 часа.\nС каждого оплатившего вам 20-30%. Попробуем?"
+      },
+      {
+        "id": 2,
+        "partner": "SMM-агентства",
+        "az": "Salam. Siz Instagram-ı aparırsız, biz sayt və WhatsApp müraciətini qururuq.\nSMM-ə qarışmırıq.\nGətirdiyiniz müştəri ödəyəndə 20-30% sizə.",
+        "ru": "Привет. Вы ведёте Instagram, мы делаем сайт и заявку в WhatsApp.\nВ SMM не лезем.\nКлиент от вас оплатил, вам 20-30%."
+      },
+      {
+        "id": 3,
+        "partner": "Фотографы",
+        "az": "Salam. Biznes üçün çəkiliş edirsinizsə, şəkillərdən sayt da hazırlaya bilərik.\nMüştərinin razılığı ilə istifadə edirik.\nHər ödənişli sifarişdən 20-30% sizin.",
+        "ru": "Привет. Если снимаете для бизнеса, из этих фото можем собрать сайт.\nИспользуем с согласия клиента.\nС каждого оплаченного заказа вам 20-30%."
+      },
+      {
+        "id": 4,
+        "partner": "Полиграфии",
+        "az": "Salam. Vizitka və menyu sifariş edənlərə sayt da təklif edə bilərsiz.\nQR kodu çapda siz qoyursuz, saytı biz edirik.\nÖdəyən müştəridən 20-30% sizə.",
+        "ru": "Привет. Тем, кто заказывает визитки и меню, можно предложить сайт.\nQR-код в макет ставите вы, сайт делаем мы.\nС оплатившего клиента вам 20-30%."
+      },
+      {
+        "id": 5,
+        "partner": "Бизнес-чаты (админы)",
+        "az": "Salam. Qrupunuzda bizim təklifi reklam kimi paylaşmaq olar?\nSayt 30 AZN-dən, ödəniş nümunədən sonra.\nSizdən gəlib ödəyən hər müştəriyə görə 20-30%.",
+        "ru": "Привет. Можно разместить у вас в чате наше предложение с пометкой «реклама»?\nСайт от 30 AZN, оплата после примера.\nС каждого оплатившего от вас 20-30%."
+      }
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "send_rules": [
+    "Отправлять только если прототип этого заведения реально готов и открывается по ссылке",
+    "Перед отправкой заменить {BUSINESS_NAME} и {WHATSAPP_NUMBER}",
+    "Слать вручную, без ботов и автокликеров; после блокировки или предупреждения остановиться",
+    "Один follow-up; после отказа не писать"
+  ],
+  "dm_templates_by_niche": {
+    "coffee": {
+      "az": [
+        "Salam. {BUSINESS_NAME} üçün telefonda açılan sayt nümunəsi yığmışıq, menyu və qiymətlər bir yerdə. Story arxasında axtarmaq lazım olmur. WhatsApp nömrənizi yazın, linki atım.",
+        "Salam, qonaq sizdən “menyu var?” soruşanda nə atırsınız? {BUSINESS_NAME} üçün bir linklik mobil menyu hazırlamışıq. Baxmaq istəsəniz, nömrənizi yazın.",
+        "Salam. Xəritədən baxan adam {BUSINESS_NAME} üçün menyunu və yolu bir səhifədə görsün deyə nümunə yığmışıq. WhatsApp-da {WHATSAPP_NUMBER} nömrəsinə “demo” yazın, göndərək."
+      ],
+      "ru": [
+        "Салам. Собрали для {BUSINESS_NAME} мобильный прототип сайта: меню и цены на одной странице, не надо копаться в актуальном. Напишите номер WhatsApp, скину ссылку.",
+        "Здравствуйте, когда гость пишет «скиньте меню», что отправляете? Мы сделали для {BUSINESS_NAME} меню по одной ссылке. Если интересно глянуть, оставьте номер.",
+        "Салам. Человек ищет кофе рядом, а меню и маршрут в разных местах. Собрали для {BUSINESS_NAME} прототип, где всё вместе. Напишите «демо» в WhatsApp {WHATSAPP_NUMBER}."
+      ]
+    },
+    "dental": {
+      "az": [
+        "Salam. {BUSINESS_NAME} üçün mobil sayt nümunəsi hazırlamışıq: xidmətlər, qiymətlər və WhatsApp-la qəbula yazılmaq. WhatsApp nömrənizi yazın, linki göndərim.",
+        "Salam, gecə dişi ağrıyan adam Direct-də cavab gözləməyə bilər. {BUSINESS_NAME} üçün bir toxunuşla yazılma səhifəsi yığmışıq. Baxmaq üçün nömrənizi atın.",
+        "Salam. Pasiyent {BUSINESS_NAME} ünvanını və iş saatını axtarıb vaxt itirməsin deyə nümunə səhifə yığmışıq. WhatsApp {WHATSAPP_NUMBER}, “demo” yazın, linki ataq."
+      ],
+      "ru": [
+        "Салам. Сделали для {BUSINESS_NAME} прототип мобильного сайта: услуги, цены и запись через WhatsApp. Напишите свой номер, отправлю ссылку.",
+        "Здравствуйте. С острой болью человек вряд ли будет долго ждать ответ в директе. Собрали для {BUSINESS_NAME} страницу с записью в один тап. Куда скинуть? Оставьте номер.",
+        "Салам, пациентам часто приходится спрашивать адрес и часы? Для {BUSINESS_NAME} готов прототип с картой и услугами. Напишите «демо» на WhatsApp {WHATSAPP_NUMBER}."
+      ]
+    },
+    "barber": {
+      "az": [
+        "Salam. {BUSINESS_NAME} üçün sayt nümunəsi yığmışıq: ustalar, qiymət, yazılmaq düyməsi. Əliniz işdə olanda müştəri Direct-də itməsin. Nömrənizi yazın, atım.",
+        "Salam qardaş, “saç neçəyədir, boş vaxt var?” sualları çox gəlir? {BUSINESS_NAME} üçün hamısı bir linkdə olan nümunə var. WhatsApp nömrənizi atın.",
+        "Salam. {BUSINESS_NAME} axtaran adam qiyməti də, yolu da bir səhifədən görsün deyə demo hazırlamışıq. Baxmaq üçün {WHATSAPP_NUMBER} nömrəsinə WhatsApp-da “demo” yazın."
+      ],
+      "ru": [
+        "Салам. Собрали для {BUSINESS_NAME} прототип сайта: мастера, цены, кнопка записи. Пока руки заняты, клиент не теряется в директе. Напишите номер, скину.",
+        "Салам, часто пишут «сколько стрижка, есть окно?» Для {BUSINESS_NAME} сделали страницу, где это всё по одной ссылке. Куда отправить? Оставьте номер WhatsApp.",
+        "Здравствуйте. Сделали для {BUSINESS_NAME} демо: прайс и маршрут на одном экране, новому клиенту проще дойти. Напишите «демо» в WhatsApp {WHATSAPP_NUMBER}."
+      ]
+    },
+    "pilates": {
+      "az": [
+        "Salam. {BUSINESS_NAME} üçün mobil nümunə hazırlamışıq: cədvəl, qiymətlər, sınaq dərsinə yazılmaq. WhatsApp nömrənizi yazın, linki göndərim.",
+        "Salam. Dərs zamanı Direct-ə baxmaq olmur, yazan isə gözləyir. {BUSINESS_NAME} üçün cədvəl və yazılma bir linkdə olan demo var. Nömrənizi atarsınız?",
+        "Salam, yeni gələnlər studiyanı asan tapır? {BUSINESS_NAME} üçün xəritə, cədvəl və abunə qiymətləri olan səhifə yığmışıq. WhatsApp {WHATSAPP_NUMBER}, “demo” yazın."
+      ],
+      "ru": [
+        "Салам. Сделали для {BUSINESS_NAME} мобильный прототип: расписание, абонементы, запись на пробное. Напишите номер WhatsApp, пришлю ссылку.",
+        "Здравствуйте. Во время занятия в директ не ответишь, а человек ждёт. Для {BUSINESS_NAME} собрали расписание и запись по одной ссылке. Оставите номер?",
+        "Салам, новички спрашивают, как вас найти и сколько стоит абонемент? Для {BUSINESS_NAME} есть демо с картой и ценами. Напишите «демо» на {WHATSAPP_NUMBER} в WhatsApp."
+      ]
+    },
+    "detailing": {
+      "az": [
+        "Salam. {BUSINESS_NAME} üçün sayt nümunəsi yığmışıq: paketlər, qiymət “-dan”, WhatsApp-la maşın şəkli göndərmək. Nömrənizi yazın, linki atım.",
+        "Salam, “keramika neçəyədir?” sualına hər dəfə ayrıca yazırsınız? {BUSINESS_NAME} üçün paket və qiymət səhifəsi hazırlamışıq. WhatsApp nömrənizi atın.",
+        "Salam. Müştəri {BUSINESS_NAME} işlərini və yerini bir linkdə görsün deyə demo düzəltmişik. Baxmaq üçün {WHATSAPP_NUMBER} WhatsApp nömrəsinə “demo” yazın."
+      ],
+      "ru": [
+        "Салам. Собрали для {BUSINESS_NAME} прототип сайта: пакеты, цены «от» и отправка фото машины в WhatsApp. Напишите номер, скину ссылку.",
+        "Салам, на «сколько стоит керамика» каждый раз отвечаете вручную? Для {BUSINESS_NAME} сделали страницу с пакетами и ценами. Куда отправить? Оставьте номер.",
+        "Здравствуйте. Подготовили для {BUSINESS_NAME} демо: ваши услуги и маршрут по одной ссылке, без поиска по сторис. Напишите «демо» в WhatsApp {WHATSAPP_NUMBER}."
+      ]
+    },
+    "cosmetology": {
+      "az": [
+        "Salam. {BUSINESS_NAME} üçün zərif mobil sayt nümunəsi hazırlamışıq: prosedurlar, qiymətlər, yazılmaq. WhatsApp nömrənizi yazın, linki göndərim.",
+        "Salam, seans vaxtı Direct cavabsız qalır? {BUSINESS_NAME} üçün müştərinin proseduru seçib WhatsApp-a yazdığı demo var. Nömrənizi atarsınız?",
+        "Salam. Prays Highlights-da olanda hər adam tapmır. {BUSINESS_NAME} üçün qiymət və ünvan bir səhifədə olan nümunə yığmışıq. {WHATSAPP_NUMBER} WhatsApp, “demo” yazın."
+      ],
+      "ru": [
+        "Салам. Сделали для {BUSINESS_NAME} аккуратный мобильный прототип: процедуры, цены, запись. Напишите номер WhatsApp, отправлю ссылку.",
+        "Здравствуйте, во время процедуры директ ждёт? Для {BUSINESS_NAME} собрали демо, где клиент выбирает услугу и пишет в WhatsApp. Оставите номер?",
+        "Салам. Прайс в актуальном находят не все. Для {BUSINESS_NAME} готова страница с ценами и адресом. Напишите «демо» на WhatsApp {WHATSAPP_NUMBER}, скинем."
+      ]
+    },
+    "catering": {
+      "az": [
+        "Salam. {BUSINESS_NAME} üçün sayt nümunəsi yığmışıq: setlər, qiymətlər, tarix və qonaq sayı ilə WhatsApp sifarişi. Nömrənizi yazın, linki atım.",
+        "Salam. Sifarişdə tarix, neçə nəfər, büdcə deyə uzun yazışma olur? {BUSINESS_NAME} üçün bunu bir formada yığan demo var. WhatsApp nömrənizi atın.",
+        "Salam, tədbir sifariş edən adam menyunu bir linkdə görmək istəyir. {BUSINESS_NAME} üçün nümunə hazırdır. WhatsApp-da {WHATSAPP_NUMBER} nömrəsinə “demo” yazın."
+      ],
+      "ru": [
+        "Салам. Собрали для {BUSINESS_NAME} прототип: сеты, цены, заказ в WhatsApp с датой и числом гостей. Напишите номер, скину ссылку.",
+        "Здравствуйте. Дату, гостей и бюджет выясняете долгой перепиской? Для {BUSINESS_NAME} сделали демо, где это в одной заявке. Оставьте номер WhatsApp.",
+        "Салам, перед банкетом меню обычно пересылают родным. Для {BUSINESS_NAME} готовы сеты по одной ссылке. Напишите «демо» в WhatsApp {WHATSAPP_NUMBER}."
+      ]
+    },
+    "perfume": {
+      "az": [
+        "Salam. {BUSINESS_NAME} üçün mobil vitrin nümunəsi hazırlamışıq: ətirlər, notlar, ml qiyməti və WhatsApp-la sifariş. Nömrənizi yazın, linki göndərim.",
+        "Salam, “bu ətir var? 10 ml neçəyədir?” sualları təkrarlanır? {BUSINESS_NAME} üçün kataloq demosu yığmışıq. WhatsApp nömrənizi atarsınız?",
+        "Salam. Story-dəki flakon sabah itir. {BUSINESS_NAME} üçün ətirlərin hər zaman göründüyü vitrin nümunəsi var. {WHATSAPP_NUMBER} WhatsApp, “demo” yazın."
+      ],
+      "ru": [
+        "Салам. Сделали для {BUSINESS_NAME} прототип витрины: ароматы, ноты, цена за мл и заказ в WhatsApp. Напишите номер, отправлю ссылку.",
+        "Салам, часто спрашивают «есть такой аромат, сколько за 10 мл?» Для {BUSINESS_NAME} собрали демо каталога. Куда скинуть? Оставьте номер WhatsApp.",
+        "Здравствуйте. Флакон из сторис через сутки уже не найти. Для {BUSINESS_NAME} готова витрина, где всё на месте. Напишите «демо» на {WHATSAPP_NUMBER} в WhatsApp."
+      ]
+    },
+    "tuning": {
+      "az": [
+        "Salam. {BUSINESS_NAME} üçün sayt nümunəsi yığmışıq: xidmətlər, görülən işlər üçün yer, WhatsApp-la sorğu. Nömrənizi yazın, linki atım.",
+        "Salam, Direct-ə maşın modeli yazmadan “neçəyə başa gələr” soruşurlar? {BUSINESS_NAME} üçün model və işi dərhal soruşan demo var. Nömrənizi atın.",
+        "Salam. Uzaqdan gələn müştəri {BUSINESS_NAME} yerini axtarmasın deyə xəritəli, xidmət siyahılı nümunə hazırlamışıq. WhatsApp {WHATSAPP_NUMBER}, “demo” yazın."
+      ],
+      "ru": [
+        "Салам. Собрали для {BUSINESS_NAME} прототип сайта: услуги, место под ваши работы, заявка в WhatsApp. Напишите номер, скину ссылку.",
+        "Салам, пишут «сколько будет стоить», а модель машины не называют? Для {BUSINESS_NAME} сделали демо, где это спрашивается сразу. Оставите номер?",
+        "Здравствуйте. Подготовили для {BUSINESS_NAME} страницу с услугами и картой, чтобы клиент доехал без расспросов. Напишите «демо» в WhatsApp {WHATSAPP_NUMBER}."
+      ]
+    }
+  },
+  "follow_up_24h": {
+    "az": [
+      "Salam, {BUSINESS_NAME} üçün nümunə hələ durur. Baxmaq pulsuzdur, xoşunuza gəlməsə, ödəniş yoxdur. Linki hansı nömrəyə atım?",
+      "Bir də yazım, itib getməsin. {BUSINESS_NAME} demosuna 1 dəqiqə baxıb fikrinizi desəniz kifayətdir. WhatsApp: {WHATSAPP_NUMBER}",
+      "Salam. Vaxtınız yoxdursa problem deyil. {BUSINESS_NAME} nümunəsinə baxmaq istəmirsinizsə, “yox” yazın, narahat etməyim."
+    ],
+    "ru": [
+      "Салам, прототип для {BUSINESS_NAME} ещё у нас. Посмотреть бесплатно, не понравится, ничего не платите. На какой номер скинуть?",
+      "Напомню, чтобы не потерялось. Гляньте демо {BUSINESS_NAME} минуту и скажите, как вам. Наш WhatsApp: {WHATSAPP_NUMBER}",
+      "Салам. Если сейчас не до этого, нормально. Если демо для {BUSINESS_NAME} не нужно, напишите «нет», больше не побеспокою."
+    ]
+  },
+  "objection_replies": {
+    "instagram_enough": {
+      "az": "Instagram qalsın, sayt onu əvəz etmir. Prays, ünvan və yazılmaq düyməsi bir linkdə olur, onu bio-ya qoyursunuz. Əvvəl baxın: {WHATSAPP_NUMBER}",
+      "ru": "Instagram остаётся, сайт его не заменяет. Это одна ссылка в био: прайс, адрес, кнопка в WhatsApp. Сначала гляньте: {WHATSAPP_NUMBER}"
+    },
+    "expensive": {
+      "az": "Sadə vizitka 30 AZN, üstəgəl ayda 30 AZN. Onlayn yazılma 90 AZN paketindədir. Baxmadan ödəniş yoxdur, əvvəl demoya baxın: {WHATSAPP_NUMBER}",
+      "ru": "Простая визитка 30 AZN плюс 30 AZN в месяц. Онлайн-запись в пакете за 90. До просмотра ничего не платите, гляньте демо: {WHATSAPP_NUMBER}"
+    },
+    "will_think": {
+      "az": "Əlbəttə. Düşünmək üçün əvvəlcə görmək lazımdır, linki atım, rahat vaxtda baxarsınız. Cümə günü soruşsam, olar?",
+      "ru": "Конечно. Чтобы было над чем думать, лучше сначала увидеть. Скину ссылку, посмотрите спокойно. Спрошу в пятницу, нормально?"
+    },
+    "send_here": {
+      "az": "Atım. Link Direct-də bəzən açılmır və ya itir, WhatsApp-da rahatdır: {WHATSAPP_NUMBER}. İstəməsəniz, bura göndərirəm.",
+      "ru": "Могу и сюда. В WhatsApp просто удобнее, ссылка не потеряется: {WHATSAPP_NUMBER}. Если так не хотите, скину здесь."
+    },
+    "have_site": {
+      "az": "Əla. Linkini atın, telefondan baxım. Yazılmaq və ya sifariş rahatdırsa, narahat etmirəm. Deyilsə, fərqi demoda göstərərəm.",
+      "ru": "Отлично. Скиньте ссылку, гляну с телефона. Если запись и заказ удобные, не буду мешать. Если нет, покажу разницу на демо."
+    }
+  }
+}

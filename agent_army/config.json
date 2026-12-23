@@ -6,7 +6,12 @@
   "bot_username": "ferid_claude_helper_bot",
   "render_url": "https://coffeeshop-telegram-bot-njes.onrender.com",
   "pages_overrides": {
-    "niche-perfume-baku": "https://github.io"
+    "catering-baku": "https://ferid-agazade.github.io/catering-baku/",
+    "cosmetology-baku": "https://ferid-agazade.github.io/cosmetology-baku/",
+    "tuning-baku": "https://ferid-agazade.github.io/tuning-baku/",
+    "ember-bloom": "https://ferid-agazade.github.io/ember-bloom/",
+    "ember-bloom-original": "https://ferid-agazade.github.io/ember-bloom-original/",
+    "niche-perfume-baku": "https://ferid-agazade.github.io/niche-perfume-baku/"
   },
   "sender_name": "",
   "demo_by_keyword": {

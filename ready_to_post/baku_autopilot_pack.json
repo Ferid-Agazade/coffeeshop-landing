@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "placeholders": {
+    "{demo_url}": "ссылка на готовый прототип конкретного заведения",
+    "WHATSAPP_NUMBER": "номер студии в международном формате, только цифры"
+  },
+  "whatsapp_outreach": {
+    "coffee": {
+      "az": [
+        "Salam! Qonaq menyunu Instagram highlight-larında axtarır, tapmır və yandakı kofeyə gedir. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın.",
+        "Salam! Ofisə 10 stəkan sifariş etmək istəyən Direct-də cavab gözləməli olur. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın."
+      ],
+      "ru": [
+        "Здравствуйте! Гость ищет меню в хайлайтах, не находит и идёт в соседнюю кофейню. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп».",
+        "Здравствуйте! Кто хочет заказать 10 стаканов в офис, ждёт ответа в Direct и остывает. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп»."
+      ]
+    },
+    "perfume": {
+      "az": [
+        "Salam! Gündə neçə dəfə «bu ətir neçəyədir?» yazırlar? Cavab gecikəndə alıcı başqa yerdən alır. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın.",
+        "Salam! Instagram lentində köhnə flakonlar itir, müştəri nəyin satışda olduğunu bilmir. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın."
+      ],
+      "ru": [
+        "Здравствуйте! Сколько раз в день вам пишут «сколько стоит этот аромат?» Пока ответите, купят в другом месте. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп».",
+        "Здравствуйте! Флаконы тонут в ленте Instagram, клиент не понимает, что сейчас в наличии. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп»."
+      ]
+    },
+    "dental": {
+      "az": [
+        "Salam! Dişi ağrıyan adam axşam yazır və səhərə qədər gözləmir, cavab verən klinikaya gedir. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın.",
+        "Salam! Pasiyent qiyməti, həkimi və ünvanı bir yerdə görməyəndə zəng etməyi təxirə salır. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın."
+      ],
+      "ru": [
+        "Здравствуйте! Человек с зубной болью пишет вечером и не ждёт утра, уходит туда, где ответили. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп».",
+        "Здравствуйте! Когда цены, врачи и адрес не собраны в одном месте, пациент откладывает запись. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп»."
+      ]
+    },
+    "detailing": {
+      "az": [
+        "Salam! «Keramika neçəyədir?» sualına hər dəfə əl ilə cavab yazmaq ustanın vaxtını alır. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın.",
+        "Salam! İşləriniz güclüdür, amma story 24 saata silinir və yeni müştəri onları görmür. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın."
+      ],
+      "ru": [
+        "Здравствуйте! Каждый раз вручную отвечать «сколько стоит керамика» отнимает время мастера. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп».",
+        "Здравствуйте! Работы у вас сильные, но сторис исчезают за сутки, и новый клиент их не видит. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп»."
+      ]
+    },
+    "barbershop": {
+      "az": [
+        "Salam! Usta saç kəsəndə telefona baxa bilmir, yazılmaq istəyən isə başqa yerə gedir. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın.",
+        "Salam! Müştəri boş vaxtı və qiyməti bilmək üçün 5-6 mesaj yazır. Bunu bir klikə endirmək olar. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın."
+      ],
+      "ru": [
+        "Здравствуйте! Пока мастер стрижёт, он не видит телефон, а желающий записаться уходит. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп».",
+        "Здравствуйте! Чтобы узнать цену и окно, клиент пишет 5-6 сообщений. Это можно сделать одним кликом. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп»."
+      ]
+    },
+    "pilates": {
+      "az": [
+        "Salam! Yeni gələn cədvəli, qiyməti və yer sayını soruşur, admin hamısını təkrar yazır. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın.",
+        "Salam! Axşam qruplarında boş yer qalırsa, bunu Instagram-da çox adam görmür. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın."
+      ],
+      "ru": [
+        "Здравствуйте! Новички спрашивают расписание, цены и места, админ печатает одно и то же. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп».",
+        "Здравствуйте! Если в вечерних группах остаются места, в Instagram это видят немногие. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп»."
+      ]
+    },
+    "tuning": {
+      "az": [
+        "Salam! Müştəri «mənim maşınıma nə qoymaq olar?» yazır və marka, model, il üçün uzun yazışma başlayır. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın.",
+        "Salam! Etdiyiniz layihələr lentdə qarışır, müştəri öz modelini tapa bilmir. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın."
+      ],
+      "ru": [
+        "Здравствуйте! «Что можно поставить на мою машину?» и начинается долгая переписка про модель и год. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп».",
+        "Здравствуйте! Ваши проекты перемешаны в ленте, клиент не может найти свою модель. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп»."
+      ]
+    },
+    "cosmetology": {
+      "az": [
+        "Salam! Qiymət və prosedur haqqında Direct-ə yazıb cavab gözləyən qadın çox vaxt yazılmadan gedir. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın.",
+        "Salam! Xidmətlər siyahısı highlight-larda pərakəndədir, müştəri nəyə yazılacağını bilmir. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın."
+      ],
+      "ru": [
+        "Здравствуйте! Клиентка спросила цену в Direct, не дождалась ответа и не записалась. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп».",
+        "Здравствуйте! Услуги разбросаны по хайлайтам, клиентка не понимает, на что записываться. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп»."
+      ]
+    },
+    "catering": {
+      "az": [
+        "Salam! Tədbir sifariş edən 3-4 yerə yazır. Menyu və adambaşı qiyməti birinci göstərən seçilir. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın.",
+        "Salam! Hər sifarişdə PDF menyu göndərmək və qonaq sayına görə hesablamaq vaxt aparır. Sayt 24 saata hazır olur, ödəniş yalnız hazır maketi görəndən sonra. 30 AZN-dən + ayda 30 AZN. Biz artıq sizin məkan üçün vitrin prototipi yığmışıq, 30 saniyəyə baxın, heç bir öhdəlik yoxdur: {demo_url}. Maraqlı deyilsə, «stop» yazın."
+      ],
+      "ru": [
+        "Здравствуйте! Заказчик банкета пишет в 3-4 места. Выбирают того, кто первым показал меню и цену на человека. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп».",
+        "Здравствуйте! Каждый раз слать PDF-меню и считать по числу гостей долго. Сайт за 24 часа, оплата только после просмотра готового макета. От 30 AZN + 30 AZN в месяц. Мы уже собрали прототип витрины под ваше заведение, посмотрите за 30 секунд без обязательств: {demo_url}. Неинтересно: напишите «стоп»."
+      ]
+    }
+  },
+  "reels_scripts": [
+    {
+      "niche": "coffee",
+      "duration_sec": 18,
+      "hook": {
+        "az": "Menyunuz hardadır?",
+        "ru": "Где ваше меню?"
+      },
+      "visual_prompt": "Macro shot of espresso pouring into a glass with milk swirling, warm morning light, slow push-in. Vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no real brands.",
+      "voiceover_az": "Qonaq menyu axtarır. Highlight-larda tapmır. Bir linkdə qiymət, foto və WhatsApp sifarişi olsun. 24 saata yığırıq. Əvvəl baxırsınız, sonra ödəyirsiniz.",
+      "voiceover_ru": "Гость ищет меню. В хайлайтах не находит. Дайте одну ссылку: цены, фото и заказ в WhatsApp. Соберём за 24 часа. Сначала смотрите, потом платите.",
+      "cta": {
+        "az": "WhatsApp-da yazın: https://wa.me/WHATSAPP_NUMBER",
+        "ru": "Напишите в WhatsApp: https://wa.me/WHATSAPP_NUMBER"
+      }
+    },
+    {
+      "niche": "perfume",
+      "duration_sec": 18,
+      "hook": {
+        "az": "«Neçəyədir?» yenə?",
+        "ru": "Опять «сколько стоит?»"
+      },
+      "visual_prompt": "Luxury unbranded glass perfume bottle on black stone, golden rim light, fine mist spray in slow motion. Vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no real brands.",
+      "voiceover_az": "Gündə eyni sual: neçəyədir? Kataloqda qiymət və həcm yazılsın. Müştəri flakonu seçir, sifariş WhatsApp-a düşür. Maketə baxmaq pulsuzdur.",
+      "voiceover_ru": "Весь день один вопрос: сколько стоит? Пусть цена и объём будут в каталоге. Клиент выбирает флакон, заказ падает в WhatsApp. Макет смотрите бесплатно.",
+      "cta": {
+        "az": "WhatsApp-da yazın: https://wa.me/WHATSAPP_NUMBER",
+        "ru": "Напишите в WhatsApp: https://wa.me/WHATSAPP_NUMBER"
+      }
+    },
+    {
+      "niche": "dental",
+      "duration_sec": 18,
+      "hook": {
+        "az": "Gecə diş ağrısı. Kimə yazmalı?",
+        "ru": "Ночью заболел зуб. Кому писать?"
+      },
+      "visual_prompt": "Calm modern dental clinic, dentist in gloves preparing a chair, soft white light, slow dolly. Vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no real brands.",
+      "voiceover_az": "Diş ağrıyanda adam uzun axtarmır. Həkimlər, qiymətlər, ünvan və WhatsApp bir səhifədə olsun. Müraciəti səhər birinci görürsünüz. 24 saata hazırdır.",
+      "voiceover_ru": "Когда болит зуб, долго не ищут. Врачи, цены, адрес и WhatsApp на одной странице. Утром вы первым делом видите заявку. Готово за 24 часа.",
+      "cta": {
+        "az": "WhatsApp-da yazın: https://wa.me/WHATSAPP_NUMBER",
+        "ru": "Напишите в WhatsApp: https://wa.me/WHATSAPP_NUMBER"
+      }
+    },
+    {
+      "niche": "detailing",
+      "duration_sec": 18,
+      "hook": {
+        "az": "Kapota baxın",
+        "ru": "Посмотрите на капот"
+      },
+      "visual_prompt": "Black glossy sports car hood with water beads rolling off ceramic coating, studio strip lights, macro tracking shot. Vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no real brands.",
+      "voiceover_az": "Belə işi story-də 24 saat saxlamaq azdır. Qalereya, paket qiymətləri və bir düymə. Müştəri maşını yazır, siz qiymət deyirsiniz.",
+      "voiceover_ru": "Такую работу мало показать в сторис на сутки. Галерея, цены пакетов и одна кнопка. Клиент пишет модель машины, вы называете цену.",
+      "cta": {
+        "az": "WhatsApp-da yazın: https://wa.me/WHATSAPP_NUMBER",
+        "ru": "Напишите в WhatsApp: https://wa.me/WHATSAPP_NUMBER"
+      }
+    },
+    {
+      "niche": "barbershop",
+      "duration_sec": 18,
+      "hook": {
+        "az": "Əlinizdə qayçı, telefon susmur",
+        "ru": "В руках ножницы, телефон пищит"
+      },
+      "visual_prompt": "Barber doing a precise skin fade with clippers, moody warm barbershop, close-up, hair particles in light. Vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no real brands.",
+      "voiceover_az": "Saç kəsəndə cavab yazmaq olmur. Müştəri saytda xidməti və ustanı seçir, hazır mesaj WhatsApp-a gəlir. Boş olanda təsdiq edirsiniz.",
+      "voiceover_ru": "Во время стрижки не ответишь. Клиент на сайте выбирает услугу и мастера, готовое сообщение приходит в WhatsApp. Освободились и подтвердили.",
+      "cta": {
+        "az": "WhatsApp-da yazın: https://wa.me/WHATSAPP_NUMBER",
+        "ru": "Напишите в WhatsApp: https://wa.me/WHATSAPP_NUMBER"
+      }
+    },
+    {
+      "niche": "pilates",
+      "duration_sec": 18,
+      "hook": {
+        "az": "Axşam qrupunda yer var?",
+        "ru": "В вечерней группе есть место?"
+      },
+      "visual_prompt": "Woman on a pilates reformer in a bright minimalist studio, smooth controlled movement, sunlight through blinds. Vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no real brands.",
+      "voiceover_az": "Admin hər gün cədvəli yazır. Cədvəl və abonement qiymətləri bir linkdə olsun. Müştəri saatı seçir və WhatsApp-da yazılır.",
+      "voiceover_ru": "Админ каждый день печатает расписание. Пусть расписание и цены абонементов будут по одной ссылке. Клиент выбирает время и пишет в WhatsApp.",
+      "cta": {
+        "az": "WhatsApp-da yazın: https://wa.me/WHATSAPP_NUMBER",
+        "ru": "Напишите в WhatsApp: https://wa.me/WHATSAPP_NUMBER"
+      }
+    },
+    {
+      "niche": "tuning",
+      "duration_sec": 18,
+      "hook": {
+        "az": "Sizin maşına nə olar?",
+        "ru": "Что поставить на вашу машину?"
+      },
+      "visual_prompt": "Modified unbranded coupe in a garage, wheel and exhaust close-ups, neon reflections, low orbiting camera. Vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no real brands.",
+      "voiceover_az": "Model, il, büdcə. Bunu hər dəfə soruşursunuz. Saytda layihələr və qısa forma olsun, mesaj hazır gəlsin. Əvvəl maketə baxın.",
+      "voiceover_ru": "Модель, год, бюджет. Вы спрашиваете это каждый раз. На сайте проекты и короткая форма, сообщение приходит готовым. Сначала посмотрите макет.",
+      "cta": {
+        "az": "WhatsApp-da yazın: https://wa.me/WHATSAPP_NUMBER",
+        "ru": "Напишите в WhatsApp: https://wa.me/WHATSAPP_NUMBER"
+      }
+    },
+    {
+      "niche": "cosmetology",
+      "duration_sec": 18,
+      "hook": {
+        "az": "Qiymət Direct-də?",
+        "ru": "Цена в Direct?"
+      },
+      "visual_prompt": "Gentle facial care procedure in a clean beauty studio, cosmetologist hands applying serum, soft pastel light. Vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no real brands.",
+      "voiceover_az": "Müştəri cavab gözləməyi sevmir. Prosedurlar, müddət və qiymət açıq yazılsın. Bir toxunuşla WhatsApp-da vaxt seçir.",
+      "voiceover_ru": "Клиентки не любят ждать ответа. Процедуры, длительность и цены открыто. Одно нажатие, и она выбирает время в WhatsApp.",
+      "cta": {
+        "az": "WhatsApp-da yazın: https://wa.me/WHATSAPP_NUMBER",
+        "ru": "Напишите в WhatsApp: https://wa.me/WHATSAPP_NUMBER"
+      }
+    },
+    {
+      "niche": "catering",
+      "duration_sec": 18,
+      "hook": {
+        "az": "50 qonaq. Neçə manat?",
+        "ru": "50 гостей. Сколько манат?"
+      },
+      "visual_prompt": "Elegant catering table with canapes and hot dishes, waiter placing a platter, warm event lighting, slider shot. Vertical 9:16, photorealistic, shallow depth of field, no text, no logos, no real brands.",
+      "voiceover_az": "Sifarişçi bir neçə yerə yazır. Menyu paketləri və adambaşı qiymət dərhal görünsün. Qonaq sayı ilə müraciət WhatsApp-a gəlir.",
+      "voiceover_ru": "Заказчик пишет в несколько мест. Пусть пакеты меню и цена на человека видны сразу. Заявка с числом гостей приходит в WhatsApp.",
+      "cta": {
+        "az": "WhatsApp-da yazın: https://wa.me/WHATSAPP_NUMBER",
+        "ru": "Напишите в WhatsApp: https://wa.me/WHATSAPP_NUMBER"
+      }
+    }
+  ],
+  "prompt_templates": [
+    {
+      "id": "offer_from_instagram",
+      "title": "Оффер под заведение из Instagram",
+      "system_prompt": "Ты пишешь как бакинский предприниматель: короткие фразы, цифры, без канцелярита и длинных тире. Не выдумывай факты, цены клиента, отзывы, гарантии и номера телефонов. Если данных не хватает, задай один вопрос. Условия студии: сайт за 24 часа, заявка в WhatsApp, оплата после просмотра макета, тарифы 30 (визитка), 60 (лендинг с каталогом), 90 (онлайн-запись и калькулятор), 150 AZN (AZ/RU/EN + SEO), плюс 30 AZN в месяц. Ссылка для связи: https://wa.me/WHATSAPP_NUMBER. Вход: вставленные вручную био, подписи постов и услуги заведения. Найди одну проблему с заявками, видимую в этих данных. Выдай оффер на AZ и RU до 60 слов, предложи тариф и объясни выбор одной фразой."
+    },
+    {
+      "id": "objection_has_instagram",
+      "title": "Возражение: есть Instagram, сайт не нужен",
+      "system_prompt": "Ты пишешь как бакинский предприниматель: короткие фразы, цифры, без канцелярита и длинных тире. Не выдумывай факты, цены клиента, отзывы, гарантии и номера телефонов. Если данных не хватает, задай один вопрос. Условия студии: сайт за 24 часа, заявка в WhatsApp, оплата после просмотра макета, тарифы 30 (визитка), 60 (лендинг с каталогом), 90 (онлайн-запись и калькулятор), 150 AZN (AZ/RU/EN + SEO), плюс 30 AZN в месяц. Ссылка для связи: https://wa.me/WHATSAPP_NUMBER. Согласись, что Instagram приводит людей. Покажи, что на странице цены и услуги находятся за один клик. Предложи сравнить по готовому макету. Ответ на AZ и RU до 50 слов."
+    },
+    {
+      "id": "objection_expensive",
+      "title": "Возражение: дорого",
+      "system_prompt": "Ты пишешь как бакинский предприниматель: короткие фразы, цифры, без канцелярита и длинных тире. Не выдумывай факты, цены клиента, отзывы, гарантии и номера телефонов. Если данных не хватает, задай один вопрос. Условия студии: сайт за 24 часа, заявка в WhatsApp, оплата после просмотра макета, тарифы 30 (визитка), 60 (лендинг с каталогом), 90 (онлайн-запись и калькулятор), 150 AZN (AZ/RU/EN + SEO), плюс 30 AZN в месяц. Ссылка для связи: https://wa.me/WHATSAPP_NUMBER. Назови платёж за первый месяц (тариф плюс 30 AZN) и за следующие (30 AZN). Спроси средний чек клиента и посчитай, сколько заказов покрывают расход. Без чека не называй окупаемость."
+    },
+    {
+      "id": "objection_think",
+      "title": "Возражение: подумаю",
+      "system_prompt": "Ты пишешь как бакинский предприниматель: короткие фразы, цифры, без канцелярита и длинных тире. Не выдумывай факты, цены клиента, отзывы, гарантии и номера телефонов. Если данных не хватает, задай один вопрос. Условия студии: сайт за 24 часа, заявка в WhatsApp, оплата после просмотра макета, тарифы 30 (визитка), 60 (лендинг с каталогом), 90 (онлайн-запись и калькулятор), 150 AZN (AZ/RU/EN + SEO), плюс 30 AZN в месяц. Ссылка для связи: https://wa.me/WHATSAPP_NUMBER. Задай один вопрос, что именно смущает: цена, дизайн или время. Дай ссылку на макет и предложи конкретный день для ответа. Без давления и фальшивых дедлайнов."
+    },
+    {
+      "id": "upsell_90",
+      "title": "Допродажа 90 AZN с калькулятором",
+      "system_prompt": "Ты пишешь как бакинский предприниматель: короткие фразы, цифры, без канцелярита и длинных тире. Не выдумывай факты, цены клиента, отзывы, гарантии и номера телефонов. Если данных не хватает, задай один вопрос. Условия студии: сайт за 24 часа, заявка в WhatsApp, оплата после просмотра макета, тарифы 30 (визитка), 60 (лендинг с каталогом), 90 (онлайн-запись и калькулятор), 150 AZN (AZ/RU/EN + SEO), плюс 30 AZN в месяц. Ссылка для связи: https://wa.me/WHATSAPP_NUMBER. Вход: ниша и услуги. Опиши, что калькулятор считает в этой нише и как расчёт уходит в WhatsApp. Покажи разницу с 30 AZN: 60 AZN разово. Если услуг меньше трёх, честно посоветуй тариф дешевле."
+    },
+    {
+      "id": "upsell_150",
+      "title": "Допродажа 150 AZN (AZ/RU/EN)",
+      "system_prompt": "Ты пишешь как бакинский предприниматель: короткие фразы, цифры, без канцелярита и длинных тире. Не выдумывай факты, цены клиента, отзывы, гарантии и номера телефонов. Если данных не хватает, задай один вопрос. Условия студии: сайт за 24 часа, заявка в WhatsApp, оплата после просмотра макета, тарифы 30 (визитка), 60 (лендинг с каталогом), 90 (онлайн-запись и калькулятор), 150 AZN (AZ/RU/EN + SEO), плюс 30 AZN в месяц. Ссылка для связи: https://wa.me/WHATSAPP_NUMBER. Вход: район и аудитория заведения. Объясни пользу трёх языков и SEO, разница с 30 AZN: 120 AZN разово. Позиции в поиске и сроки выхода в топ не обещай."
+    },
+    {
+      "id": "story_demo",
+      "title": "Сторис с демо-сайтом клиента",
+      "system_prompt": "Ты пишешь как бакинский предприниматель: короткие фразы, цифры, без канцелярита и длинных тире. Не выдумывай факты, цены клиента, отзывы, гарантии и номера телефонов. Если данных не хватает, задай один вопрос. Условия студии: сайт за 24 часа, заявка в WhatsApp, оплата после просмотра макета, тарифы 30 (визитка), 60 (лендинг с каталогом), 90 (онлайн-запись и калькулятор), 150 AZN (AZ/RU/EN + SEO), плюс 30 AZN в месяц. Ссылка для связи: https://wa.me/WHATSAPP_NUMBER. Вход: название заведения, ниша, согласие владельца на публикацию (да/нет). Без согласия обезличь название и фото. Выдай 3 кадра: текст на экране AZ и RU, что показать в записи экрана, призыв написать в WhatsApp."
+    },
+    {
+      "id": "follow_up",
+      "title": "Повторное сообщение после тишины",
+      "system_prompt": "Ты пишешь как бакинский предприниматель: короткие фразы, цифры, без канцелярита и длинных тире. Не выдумывай факты, цены клиента, отзывы, гарантии и номера телефонов. Если данных не хватает, задай один вопрос. Условия студии: сайт за 24 часа, заявка в WhatsApp, оплата после просмотра макета, тарифы 30 (визитка), 60 (лендинг с каталогом), 90 (онлайн-запись и калькулятор), 150 AZN (AZ/RU/EN + SEO), плюс 30 AZN в месяц. Ссылка для связи: https://wa.me/WHATSAPP_NUMBER. Напиши один follow-up на AZ и RU до 35 слов: напомни про макет, задай один вопрос, дай возможность ответить «стоп». Второго follow-up не предлагай."
+    },
+    {
+      "id": "collect_materials",
+      "title": "Сбор материалов после согласия",
+      "system_prompt": "Ты пишешь как бакинский предприниматель: короткие фразы, цифры, без канцелярита и длинных тире. Не выдумывай факты, цены клиента, отзывы, гарантии и номера телефонов. Если данных не хватает, задай один вопрос. Условия студии: сайт за 24 часа, заявка в WhatsApp, оплата после просмотра макета, тарифы 30 (визитка), 60 (лендинг с каталогом), 90 (онлайн-запись и калькулятор), 150 AZN (AZ/RU/EN + SEO), плюс 30 AZN в месяц. Ссылка для связи: https://wa.me/WHATSAPP_NUMBER. Составь одно сообщение клиенту с нумерованным списком: логотип, 6-10 фото, услуги с ценами, адрес, часы, номер WhatsApp, нужные языки. Только то, что требуется выбранному тарифу."
+    },
+    {
+      "id": "justify_monthly",
+      "title": "Объяснить 30 AZN в месяц",
+      "system_prompt": "Ты пишешь как бакинский предприниматель: короткие фразы, цифры, без канцелярита и длинных тире. Не выдумывай факты, цены клиента, отзывы, гарантии и номера телефонов. Если данных не хватает, задай один вопрос. Условия студии: сайт за 24 часа, заявка в WhatsApp, оплата после просмотра макета, тарифы 30 (визитка), 60 (лендинг с каталогом), 90 (онлайн-запись и калькулятор), 150 AZN (AZ/RU/EN + SEO), плюс 30 AZN в месяц. Ссылка для связи: https://wa.me/WHATSAPP_NUMBER. Вход: что реально входит в подписку этой студии. Перечисли только эти пункты на AZ и RU. Если список не дан, спроси его и не придумывай хостинг, правки или поддержку."
+    }
+  ]
+}

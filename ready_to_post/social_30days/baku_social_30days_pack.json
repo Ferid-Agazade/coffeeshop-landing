@@ -1,0 +1,1353 @@
+{
+  "profile_packaging": {
+    "accounts": [
+      {
+        "name": {
+          "ru": "24 Часа Сайт Баку",
+          "az": "24 Saata Sayt Bakı"
+        },
+        "username": "24saat.sayt.baku"
+      },
+      {
+        "name": {
+          "ru": "Витрина в WhatsApp Баку",
+          "az": "WhatsApp Vitrini Bakı"
+        },
+        "username": "vitrin.wa.baku"
+      },
+      {
+        "name": {
+          "ru": "Сайт для бизнеса Баку",
+          "az": "Biznes Saytı Bakı"
+        },
+        "username": "biznes.sayt.baku"
+      }
+    ],
+    "bio_instagram": [
+      {
+        "ru": "Мобильные сайты с заявкой в WhatsApp за 24 ч. От 30 AZN + 30/мес. Напиши в WhatsApp, получи бесплатный демо-сайт 👇",
+        "az": "24 saata WhatsApp sifarişli mobil sayt. 30 AZN-dən + 30/ay. WhatsApp-a yazın, pulsuz demo sayt alın 👇"
+      },
+      {
+        "ru": "Сначала смотришь макет, потом платишь. Баку, 24 часа. Пиши в WhatsApp за бесплатным демо-сайтом 👇",
+        "az": "Əvvəl maketə baxın, sonra ödəyin. Bakı, 24 saat. Pulsuz demo sayt üçün WhatsApp-a yazın 👇"
+      }
+    ],
+    "bio_tiktok": [
+      {
+        "ru": "Сайт за 24 часа. Бесплатное демо: пиши в WhatsApp",
+        "az": "24 saata sayt. Pulsuz demo: WhatsApp-a yazın"
+      },
+      {
+        "ru": "Сайты для бизнеса Баку. Демо бесплатно в WhatsApp",
+        "az": "Bakı biznesi üçün sayt. WhatsApp-da pulsuz demo"
+      }
+    ],
+    "highlights": [
+      {
+        "title": {
+          "ru": "Тарифы AZN",
+          "az": "Qiymətlər AZN"
+        },
+        "screens": [
+          {
+            "ru": "30 AZN: визитка. 60 AZN: лендинг с каталогом.",
+            "az": "30 AZN: vizit sayt. 60 AZN: kataloqlu lendinq."
+          },
+          {
+            "ru": "90 AZN: онлайн-запись и калькулятор. 150 AZN: AZ, RU, EN и базовое SEO.",
+            "az": "90 AZN: onlayn yazılış və kalkulyator. 150 AZN: AZ, RU, EN və baza SEO."
+          },
+          {
+            "ru": "Плюс 30 AZN в месяц. Что входит, согласуем письменно до оплаты.",
+            "az": "Üstəgəl ayda 30 AZN. Nələr daxildir, ödənişdən əvvəl yazılı razılaşırıq."
+          }
+        ]
+      },
+      {
+        "title": {
+          "ru": "Примеры сайтов",
+          "az": "Sayt nümunələri"
+        },
+        "screens": [
+          {
+            "ru": "Демо-концепт: парфюмерный бутик. Каталог и кнопка заказа.",
+            "az": "Demo konsept: ətir butiki. Kataloq və sifariş düyməsi."
+          },
+          {
+            "ru": "Демо-концепт: барбершоп. Услуга, мастер, удобное время.",
+            "az": "Demo konsept: bərbərxana. Xidmət, usta, uyğun vaxt."
+          },
+          {
+            "ru": "Это демо, не клиентские кейсы. Хочешь такое для себя? Пиши.",
+            "az": "Bunlar demodur, müştəri işi deyil. Özünüzə belə istəyirsiniz? Yazın."
+          }
+        ]
+      },
+      {
+        "title": {
+          "ru": "Как работаем",
+          "az": "Necə işləyirik"
+        },
+        "screens": [
+          {
+            "ru": "Шаг 1. Присылаешь название, услуги, цены и фото.",
+            "az": "1-ci addım. Ad, xidmət, qiymət və foto göndərirsiniz."
+          },
+          {
+            "ru": "Шаг 2. За 24 часа после получения материалов собираем макет.",
+            "az": "2-ci addım. Materiallar gələndən 24 saat ərzində maket hazırdır."
+          },
+          {
+            "ru": "Шаг 3. Смотришь с телефона. Нравится: платишь и запускаем.",
+            "az": "3-cü addım. Telefondan baxırsınız. Bəyəndiniz: ödəyirsiniz, açırıq."
+          }
+        ]
+      },
+      {
+        "title": {
+          "ru": "Гарантии",
+          "az": "Zəmanət"
+        },
+        "screens": [
+          {
+            "ru": "Оплата только после просмотра готового макета.",
+            "az": "Ödəniş yalnız hazır maketə baxandan sonra."
+          },
+          {
+            "ru": "Макет не понравился: за него не платишь.",
+            "az": "Maket xoşunuza gəlmədi: ona pul ödəmirsiniz."
+          },
+          {
+            "ru": "Цену тарифа и ежемесячную плату называем до старта.",
+            "az": "Tarifin qiymətini və aylıq haqqı işə başlamazdan əvvəl deyirik."
+          }
+        ]
+      }
+    ]
+  },
+  "posts_and_reels_30": [
+    {
+      "day": 1,
+      "format": "reels",
+      "niche": "студия",
+      "hook_text": {
+        "ru": "Сначала макет, потом оплата",
+        "az": "Əvvəl maket, sonra ödəniş"
+      },
+      "slides": {
+        "ru": [
+          "Присылаешь услуги и фото",
+          "Мы собираем макет за 24 часа",
+          "Открываешь на своём телефоне",
+          "Нравится: платишь от 30 AZN"
+        ],
+        "az": [
+          "Xidmət və foto göndərirsiniz",
+          "24 saata maket yığırıq",
+          "Öz telefonunuzda açırsınız",
+          "Bəyəndiniz: 30 AZN-dən ödəyirsiniz"
+        ]
+      },
+      "caption_ru": "Кота в мешке не берёшь: сначала смотришь свой макет. Дальше 30 AZN в месяц. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakisayt",
+      "caption_az": "Pişiyi torbada almırsınız: əvvəl öz maketinizə baxırsınız. Sonra ayda 30 AZN. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakisayt"
+    },
+    {
+      "day": 2,
+      "format": "carousel",
+      "niche": "кофейни",
+      "hook_text": {
+        "ru": "«Меню есть?» по десять раз",
+        "az": "Gündə on dəfə «menyu var?»"
+      },
+      "slides": {
+        "ru": [
+          "Гость спрашивает меню в Direct",
+          "Бариста занят и отвечает через час",
+          "10 вопросов по 2 минуты: 20 минут",
+          "Ссылка с меню отвечает сразу"
+        ],
+        "az": [
+          "Qonaq Direct-də menyu soruşur",
+          "Barista məşğuldur, bir saata cavab verir",
+          "10 sual, hərəsi 2 dəqiqə: 20 dəqiqə",
+          "Menyu linki dərhal cavab verir"
+        ]
+      },
+      "caption_ru": "Посчитай, сколько раз сегодня отправил фото меню. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakucoffee",
+      "caption_az": "Bu gün neçə dəfə menyu şəkli göndərdiyinizi sayın. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakucoffee"
+    },
+    {
+      "day": 3,
+      "format": "reels",
+      "niche": "нишевая парфюмерия",
+      "hook_text": {
+        "ru": "«Цена?» и клиент пропал",
+        "az": "«Qiyməti?» və müştəri itdi"
+      },
+      "slides": {
+        "ru": [
+          "Вечером пишут: сколько стоит",
+          "Ответ уходит только утром",
+          "Человек уже выбрал в другом месте",
+          "Каталог с ценами и кнопка заказа"
+        ],
+        "az": [
+          "Axşam yazırlar: neçəyədir",
+          "Cavab ancaq səhər gedir",
+          "Adam artıq başqa yerdən alıb",
+          "Qiymətli kataloq və sifariş düyməsi"
+        ]
+      },
+      "caption_ru": "Цена видна сразу, заказ приходит с названием аромата. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakuparfum",
+      "caption_az": "Qiymət dərhal görünür, sifariş ətrin adı ilə gəlir. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakuparfum"
+    },
+    {
+      "day": 4,
+      "format": "carousel",
+      "niche": "стоматология",
+      "hook_text": {
+        "ru": "Пациент ищет адрес и цену",
+        "az": "Pasiyent ünvan və qiymət axtarır"
+      },
+      "slides": {
+        "ru": [
+          "В постах это приходится листать",
+          "Услуги собраны на одной странице",
+          "Адрес открывается на карте",
+          "Кнопка: записаться через WhatsApp"
+        ],
+        "az": [
+          "Postlarda bunu axtarmaq lazım gəlir",
+          "Xidmətlər bir səhifədə toplanıb",
+          "Ünvan xəritədə açılır",
+          "Düymə: WhatsApp ilə yazıl"
+        ]
+      },
+      "caption_ru": "Администратору меньше одинаковых вопросов. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakudentist",
+      "caption_az": "Administratora eyni suallar daha az gəlir. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakudentist"
+    },
+    {
+      "day": 5,
+      "format": "reels",
+      "niche": "авто-детейлинг",
+      "hook_text": {
+        "ru": "Полировка: сколько и когда?",
+        "az": "Polirovka neçəyə, nə vaxt?"
+      },
+      "slides": {
+        "ru": [
+          "Клиент пишет без марки машины",
+          "Ты переспрашиваешь три раза",
+          "На сайте выбирает кузов и услугу",
+          "В WhatsApp приходит готовая заявка"
+        ],
+        "az": [
+          "Müştəri maşının markasını yazmır",
+          "Üç dəfə soruşursunuz",
+          "Saytda ban növünü və xidməti seçir",
+          "WhatsApp-a hazır sifariş gəlir"
+        ]
+      },
+      "caption_ru": "Одна форма вместо длинной переписки. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakudetailing",
+      "caption_az": "Uzun yazışma əvəzinə bir forma. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakudetailing"
+    },
+    {
+      "day": 6,
+      "format": "carousel",
+      "niche": "барбершопы",
+      "hook_text": {
+        "ru": "Ножницы в руке, телефон звонит",
+        "az": "Əldə qayçı, telefon zəng edir"
+      },
+      "slides": {
+        "ru": [
+          "Мастер не может ответить",
+          "Клиент хочет время на вечер",
+          "На сайте выбирает услугу и время",
+          "Ты подтверждаешь в WhatsApp"
+        ],
+        "az": [
+          "Usta cavab verə bilmir",
+          "Müştəri axşama vaxt istəyir",
+          "Saytda xidmət və vaxt seçir",
+          "WhatsApp-da təsdiq edirsiniz"
+        ]
+      },
+      "caption_ru": "Подтверждаешь между двумя стрижками. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakubarber",
+      "caption_az": "İki saç kəsimi arasında təsdiq edirsiniz. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakubarber"
+    },
+    {
+      "day": 7,
+      "format": "reels",
+      "niche": "пилатес/фитнес-студии",
+      "hook_text": {
+        "ru": "Расписание в сторис уже пропало",
+        "az": "Cədvəl storidən artıq itib"
+      },
+      "slides": {
+        "ru": [
+          "Сторис живёт 24 часа",
+          "Новый клиент не видит расписание",
+          "Страница держит его постоянно",
+          "Запись на пробное через WhatsApp"
+        ],
+        "az": [
+          "Stori 24 saat qalır",
+          "Yeni müştəri cədvəli görmür",
+          "Səhifədə cədvəl daim qalır",
+          "Sınaq dərsinə WhatsApp ilə yazılış"
+        ]
+      },
+      "caption_ru": "Расписание, тренеры и цены по одной ссылке. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakupilates",
+      "caption_az": "Cədvəl, məşqçilər və qiymətlər bir linkdə. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakupilates"
+    },
+    {
+      "day": 8,
+      "format": "carousel",
+      "niche": "автотюнинг",
+      "hook_text": {
+        "ru": "Работы тонут в ленте",
+        "az": "İşləriniz lentdə itir"
+      },
+      "slides": {
+        "ru": [
+          "Клиенту нужна его модель",
+          "Листать 100 постов он не станет",
+          "Каталог работ по услугам",
+          "Заявка с маркой и фото"
+        ],
+        "az": [
+          "Müştəriyə öz modeli lazımdır",
+          "100 postu vərəqləməyəcək",
+          "Xidmətə görə iş kataloqu",
+          "Marka və foto ilə sifariş"
+        ]
+      },
+      "caption_ru": "Оптика, плёнка, обвесы: каждому свой раздел. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakutuning",
+      "caption_az": "Optika, plyonka, ban dəsti: hərəsinə ayrıca bölmə. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakutuning"
+    },
+    {
+      "day": 9,
+      "format": "reels",
+      "niche": "косметология",
+      "hook_text": {
+        "ru": "Один прайс вместо двадцати ответов",
+        "az": "İyirmi cavab yerinə bir prays"
+      },
+      "slides": {
+        "ru": [
+          "Спрашивают про каждую процедуру",
+          "20 ответов по минуте: 20 минут",
+          "Прайс лежит на странице",
+          "Запись идёт сразу в WhatsApp"
+        ],
+        "az": [
+          "Hər prosedur barədə soruşurlar",
+          "20 cavab, hərəsi 1 dəqiqə: 20 dəqiqə",
+          "Prays səhifədə durur",
+          "Yazılış birbaşa WhatsApp-a gedir"
+        ]
+      },
+      "caption_ru": "Пример расчёта. Свои цифры проверь в Direct за вчера. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakucosmetology",
+      "caption_az": "Bu nümunə hesabdır. Öz rəqəminizi dünənki Direct-dən yoxlayın. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakucosmetology"
+    },
+    {
+      "day": 10,
+      "format": "carousel",
+      "niche": "кейтеринг",
+      "hook_text": {
+        "ru": "Заказ без даты и количества",
+        "az": "Tarixsiz və saysız sifariş"
+      },
+      "slides": {
+        "ru": [
+          "Пишут: сколько стоит фуршет",
+          "Дата и число гостей неизвестны",
+          "Форма спрашивает это сразу",
+          "Ты считаешь цену с первого сообщения"
+        ],
+        "az": [
+          "Yazırlar: furşet neçəyədir",
+          "Tarix və qonaq sayı bilinmir",
+          "Forma bunu əvvəlcədən soruşur",
+          "Qiyməti ilk mesajdan hesablayırsınız"
+        ]
+      },
+      "caption_ru": "Меньше уточнений перед расчётом. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakucatering",
+      "caption_az": "Hesabdan əvvəl daha az dəqiqləşdirmə. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakucatering"
+    },
+    {
+      "day": 11,
+      "format": "reels",
+      "niche": "кофейни",
+      "hook_text": {
+        "ru": "Торт на заказ через WhatsApp",
+        "az": "WhatsApp ilə tort sifarişi"
+      },
+      "slides": {
+        "ru": [
+          "Гость открывает витрину десертов",
+          "Выбирает торт и дату",
+          "Нажимает кнопку заказа",
+          "Тебе приходит готовый текст"
+        ],
+        "az": [
+          "Qonaq desert vitrinini açır",
+          "Tort və tarix seçir",
+          "Sifariş düyməsini basır",
+          "Sizə hazır mətn gəlir"
+        ]
+      },
+      "caption_ru": "Показываем на демо, как выглядит такой заказ. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakucoffee",
+      "caption_az": "Belə sifarişin necə göründüyünü demoda göstəririk. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakucoffee"
+    },
+    {
+      "day": 12,
+      "format": "carousel",
+      "niche": "нишевая парфюмерия",
+      "hook_text": {
+        "ru": "Покажи ноты до вопроса",
+        "az": "Sual gəlmədən notları göstərin"
+      },
+      "slides": {
+        "ru": [
+          "Фото флакона и объём",
+          "Верхние и базовые ноты",
+          "Цена отливанта и флакона",
+          "Кнопка заказа этого аромата"
+        ],
+        "az": [
+          "Flakonun fotosu və həcmi",
+          "Üst və baza notları",
+          "Dekant və flakonun qiyməti",
+          "Bu ətri sifariş düyməsi"
+        ]
+      },
+      "caption_ru": "Карточка аромата отвечает вместо тебя. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakuparfum",
+      "caption_az": "Ətir kartı sizin yerinizə cavab verir. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakuparfum"
+    },
+    {
+      "day": 13,
+      "format": "reels",
+      "niche": "стоматология",
+      "hook_text": {
+        "ru": "21:00, а запись нужна",
+        "az": "Saat 21:00, yazılmaq lazımdır"
+      },
+      "slides": {
+        "ru": [
+          "Клиника уже закрыта",
+          "Пациент открывает страницу",
+          "Выбирает услугу и удобный день",
+          "Утром администратор подтверждает время"
+        ],
+        "az": [
+          "Klinika artıq bağlıdır",
+          "Pasiyent səhifəni açır",
+          "Xidməti və uyğun günü seçir",
+          "Səhər administrator vaxtı təsdiqləyir"
+        ]
+      },
+      "caption_ru": "Вечерняя заявка не теряется среди личных чатов. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakudentist",
+      "caption_az": "Axşam gələn müraciət şəxsi çatların arasında itmir. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakudentist"
+    },
+    {
+      "day": 14,
+      "format": "carousel",
+      "niche": "авто-детейлинг",
+      "hook_text": {
+        "ru": "До и после с ценой",
+        "az": "Əvvəl, sonra və qiymət"
+      },
+      "slides": {
+        "ru": [
+          "Фото машины до работы",
+          "Фото после той же зоны",
+          "Срок и цена услуги",
+          "Кнопка: хочу так же"
+        ],
+        "az": [
+          "Maşının işdən əvvəlki fotosu",
+          "Eyni hissənin sonrakı fotosu",
+          "Xidmətin müddəti və qiyməti",
+          "Düymə: mən də istəyirəm"
+        ]
+      },
+      "caption_ru": "Ставь только свои фото. Клиент это проверяет глазами. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakudetailing",
+      "caption_az": "Yalnız öz fotolarınızı qoyun. Müştəri buna diqqət edir. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakudetailing"
+    },
+    {
+      "day": 15,
+      "format": "reels",
+      "niche": "студия",
+      "hook_text": {
+        "ru": "Что получишь за 30 AZN",
+        "az": "30 AZN-ə nə alırsınız"
+      },
+      "slides": {
+        "ru": [
+          "Старт-визитка для телефона",
+          "Коротко о бизнесе и услугах",
+          "Кнопка связи в WhatsApp",
+          "Дальше 30 AZN в месяц"
+        ],
+        "az": [
+          "Telefon üçün vizit sayt",
+          "Biznes və xidmətlər qısa şəkildə",
+          "WhatsApp əlaqə düyməsi",
+          "Sonra ayda 30 AZN"
+        ]
+      },
+      "caption_ru": "Каталог начинается с 60 AZN. Говорим это сразу. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakisayt",
+      "caption_az": "Kataloq 60 AZN-dən başlayır. Bunu əvvəlcədən deyirik. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakisayt"
+    },
+    {
+      "day": 16,
+      "format": "carousel",
+      "niche": "барбершопы",
+      "hook_text": {
+        "ru": "«Свободно сегодня?» пять раз",
+        "az": "«Bu gün boşsunuz?» beş dəfə"
+      },
+      "slides": {
+        "ru": [
+          "5 сообщений по 3 минуты",
+          "Это 15 минут переписки",
+          "Клиент сразу указывает время",
+          "Тебе остаётся ответить: да"
+        ],
+        "az": [
+          "5 mesaj, hərəsi 3 dəqiqə",
+          "Bu, 15 dəqiqə yazışmadır",
+          "Müştəri vaxtı dərhal yazır",
+          "Sizə qalır «bəli» demək"
+        ]
+      },
+      "caption_ru": "Это пример расчёта, а не статистика. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakubarber",
+      "caption_az": "Bu statistika deyil, nümunə hesabdır. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakubarber"
+    },
+    {
+      "day": 17,
+      "format": "reels",
+      "niche": "пилатес/фитнес-студии",
+      "hook_text": {
+        "ru": "Пробное занятие в два нажатия",
+        "az": "İki toxunuşla sınaq dərsi"
+      },
+      "slides": {
+        "ru": [
+          "Открыл расписание",
+          "Выбрал группу и время",
+          "Отправил заявку в WhatsApp",
+          "Ты подтвердил свободное место"
+        ],
+        "az": [
+          "Cədvəli açdı",
+          "Qrup və vaxt seçdi",
+          "WhatsApp-a müraciət göndərdi",
+          "Boş yeri təsdiqlədiniz"
+        ]
+      },
+      "caption_ru": "Новичку не нужно сочинять длинное сообщение. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakupilates",
+      "caption_az": "Yeni müştəri uzun mesaj yazmalı olmur. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakupilates"
+    },
+    {
+      "day": 18,
+      "format": "carousel",
+      "niche": "автотюнинг",
+      "hook_text": {
+        "ru": "Сначала марка, потом цена",
+        "az": "Əvvəl marka, sonra qiymət"
+      },
+      "slides": {
+        "ru": [
+          "Клиент выбирает услугу",
+          "Пишет марку и год машины",
+          "Добавляет фото в WhatsApp",
+          "Ты называешь цену точнее"
+        ],
+        "az": [
+          "Müştəri xidməti seçir",
+          "Maşının markasını və ilini yazır",
+          "WhatsApp-da foto əlavə edir",
+          "Qiyməti daha dəqiq deyirsiniz"
+        ]
+      },
+      "caption_ru": "Без марки машины цена почти всегда гадание. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakutuning",
+      "caption_az": "Marka bilinmədən qiymət demək çox vaxt təxmindir. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakutuning"
+    },
+    {
+      "day": 19,
+      "format": "reels",
+      "niche": "косметология",
+      "hook_text": {
+        "ru": "Клиентка стесняется спросить цену",
+        "az": "Müştəri qiyməti soruşmağa çəkinir"
+      },
+      "slides": {
+        "ru": [
+          "Цена спрятана в Direct",
+          "Часть людей просто не напишет",
+          "Открытый прайс снимает вопрос",
+          "Запись по кнопке в WhatsApp"
+        ],
+        "az": [
+          "Qiymət Direct-də gizlidir",
+          "Bəziləri heç yazmayacaq",
+          "Açıq prays sualı aradan qaldırır",
+          "Düymə ilə WhatsApp-da yazılış"
+        ]
+      },
+      "caption_ru": "Можно указать «от», если цена зависит от зоны. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakucosmetology",
+      "caption_az": "Qiymət zonadan asılıdırsa, «-dən başlayır» yazın. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakucosmetology"
+    },
+    {
+      "day": 20,
+      "format": "carousel",
+      "niche": "кейтеринг",
+      "hook_text": {
+        "ru": "Фуршет на 30 человек",
+        "az": "30 nəfərlik furşet"
+      },
+      "slides": {
+        "ru": [
+          "Три набора с составом",
+          "Цена за одного гостя",
+          "Дата и район доставки",
+          "Заявка уходит в WhatsApp"
+        ],
+        "az": [
+          "Tərkibi yazılmış üç dəst",
+          "Bir qonaq üçün qiymət",
+          "Tarix və çatdırılma rayonu",
+          "Müraciət WhatsApp-a gedir"
+        ]
+      },
+      "caption_ru": "Офис-менеджеру проще переслать ссылку начальнику. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakucatering",
+      "caption_az": "Ofis menecerinə linki rəhbərə göndərmək asandır. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakucatering"
+    },
+    {
+      "day": 21,
+      "format": "reels",
+      "niche": "кофейни",
+      "hook_text": {
+        "ru": "Карта, меню, часы работы",
+        "az": "Xəritə, menyu, iş saatı"
+      },
+      "slides": {
+        "ru": [
+          "Человек стоит рядом в центре",
+          "Ищет, открыто ли сейчас",
+          "Видит часы и меню",
+          "Строит маршрут по карте"
+        ],
+        "az": [
+          "Adam mərkəzdə, yaxınlıqdadır",
+          "Açıq olub-olmadığını axtarır",
+          "İş saatını və menyunu görür",
+          "Xəritədə marşrut qurur"
+        ]
+      },
+      "caption_ru": "Эти три вещи ставим на первый экран. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakucoffee",
+      "caption_az": "Bu üç şeyi ilk ekrana qoyuruq. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakucoffee"
+    },
+    {
+      "day": 22,
+      "format": "carousel",
+      "niche": "нишевая парфюмерия",
+      "hook_text": {
+        "ru": "Подарок выбирают по бюджету",
+        "az": "Hədiyyəni büdcəyə görə seçirlər"
+      },
+      "slides": {
+        "ru": [
+          "Раздел до 50 AZN",
+          "Раздел от 50 до 100 AZN",
+          "Раздел выше 100 AZN",
+          "Заказ с названием в WhatsApp"
+        ],
+        "az": [
+          "50 AZN-ə qədər bölmə",
+          "50-100 AZN bölməsi",
+          "100 AZN-dən yuxarı bölmə",
+          "Ətrin adı ilə WhatsApp sifarişi"
+        ]
+      },
+      "caption_ru": "Перед праздником это экономит тебе переписку. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakuparfum",
+      "caption_az": "Bayram qabağı bu, yazışmaya sərf olunan vaxtı azaldır. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakuparfum"
+    },
+    {
+      "day": 23,
+      "format": "reels",
+      "niche": "стоматология",
+      "hook_text": {
+        "ru": "Instagram есть, прайса нет",
+        "az": "Instagram var, prays yoxdur"
+      },
+      "slides": {
+        "ru": [
+          "Посты про работу клиники",
+          "Цену нужно спрашивать отдельно",
+          "Страница с услугами и «от»",
+          "Запись на консультацию в WhatsApp"
+        ],
+        "az": [
+          "Klinikanın işindən postlar",
+          "Qiyməti ayrıca soruşmaq lazımdır",
+          "Xidmət və başlanğıc qiymət səhifəsi",
+          "WhatsApp ilə konsultasiyaya yazılış"
+        ]
+      },
+      "caption_ru": "Точную стоимость называет врач после осмотра. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakudentist",
+      "caption_az": "Dəqiq qiyməti həkim müayinədən sonra deyir. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakudentist"
+    },
+    {
+      "day": 24,
+      "format": "carousel",
+      "niche": "авто-детейлинг",
+      "hook_text": {
+        "ru": "Калькулятор вместо «зависит»",
+        "az": "«Baxır da» əvəzinə kalkulyator"
+      },
+      "slides": {
+        "ru": [
+          "Выбери класс кузова",
+          "Отметь нужные услуги",
+          "Увидь примерную сумму",
+          "Отправь расчёт в WhatsApp"
+        ],
+        "az": [
+          "Ban sinfini seçin",
+          "Lazımi xidmətləri işarələyin",
+          "Təxmini məbləği görün",
+          "Hesabı WhatsApp-a göndərin"
+        ]
+      },
+      "caption_ru": "Калькулятор входит в тариф 90 AZN. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakudetailing",
+      "caption_az": "Kalkulyator 90 AZN tarifinə daxildir. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakudetailing"
+    },
+    {
+      "day": 25,
+      "format": "reels",
+      "niche": "барбершопы",
+      "hook_text": {
+        "ru": "Клиент выбирает своего мастера",
+        "az": "Müştəri öz ustasını seçir"
+      },
+      "slides": {
+        "ru": [
+          "Фото работ каждого мастера",
+          "Услуги и цены рядом",
+          "Выбор мастера и времени",
+          "Подтверждение в WhatsApp"
+        ],
+        "az": [
+          "Hər ustanın iş fotoları",
+          "Yanında xidmət və qiymət",
+          "Usta və vaxt seçimi",
+          "WhatsApp-da təsdiq"
+        ]
+      },
+      "caption_ru": "Меньше споров, кто кого записал. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakubarber",
+      "caption_az": "Kimin kimi yazdığı barədə dolaşıqlıq azalır. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakubarber"
+    },
+    {
+      "day": 26,
+      "format": "carousel",
+      "niche": "пилатес/фитнес-студии",
+      "hook_text": {
+        "ru": "Абонемент понятен за минуту",
+        "az": "Abunəlik bir dəqiqəyə aydın"
+      },
+      "slides": {
+        "ru": [
+          "Сколько занятий в пакете",
+          "Сколько дней действует",
+          "Цена и правила переноса",
+          "Вопрос по пакету в WhatsApp"
+        ],
+        "az": [
+          "Paketdə neçə dərs var",
+          "Neçə gün keçərlidir",
+          "Qiymət və vaxt dəyişmə qaydası",
+          "Paket barədə WhatsApp-a sual"
+        ]
+      },
+      "caption_ru": "Правила на странице защищают от спора потом. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakupilates",
+      "caption_az": "Səhifədə yazılan qayda sonrakı mübahisənin qarşısını alır. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakupilates"
+    },
+    {
+      "day": 27,
+      "format": "reels",
+      "niche": "автотюнинг",
+      "hook_text": {
+        "ru": "Один пост не заменит каталог",
+        "az": "Bir post kataloqu əvəz etmir"
+      },
+      "slides": {
+        "ru": [
+          "Новый пост опускает старый",
+          "Клиент не находит нужную услугу",
+          "Каталог держит всё по разделам",
+          "Из раздела сразу в WhatsApp"
+        ],
+        "az": [
+          "Yeni post köhnəni aşağı salır",
+          "Müştəri lazım olan xidməti tapmır",
+          "Kataloq hər şeyi bölmələrdə saxlayır",
+          "Bölmədən birbaşa WhatsApp-a"
+        ]
+      },
+      "caption_ru": "Instagram оставь для свежих работ. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakutuning",
+      "caption_az": "Instagram təzə işlər üçün qalsın. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakutuning"
+    },
+    {
+      "day": 28,
+      "format": "carousel",
+      "niche": "косметология",
+      "hook_text": {
+        "ru": "Русский и азербайджанский клиент",
+        "az": "Azərbaycanca və rusca müştəri"
+      },
+      "slides": {
+        "ru": [
+          "Прайс на двух языках нужен",
+          "Переключатель AZ, RU, EN",
+          "Услуги и запись без путаницы",
+          "Тариф с языками: 150 AZN"
+        ],
+        "az": [
+          "Prays bir neçə dildə lazımdır",
+          "AZ, RU, EN keçidi",
+          "Xidmət və yazılış qarışmır",
+          "Çoxdilli tarif: 150 AZN"
+        ]
+      },
+      "caption_ru": "Базовое SEO входит, но первое место в Google не обещаем. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakucosmetology",
+      "caption_az": "Baza SEO daxildir, amma Google-da birinci yeri vəd etmirik. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakucosmetology"
+    },
+    {
+      "day": 29,
+      "format": "reels",
+      "niche": "кейтеринг",
+      "hook_text": {
+        "ru": "Сколько ждать ответ на заказ?",
+        "az": "Sifariş cavabını nə qədər gözləyək?"
+      },
+      "slides": {
+        "ru": [
+          "Заказчик пишет трём компаниям",
+          "Без меню идёт долгая переписка",
+          "У тебя меню и форма",
+          "Отвечаешь уже с расчётом"
+        ],
+        "az": [
+          "Sifarişçi üç şirkətə yazır",
+          "Menyu yoxdursa, yazışma uzanır",
+          "Sizdə menyu və forma var",
+          "Cavabı hazır hesabla verirsiniz"
+        ]
+      },
+      "caption_ru": "Сайт не ответит за тебя, но даст данные сразу. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakucatering",
+      "caption_az": "Sayt sizin yerinizə cavab vermir, amma məlumatı dərhal gətirir. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakucatering"
+    },
+    {
+      "day": 30,
+      "format": "carousel",
+      "niche": "студия",
+      "hook_text": {
+        "ru": "Твой макет за 24 часа",
+        "az": "Maketiniz 24 saata"
+      },
+      "slides": {
+        "ru": [
+          "Напиши название бизнеса",
+          "Пришли услуги, цены и фото",
+          "Получи макет за 24 часа",
+          "Плати только если понравился"
+        ],
+        "az": [
+          "Biznesin adını yazın",
+          "Xidmət, qiymət və foto göndərin",
+          "24 saata maketi alın",
+          "Yalnız bəyənsəniz ödəyin"
+        ]
+      },
+      "caption_ru": "Тарифы: 30, 60, 90, 150 AZN и 30 AZN в месяц. Напиши название своего бизнеса. Соберём макет за 24 часа. #baku #bakubusiness #saythazirlanmasi #bakı #bakisayt",
+      "caption_az": "Tariflər: 30, 60, 90, 150 AZN və ayda 30 AZN. Biznesinizin adını yazın. 24 saata maket hazırlayaq. #baku #bakubusiness #saythazirlanmasi #bakı #bakisayt"
+    }
+  ],
+  "daily_stories_10": [
+    {
+      "id": 1,
+      "theme": "Вопросы о цене",
+      "screens": [
+        {
+          "screen": 1,
+          "text": {
+            "ru": "Сколько раз вчера спросили «цена?»",
+            "az": "Dünən neçə dəfə «qiyməti?» soruşdular?"
+          }
+        },
+        {
+          "screen": 2,
+          "text": {
+            "ru": "Пример: 10 ответов по 2 минуты это 20 минут.",
+            "az": "Nümunə: 10 cavab, hərəsi 2 dəqiqə, 20 dəqiqə edir."
+          },
+          "poll": {
+            "question": {
+              "ru": "Посчитал?",
+              "az": "Saydınız?"
+            },
+            "options": {
+              "ru": [
+                "0-5",
+                "6 и больше"
+              ],
+              "az": [
+                "0-5",
+                "6 və çox"
+              ]
+            }
+          }
+        },
+        {
+          "screen": 3,
+          "text": {
+            "ru": "Напиши название своего бизнеса. Соберём макет за 24 часа.",
+            "az": "Biznesinizin adını yazın. 24 saata maket hazırlayaq."
+          },
+          "sticker": {
+            "ru": "Окно вопроса: название бизнеса",
+            "az": "Sual pəncərəsi: biznesin adı"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "theme": "Ночные заявки",
+      "screens": [
+        {
+          "screen": 1,
+          "text": {
+            "ru": "Клиент написал в 23:00.",
+            "az": "Müştəri 23:00-da yazdı."
+          }
+        },
+        {
+          "screen": 2,
+          "text": {
+            "ru": "Страница покажет цены, пока ты спишь.",
+            "az": "Siz yatanda səhifə qiymətləri göstərir."
+          },
+          "poll": {
+            "question": {
+              "ru": "Когда ответишь?",
+              "az": "Nə vaxt cavab verəcəksiniz?"
+            },
+            "options": {
+              "ru": [
+                "Сразу",
+                "Утром"
+              ],
+              "az": [
+                "Dərhal",
+                "Səhər"
+              ]
+            }
+          }
+        },
+        {
+          "screen": 3,
+          "text": {
+            "ru": "Напиши название своего бизнеса. Соберём макет за 24 часа.",
+            "az": "Biznesinizin adını yazın. 24 saata maket hazırlayaq."
+          },
+          "sticker": {
+            "ru": "Окно вопроса: название бизнеса",
+            "az": "Sual pəncərəsi: biznesin adı"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "theme": "Меню и прайс",
+      "screens": [
+        {
+          "screen": 1,
+          "text": {
+            "ru": "Где клиент смотрит твой прайс?",
+            "az": "Müştəri praysınızı harada görür?"
+          }
+        },
+        {
+          "screen": 2,
+          "text": {
+            "ru": "По ссылке прайс открывается одним нажатием.",
+            "az": "Linkdə prays bir toxunuşla açılır."
+          },
+          "poll": {
+            "question": {
+              "ru": "Выбери",
+              "az": "Seçin"
+            },
+            "options": {
+              "ru": [
+                "В хайлайтс",
+                "Прошу писать"
+              ],
+              "az": [
+                "Haylaytda",
+                "Yazsın deyirəm"
+              ]
+            }
+          }
+        },
+        {
+          "screen": 3,
+          "text": {
+            "ru": "Напиши название своего бизнеса. Соберём макет за 24 часа.",
+            "az": "Biznesinizin adını yazın. 24 saata maket hazırlayaq."
+          },
+          "sticker": {
+            "ru": "Окно вопроса: название бизнеса",
+            "az": "Sual pəncərəsi: biznesin adı"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "theme": "Запись",
+      "screens": [
+        {
+          "screen": 1,
+          "text": {
+            "ru": "Мастер занят, а клиент хочет записаться.",
+            "az": "Usta məşğuldur, müştəri yazılmaq istəyir."
+          }
+        },
+        {
+          "screen": 2,
+          "text": {
+            "ru": "Форма соберёт услугу и время в одно сообщение.",
+            "az": "Forma xidməti və vaxtı bir mesajda toplayır."
+          },
+          "poll": {
+            "question": {
+              "ru": "Кто отвечает?",
+              "az": "Kim cavab verir?"
+            },
+            "options": {
+              "ru": [
+                "Я сам",
+                "Администратор"
+              ],
+              "az": [
+                "Özüm",
+                "Administrator"
+              ]
+            }
+          }
+        },
+        {
+          "screen": 3,
+          "text": {
+            "ru": "Напиши название своего бизнеса. Соберём макет за 24 часа.",
+            "az": "Biznesinizin adını yazın. 24 saata maket hazırlayaq."
+          },
+          "sticker": {
+            "ru": "Окно вопроса: название бизнеса",
+            "az": "Sual pəncərəsi: biznesin adı"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "theme": "Instagram или сайт",
+      "screens": [
+        {
+          "screen": 1,
+          "text": {
+            "ru": "Instagram оставляем. Сайт его дополняет.",
+            "az": "Instagram qalır. Sayt onu tamamlayır."
+          }
+        },
+        {
+          "screen": 2,
+          "text": {
+            "ru": "Посты показывают жизнь. Страница хранит цены и адрес.",
+            "az": "Postlar gündəliyi göstərir. Səhifə qiymət və ünvanı saxlayır."
+          },
+          "poll": {
+            "question": {
+              "ru": "Сайт у тебя есть?",
+              "az": "Saytınız var?"
+            },
+            "options": {
+              "ru": [
+                "Есть",
+                "Нет"
+              ],
+              "az": [
+                "Var",
+                "Yoxdur"
+              ]
+            }
+          }
+        },
+        {
+          "screen": 3,
+          "text": {
+            "ru": "Напиши название своего бизнеса. Соберём макет за 24 часа.",
+            "az": "Biznesinizin adını yazın. 24 saata maket hazırlayaq."
+          },
+          "sticker": {
+            "ru": "Окно вопроса: название бизнеса",
+            "az": "Sual pəncərəsi: biznesin adı"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "theme": "Страх предоплаты",
+      "screens": [
+        {
+          "screen": 1,
+          "text": {
+            "ru": "Боишься заплатить и не получить?",
+            "az": "Ödəyib nəticə almamaqdan çəkinirsiniz?"
+          }
+        },
+        {
+          "screen": 2,
+          "text": {
+            "ru": "У нас сначала готовый макет, потом оплата.",
+            "az": "Bizdə əvvəl hazır maket, sonra ödəniş."
+          },
+          "poll": {
+            "question": {
+              "ru": "Было такое?",
+              "az": "Başınıza gəlib?"
+            },
+            "options": {
+              "ru": [
+                "Было",
+                "Нет"
+              ],
+              "az": [
+                "Gəlib",
+                "Yox"
+              ]
+            }
+          }
+        },
+        {
+          "screen": 3,
+          "text": {
+            "ru": "Напиши название своего бизнеса. Соберём макет за 24 часа.",
+            "az": "Biznesinizin adını yazın. 24 saata maket hazırlayaq."
+          },
+          "sticker": {
+            "ru": "Окно вопроса: название бизнеса",
+            "az": "Sual pəncərəsi: biznesin adı"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "theme": "Бюджет",
+      "screens": [
+        {
+          "screen": 1,
+          "text": {
+            "ru": "Тарифы: 30, 60, 90, 150 AZN.",
+            "az": "Tariflər: 30, 60, 90, 150 AZN."
+          }
+        },
+        {
+          "screen": 2,
+          "text": {
+            "ru": "Плюс 30 AZN в месяц. Считай это заранее.",
+            "az": "Üstəgəl ayda 30 AZN. Bunu əvvəlcədən hesablayın."
+          },
+          "poll": {
+            "question": {
+              "ru": "Что тебе нужно?",
+              "az": "Sizə nə lazımdır?"
+            },
+            "options": {
+              "ru": [
+                "Визитка",
+                "Каталог или запись"
+              ],
+              "az": [
+                "Vizit sayt",
+                "Kataloq və ya yazılış"
+              ]
+            }
+          }
+        },
+        {
+          "screen": 3,
+          "text": {
+            "ru": "Напиши название своего бизнеса. Соберём макет за 24 часа.",
+            "az": "Biznesinizin adını yazın. 24 saata maket hazırlayaq."
+          },
+          "sticker": {
+            "ru": "Окно вопроса: название бизнеса",
+            "az": "Sual pəncərəsi: biznesin adı"
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "theme": "Срок",
+      "screens": [
+        {
+          "screen": 1,
+          "text": {
+            "ru": "24 часа идут после получения материалов.",
+            "az": "24 saat materiallar gələndən başlayır."
+          }
+        },
+        {
+          "screen": 2,
+          "text": {
+            "ru": "Нужны название, услуги, цены, адрес и фото.",
+            "az": "Ad, xidmət, qiymət, ünvan və foto lazımdır."
+          },
+          "poll": {
+            "question": {
+              "ru": "Фото услуг готовы?",
+              "az": "Xidmət fotoları hazırdır?"
+            },
+            "options": {
+              "ru": [
+                "Готовы",
+                "Надо снять"
+              ],
+              "az": [
+                "Hazırdır",
+                "Çəkmək lazımdır"
+              ]
+            }
+          }
+        },
+        {
+          "screen": 3,
+          "text": {
+            "ru": "Напиши название своего бизнеса. Соберём макет за 24 часа.",
+            "az": "Biznesinizin adını yazın. 24 saata maket hazırlayaq."
+          },
+          "sticker": {
+            "ru": "Окно вопроса: название бизнеса",
+            "az": "Sual pəncərəsi: biznesin adı"
+          }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "theme": "Мобильный экран",
+      "screens": [
+        {
+          "screen": 1,
+          "text": {
+            "ru": "Открой свою ссылку с телефона.",
+            "az": "Öz linkinizi telefondan açın."
+          }
+        },
+        {
+          "screen": 2,
+          "text": {
+            "ru": "Первый экран: что продаёшь, цена и кнопка.",
+            "az": "İlk ekran: nə satırsınız, qiymət və düymə."
+          },
+          "poll": {
+            "question": {
+              "ru": "Цена видна за 10 секунд?",
+              "az": "Qiymət 10 saniyəyə görünür?"
+            },
+            "options": {
+              "ru": [
+                "Да",
+                "Нет"
+              ],
+              "az": [
+                "Bəli",
+                "Xeyr"
+              ]
+            }
+          }
+        },
+        {
+          "screen": 3,
+          "text": {
+            "ru": "Напиши название своего бизнеса. Соберём макет за 24 часа.",
+            "az": "Biznesinizin adını yazın. 24 saata maket hazırlayaq."
+          },
+          "sticker": {
+            "ru": "Окно вопроса: название бизнеса",
+            "az": "Sual pəncərəsi: biznesin adı"
+          }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "theme": "Набор на демо",
+      "screens": [
+        {
+          "screen": 1,
+          "text": {
+            "ru": "Открываем заявки на бесплатные макеты.",
+            "az": "Pulsuz maket üçün müraciət qəbul edirik."
+          }
+        },
+        {
+          "screen": 2,
+          "text": {
+            "ru": "Макет собираем по очереди и подтверждаем срок в чате.",
+            "az": "Maketləri növbə ilə yığırıq, vaxtı çatda təsdiqləyirik."
+          },
+          "poll": {
+            "question": {
+              "ru": "Какая у тебя сфера?",
+              "az": "Sahəniz nədir?"
+            },
+            "options": {
+              "ru": [
+                "Услуги",
+                "Товары"
+              ],
+              "az": [
+                "Xidmət",
+                "Məhsul"
+              ]
+            }
+          }
+        },
+        {
+          "screen": 3,
+          "text": {
+            "ru": "Напиши название своего бизнеса. Соберём макет за 24 часа.",
+            "az": "Biznesinizin adını yazın. 24 saata maket hazırlayaq."
+          },
+          "sticker": {
+            "ru": "Окно вопроса: название бизнеса",
+            "az": "Sual pəncərəsi: biznesin adı"
+          }
+        }
+      ]
+    }
+  ]
+}

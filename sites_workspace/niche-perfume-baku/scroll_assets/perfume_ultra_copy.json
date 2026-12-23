@@ -1,0 +1,508 @@
+{
+  "project": "niche-perfume-baku",
+  "boutique": "Émeraude Privé Baku",
+  "currency": "AZN",
+  "demo": {
+    "prices": true,
+    "hero_fictional": true,
+    "longevity_verified": false,
+    "before_publish": "Сверьте цены и стойкость с бутиком. Замените WHATSAPP_NUMBER во всех ссылках на номер с кодом страны, только цифры."
+  },
+  "hero": "Oud & Fig",
+  "scroll": [
+    {
+      "percent": 0,
+      "label": {
+        "az": "Üst notlar",
+        "ru": "Верхние ноты",
+        "en": "Top notes"
+      },
+      "title": {
+        "az": "Qara əncir",
+        "ru": "Чёрный инжир",
+        "en": "Black fig"
+      },
+      "body": {
+        "az": "Əvvəlcə təzə kəsilmiş əncirin yaşıl qabığının qoxusu gəlir. Ardınca meyvənin bal şirinliyi duyulur.",
+        "ru": "Сначала чувствуется зелёная терпкость кожицы. Через мгновение проступает медовая сладость спелого инжира.",
+        "en": "The first breath catches the green bite of fig skin. Then comes the honeyed sweetness of the ripe fruit."
+      }
+    },
+    {
+      "percent": 35,
+      "label": {
+        "az": "Ürək notları",
+        "ru": "Сердце аромата",
+        "en": "Heart notes"
+      },
+      "title": {
+        "az": "Zəfəran və ud",
+        "ru": "Шафран и уд",
+        "en": "Saffron and oud"
+      },
+      "body": {
+        "az": "Zəfəran əncirin şirinliyini yumşaldır. Dəri isindikcə udun yüngül tüstülü qoxusu üzə çıxır.",
+        "ru": "Сухой шафран приглушает сладость инжира. На тёплой коже раскрывается дымная нота уда.",
+        "en": "Dry saffron tempers the sweetness of the fig. As your skin warms, the smoky edge of oud comes through."
+      }
+    },
+    {
+      "percent": 70,
+      "label": {
+        "az": "Ətrin izi və qalıcılığı",
+        "ru": "Шлейф и стойкость",
+        "en": "Trail and longevity"
+      },
+      "title": {
+        "az": "24 saata qədər",
+        "ru": "До 24 часов",
+        "en": "Up to 24 hours"
+      },
+      "body": {
+        "az": "Udun tüstülü çaları yavaş-yavaş çəkilir. Dəridə isti ənbər notu qalır.",
+        "ru": "Дымный уд постепенно стихает. Ближе к коже остаётся тёплый янтарный шлейф.",
+        "en": "The smoke of oud slowly fades. A warm amber trail lingers close to the skin."
+      }
+    },
+    {
+      "percent": 100,
+      "label": {
+        "az": "Bakıda ətir seçimi",
+        "ru": "Подбор аромата в Баку",
+        "en": "Fragrance consultation in Baku"
+      },
+      "title": {
+        "az": "Əvvəlcə dərinizdə sınayın",
+        "ru": "Начните с пробника",
+        "en": "Try it on your skin"
+      },
+      "body": {
+        "az": "Sevdiyiniz bir ətrin adını WhatsApp-da yazın. Sizə uyğun nümunəni seçib qiymətini deyək.",
+        "ru": "Напишите в WhatsApp название любимого аромата. Подберём пробник и уточним цену.",
+        "en": "Tell us one fragrance you love on WhatsApp. We’ll suggest a sample and confirm the price."
+      },
+      "cta": {
+        "az": "WhatsApp-da nümunə sifariş et",
+        "ru": "Заказать пробник в WhatsApp",
+        "en": "Order a sample on WhatsApp"
+      },
+      "whatsapp": {
+        "az": {
+          "message": "Salam! Ətir seçmək və nümunə sifariş etmək istəyirəm. Bakıda hansı nümunələr var və qiymətləri nə qədərdir?",
+          "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20%C6%8Ftir%20se%C3%A7m%C9%99k%20v%C9%99%20n%C3%BCmun%C9%99%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Bak%C4%B1da%20hans%C4%B1%20n%C3%BCmun%C9%99l%C9%99r%20var%20v%C9%99%20qiym%C9%99tl%C9%99ri%20n%C9%99%20q%C9%99d%C9%99rdir%3F"
+        },
+        "ru": {
+          "message": "Здравствуйте! Помогите подобрать аромат. Хочу заказать пробник в Баку. Какие есть в наличии и сколько стоят?",
+          "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%BE%D0%BC%D0%BE%D0%B3%D0%B8%D1%82%D0%B5%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%B0%D1%80%D0%BE%D0%BC%D0%B0%D1%82.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D0%B8%D0%BA%20%D0%B2%20%D0%91%D0%B0%D0%BA%D1%83.%20%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5%20%D0%B5%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%20%D0%B8%20%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D1%8F%D1%82%3F"
+        },
+        "en": {
+          "message": "Hello! Could you help me choose a fragrance? I’d like to order a sample in Baku. Which samples are available and how much do they cost?",
+          "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20Could%20you%20help%20me%20choose%20a%20fragrance%3F%20I%E2%80%99d%20like%20to%20order%20a%20sample%20in%20Baku.%20Which%20samples%20are%20available%20and%20how%20much%20do%20they%20cost%3F"
+        }
+      }
+    }
+  ],
+  "order_label": {
+    "az": "WhatsApp-da sifariş et",
+    "ru": "Заказать в WhatsApp",
+    "en": "Order on WhatsApp"
+  },
+  "products": [
+    {
+      "id": "br540",
+      "brand": "Maison Francis Kurkdjian",
+      "name": "Baccarat Rouge 540 Extrait de parfum",
+      "description": {
+        "az": "Acı badamın kəskinliyi zamanla yumşalır, dəridə isti ağac notları qalır.",
+        "ru": "Горький миндаль смягчается, уступая место тёплому древесному шлейфу.",
+        "en": "A sharp note of bitter almond softens into a warm, woody trail."
+      },
+      "variants": [
+        {
+          "ml": 10,
+          "price_azn": 95,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de parfum, 10 ml (95 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Maison%20Francis%20Kurkdjian%20Baccarat%20Rouge%20540%20Extrait%20de%20parfum%2C%2010%20ml%20(95%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de parfum, 10 ml (95 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Maison%20Francis%20Kurkdjian%20Baccarat%20Rouge%20540%20Extrait%20de%20parfum%2C%2010%20ml%20(95%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de parfum, 10 ml (95 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Maison%20Francis%20Kurkdjian%20Baccarat%20Rouge%20540%20Extrait%20de%20parfum%2C%2010%20ml%20(95%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        },
+        {
+          "ml": 30,
+          "price_azn": 270,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de parfum, 30 ml (270 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Maison%20Francis%20Kurkdjian%20Baccarat%20Rouge%20540%20Extrait%20de%20parfum%2C%2030%20ml%20(270%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de parfum, 30 ml (270 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Maison%20Francis%20Kurkdjian%20Baccarat%20Rouge%20540%20Extrait%20de%20parfum%2C%2030%20ml%20(270%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de parfum, 30 ml (270 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Maison%20Francis%20Kurkdjian%20Baccarat%20Rouge%20540%20Extrait%20de%20parfum%2C%2030%20ml%20(270%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        },
+        {
+          "ml": 50,
+          "price_azn": 435,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de parfum, 50 ml (435 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Maison%20Francis%20Kurkdjian%20Baccarat%20Rouge%20540%20Extrait%20de%20parfum%2C%2050%20ml%20(435%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de parfum, 50 ml (435 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Maison%20Francis%20Kurkdjian%20Baccarat%20Rouge%20540%20Extrait%20de%20parfum%2C%2050%20ml%20(435%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de parfum, 50 ml (435 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Maison%20Francis%20Kurkdjian%20Baccarat%20Rouge%20540%20Extrait%20de%20parfum%2C%2050%20ml%20(435%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "aventus",
+      "brand": "Creed",
+      "name": "Aventus",
+      "description": {
+        "az": "Ananasın turşməzə dadını xatırladan açılışdan sonra ağcaqayın tüstüsü duyulur.",
+        "ru": "Сочная кислинка ананаса сменяется сухим дымком берёзы.",
+        "en": "Tart pineapple gives way to a dry wisp of birch smoke."
+      },
+      "variants": [
+        {
+          "ml": 10,
+          "price_azn": 75,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Creed Aventus, 10 ml (75 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Creed%20Aventus%2C%2010%20ml%20(75%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Creed Aventus, 10 ml (75 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Creed%20Aventus%2C%2010%20ml%20(75%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Creed Aventus, 10 ml (75 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Creed%20Aventus%2C%2010%20ml%20(75%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        },
+        {
+          "ml": 30,
+          "price_azn": 210,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Creed Aventus, 30 ml (210 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Creed%20Aventus%2C%2030%20ml%20(210%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Creed Aventus, 30 ml (210 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Creed%20Aventus%2C%2030%20ml%20(210%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Creed Aventus, 30 ml (210 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Creed%20Aventus%2C%2030%20ml%20(210%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        },
+        {
+          "ml": 50,
+          "price_azn": 335,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Creed Aventus, 50 ml (335 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Creed%20Aventus%2C%2050%20ml%20(335%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Creed Aventus, 50 ml (335 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Creed%20Aventus%2C%2050%20ml%20(335%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Creed Aventus, 50 ml (335 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Creed%20Aventus%2C%2050%20ml%20(335%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lost-cherry",
+      "brand": "Tom Ford",
+      "name": "Lost Cherry",
+      "description": {
+        "az": "Yetişmiş albalının şirinliyində çəyirdəyi xatırladan acı badam çaları hiss olunur.",
+        "ru": "В сладости спелой вишни слышна миндальная горчинка косточки.",
+        "en": "Ripe cherry carries a trace of bitter almond, like the kernel inside the stone."
+      },
+      "variants": [
+        {
+          "ml": 10,
+          "price_azn": 89,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Tom Ford Lost Cherry, 10 ml (89 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Tom%20Ford%20Lost%20Cherry%2C%2010%20ml%20(89%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Tom Ford Lost Cherry, 10 ml (89 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Tom%20Ford%20Lost%20Cherry%2C%2010%20ml%20(89%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Tom Ford Lost Cherry, 10 ml (89 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Tom%20Ford%20Lost%20Cherry%2C%2010%20ml%20(89%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        },
+        {
+          "ml": 30,
+          "price_azn": 250,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Tom Ford Lost Cherry, 30 ml (250 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Tom%20Ford%20Lost%20Cherry%2C%2030%20ml%20(250%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Tom Ford Lost Cherry, 30 ml (250 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Tom%20Ford%20Lost%20Cherry%2C%2030%20ml%20(250%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Tom Ford Lost Cherry, 30 ml (250 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Tom%20Ford%20Lost%20Cherry%2C%2030%20ml%20(250%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        },
+        {
+          "ml": 50,
+          "price_azn": 405,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Tom Ford Lost Cherry, 50 ml (405 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Tom%20Ford%20Lost%20Cherry%2C%2050%20ml%20(405%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Tom Ford Lost Cherry, 50 ml (405 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Tom%20Ford%20Lost%20Cherry%2C%2050%20ml%20(405%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Tom Ford Lost Cherry, 50 ml (405 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Tom%20Ford%20Lost%20Cherry%2C%2050%20ml%20(405%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "interlude",
+      "brand": "Amouage",
+      "name": "Interlude Man",
+      "description": {
+        "az": "İlk anda istiotun kəskinliyi duyulur. Bir az keçəndən sonra buxur tüstüsü önə çıxır.",
+        "ru": "После острого перечного старта остаётся густой дым ладана.",
+        "en": "A flash of pepper settles into a dense cloud of frankincense."
+      },
+      "variants": [
+        {
+          "ml": 10,
+          "price_azn": 65,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Amouage Interlude Man, 10 ml (65 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Amouage%20Interlude%20Man%2C%2010%20ml%20(65%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Amouage Interlude Man, 10 ml (65 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Amouage%20Interlude%20Man%2C%2010%20ml%20(65%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Amouage Interlude Man, 10 ml (65 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Amouage%20Interlude%20Man%2C%2010%20ml%20(65%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        },
+        {
+          "ml": 30,
+          "price_azn": 180,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Amouage Interlude Man, 30 ml (180 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Amouage%20Interlude%20Man%2C%2030%20ml%20(180%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Amouage Interlude Man, 30 ml (180 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Amouage%20Interlude%20Man%2C%2030%20ml%20(180%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Amouage Interlude Man, 30 ml (180 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Amouage%20Interlude%20Man%2C%2030%20ml%20(180%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        },
+        {
+          "ml": 50,
+          "price_azn": 290,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Amouage Interlude Man, 50 ml (290 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Amouage%20Interlude%20Man%2C%2050%20ml%20(290%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Amouage Interlude Man, 50 ml (290 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Amouage%20Interlude%20Man%2C%2050%20ml%20(290%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Amouage Interlude Man, 50 ml (290 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Amouage%20Interlude%20Man%2C%2050%20ml%20(290%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "layton",
+      "brand": "Parfums de Marly",
+      "name": "Layton",
+      "description": {
+        "az": "Təravətli alma notu tədricən yerini ədviyyatlı vanilə verir.",
+        "ru": "Прохлада свежего яблока постепенно уступает пряной ванили.",
+        "en": "Crisp apple slowly gives way to spiced vanilla."
+      },
+      "variants": [
+        {
+          "ml": 10,
+          "price_azn": 55,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Parfums de Marly Layton, 10 ml (55 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Parfums%20de%20Marly%20Layton%2C%2010%20ml%20(55%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Parfums de Marly Layton, 10 ml (55 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Parfums%20de%20Marly%20Layton%2C%2010%20ml%20(55%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Parfums de Marly Layton, 10 ml (55 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Parfums%20de%20Marly%20Layton%2C%2010%20ml%20(55%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        },
+        {
+          "ml": 30,
+          "price_azn": 155,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Parfums de Marly Layton, 30 ml (155 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Parfums%20de%20Marly%20Layton%2C%2030%20ml%20(155%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Parfums de Marly Layton, 30 ml (155 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Parfums%20de%20Marly%20Layton%2C%2030%20ml%20(155%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Parfums de Marly Layton, 30 ml (155 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Parfums%20de%20Marly%20Layton%2C%2030%20ml%20(155%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        },
+        {
+          "ml": 50,
+          "price_azn": 245,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Parfums de Marly Layton, 50 ml (245 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Parfums%20de%20Marly%20Layton%2C%2050%20ml%20(245%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Parfums de Marly Layton, 50 ml (245 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Parfums%20de%20Marly%20Layton%2C%2050%20ml%20(245%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Parfums de Marly Layton, 50 ml (245 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Parfums%20de%20Marly%20Layton%2C%2050%20ml%20(245%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "blanche",
+      "brand": "Byredo",
+      "name": "Blanche",
+      "description": {
+        "az": "Təzə yuyulmuş pambıq parçanı xatırladır. Dəridə zərif müşk qoxusu qalır.",
+        "ru": "Напоминает свежевыстиранный хлопок. На коже остаётся мягкий мускус.",
+        "en": "The scent of freshly washed cotton settles into soft musk on the skin."
+      },
+      "variants": [
+        {
+          "ml": 10,
+          "price_azn": 49,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Byredo Blanche, 10 ml (49 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Byredo%20Blanche%2C%2010%20ml%20(49%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Byredo Blanche, 10 ml (49 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Byredo%20Blanche%2C%2010%20ml%20(49%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Byredo Blanche, 10 ml (49 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Byredo%20Blanche%2C%2010%20ml%20(49%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        },
+        {
+          "ml": 30,
+          "price_azn": 135,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Byredo Blanche, 30 ml (135 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Byredo%20Blanche%2C%2030%20ml%20(135%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Byredo Blanche, 30 ml (135 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Byredo%20Blanche%2C%2030%20ml%20(135%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Byredo Blanche, 30 ml (135 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Byredo%20Blanche%2C%2030%20ml%20(135%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        },
+        {
+          "ml": 50,
+          "price_azn": 215,
+          "whatsapp": {
+            "az": {
+              "message": "Salam! Byredo Blanche, 50 ml (215 AZN) sifariş etmək istəyirəm. Hazırda var? Bakıda çatdırılma neçəyədir?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Salam!%20Byredo%20Blanche%2C%2050%20ml%20(215%20AZN)%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m.%20Haz%C4%B1rda%20var%3F%20Bak%C4%B1da%20%C3%A7atd%C4%B1r%C4%B1lma%20ne%C3%A7%C9%99y%C9%99dir%3F"
+            },
+            "ru": {
+              "message": "Здравствуйте! Хочу заказать Byredo Blanche, 50 ml (215 AZN). Есть в наличии? Сколько стоит доставка по Баку?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20Byredo%20Blanche%2C%2050%20ml%20(215%20AZN).%20%D0%95%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B8%3F%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%20%D0%91%D0%B0%D0%BA%D1%83%3F"
+            },
+            "en": {
+              "message": "Hello! I’d like to order Byredo Blanche, 50 ml (215 AZN). Is it in stock? How much is delivery in Baku?",
+              "url": "https://wa.me/WHATSAPP_NUMBER?text=Hello!%20I%E2%80%99d%20like%20to%20order%20Byredo%20Blanche%2C%2050%20ml%20(215%20AZN).%20Is%20it%20in%20stock%3F%20How%20much%20is%20delivery%20in%20Baku%3F"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

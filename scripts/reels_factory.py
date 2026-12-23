@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+import os, sys
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+if hasattr(sys.stderr, "reconfigure"):
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+os.environ.setdefault("PYTHONUTF8", "1")
+os.environ.setdefault("PYTHONIOENCODING", "utf-8")
+
 """Фабрика коротких видео (Reels/TikTok/Shorts) под Баку.
 
 Собирает вертикальное видео 1080x1920 из карточек ready_to_post/visual_pack/Stories_Reels/

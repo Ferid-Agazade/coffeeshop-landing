@@ -15,6 +15,8 @@ import sys
 
 from agent_army import common as C
 
+PYTHON_ENV = {**os.environ, "PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8"}
+
 NUM, NAME, TITLE = 5, "reels_factory", "Reels: проверка и генерация видео"
 FONT = "C:/Windows/Fonts/arial.ttf"
 VIDEO_DIRS = ("reels", "output", "videos", "scripts")

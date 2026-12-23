@@ -60,6 +60,17 @@ BOT_TOKEN = os.getenv("BOT_TOKEN")
 ALLOWED_USER_ID = int(os.getenv("ALLOWED_USER_ID", "1646307627"))
 PROJECT_ROOT = Path(str(os.getenv("PROJECT_ROOT", "."))).resolve()
 
+# Ensure project root is in Python path for imports from scripts/
+import sys
+sys.path.insert(0, str(PROJECT_ROOT))
+
+# Safe import of bot_commands_upgrade.reply function
+try:
+    from scripts.bot_commands_upgrade import reply as bot_commands_reply
+except ImportError:
+    bot_commands_reply = None
+    # logger not yet defined; just skip warning here
+
 # --- Load agent system prompts from agents/ (docstring of each agent file) ---
 AGENTS_DIR = PROJECT_ROOT / "agents"
 AGENT_NAMES = [

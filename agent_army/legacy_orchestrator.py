@@ -26,8 +26,13 @@ AGENTS = {
     1: "agent_01_showcase", 2: "agent_02_whatsapp", 3: "agent_03_seo_lang", 4: "agent_04_perfume_visual",
     5: "agent_05_reels_factory", 6: "agent_06_crm_leads", 7: "agent_07_deploy_sync", 8: "agent_08_bot_watchdog",
     9: "agent_09_github_ci", 10: "agent_10_anti_ai", 11: "agent_11_backup", 12: "agent_12_self_heal",
+    13: "agent_13_art", 14: "agent_14_offer", 15: "agent_15_social", 16: "agent_16_editor", 17: "agent_17_discipline",
+    18: "agent_18_factory", 19: "agent_19_copy", 20: "agent_20_prompts", 21: "agent_21_market", 22: "agent_22_whatsapp",
+    23: "agent_23_locale", 24: "agent_24_pricing", 25: "agent_25_reels", 26: "agent_26_leads", 27: "agent_27_brief",
+    28: "agent_28_metrics", 29: "agent_29_release",
+    30: "agent_30_social_grid", 31: "agent_31_morning_autopilot",
 }
-assert len(AGENTS) == 12
+assert len(AGENTS) == 31
 
 
 def _load(n: int):
@@ -77,13 +82,13 @@ def parse_numbers(arg: str) -> list:
         return list(AGENTS)
     n = int(arg)
     if n not in AGENTS:
-        raise ValueError(f"агента {n} нет, доступны 1-12 и 0 (все)")
+        raise ValueError(f"агента {n} нет, доступны 1-31 и 0 (все)")
     return [n]
 
 
 def listing() -> str:
     rows = [f"  {n:>2}  {_load(n).TITLE}" for n in AGENTS]
-    return "====== AGENT ARMY: 12 агентов ======\n" + "\n".join(rows)
+    return "====== AGENT ARMY: 31 агент ======\n" + "\n".join(rows)
 
 
 # ---------- мост Telegram -> ПК ----------

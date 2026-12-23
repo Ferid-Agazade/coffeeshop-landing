@@ -22,10 +22,15 @@ def find_env_file(start_path: Path) -> Path | None:
 
 def load_env():
     env_path = find_env_file(Path(__file__).resolve().parent)
+    if not env_path or not env_path.exists():
+        # Direct fallback to project root
+        env_path = Path(__file__).resolve().parent.parent / ".env"
+
     if not env_path.exists():
-        print(".env file not found, proceeding without environment variables", file=sys.stderr)
+        print(f".env file not found at {env_path}, proceeding without environment variables", file=sys.stderr)
         return
-    for raw in env_path.read_text(encoding="utf-8", errors="ignore").splitlines():
+
+    for raw in env_path.read_text(encoding="utf-8-sig", errors="ignore").splitlines():
         line = raw.strip()
         if not line or line.startswith("#") or "=" not in line:
             continue
